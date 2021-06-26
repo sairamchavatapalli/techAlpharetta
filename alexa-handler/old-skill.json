@@ -1,0 +1,307 @@
+{
+    "interactionModel": {
+        "languageModel": {
+            "invocationName": "tech alpharetta",
+            "modelConfiguration": {
+                "fallbackIntentSensitivity": {
+                    "level": "LOW"
+                }
+            },
+            "intents": [
+                {
+                    "name": "AMAZON.CancelIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.HelpIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.StopIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NavigateHomeIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.FallbackIntent",
+                    "samples": []
+                },
+                {
+                    "name": "MonthsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show events",
+                        "open events"
+                    ]
+                },
+                {
+                    "name": "AboutUsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show about us",
+                        "open about us",
+                        "about us"
+                    ]
+                },
+                {
+                    "name": "HistoryIntent",
+                    "slots": [],
+                    "samples": [
+                        "history",
+                        "show history",
+                        "open history"
+                    ]
+                },
+                {
+                    "name": "OurMembersIntent",
+                    "slots": [],
+                    "samples": [
+                        "show members",
+                        "open members",
+                        "show our members",
+                        "open our members",
+                        "who are our members",
+                        "our members"
+                    ]
+                },
+                {
+                    "name": "AMAZON.PreviousIntent",
+                    "samples": []
+                },
+                {
+                    "name": "LeadershipIntent",
+                    "slots": [],
+                    "samples": [
+                        "leadership",
+                        "show leadership",
+                        "open leadership"
+                    ]
+                },
+                {
+                    "name": "LeadershipDescIntent",
+                    "slots": [
+                        {
+                            "name": "name",
+                            "type": "NAME"
+                        }
+                    ],
+                    "samples": [
+                        "tell me more about {name}",
+                        "show me more about {name}",
+                        "{name}",
+                        "choose {name}",
+                        "select {name}"
+                    ]
+                },
+                {
+                    "name": "ContactInfoIntent",
+                    "slots": [],
+                    "samples": [
+                        "show contact info",
+                        "contact info",
+                        "open contact info"
+                    ]
+                },
+                {
+                    "name": "EventsIntent",
+                    "slots": [
+                        {
+                            "name": "calendar",
+                            "type": "AMAZON.Month"
+                        }
+                    ],
+                    "samples": [
+                        "{calendar}",
+                        "show {calendar}",
+                        "select {calendar}",
+                        "open {calendar}"
+                    ]
+                },
+                {
+                    "name": "AMAZON.YesIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NoIntent",
+                    "samples": []
+                },
+                {
+                    "name": "MainMenuIntent",
+                    "slots": [],
+                    "samples": [
+                        "take me back to main menu",
+                        "show main menu",
+                        "go to main menu",
+                        "main menu"
+                    ]
+                },
+                {
+                    "name": "OrdinalIntent",
+                    "slots": [
+                        {
+                            "name": "number",
+                            "type": "AMAZON.NUMBER"
+                        }
+                    ],
+                    "samples": [
+                        "choose {number}",
+                        "open {number}",
+                        "select {number}"
+                    ]
+                },
+                {
+                    "name": "QuestionIntent",
+                    "slots": [],
+                    "samples": [
+                        "show f. a. q. ",
+                        "open f. a. q.",
+                        "show faq",
+                        "open faq"
+                    ]
+                },
+                {
+                    "name": "AnswerIntent",
+                    "slots": [
+                        {
+                            "name": "questions",
+                            "type": "QUESTIONS"
+                        }
+                    ],
+                    "samples": [
+                        "{questions}",
+                        "show {questions}",
+                        "open {questions}"
+                    ]
+                },
+                {
+                    "name": "SponsorshipIntent",
+                    "slots": [],
+                    "samples": [
+                        "sponsorship",
+                        "show sponsorship",
+                        "open sponsorship"
+                    ]
+                },
+                {
+                    "name": "SponsorshipOptionsIntent",
+                    "slots": [],
+                    "samples": [
+                        "options for sponsorship",
+                        "what are the options for sponsorship",
+                        "sponsorship options",
+                        "open sponsorship options",
+                        "show me sponsorship options"
+                    ]
+                },
+                {
+                    "name": "CurrentSponsorsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show current sponsors",
+                        "current sponsors",
+                        "who are tech alpharetta current sponsors",
+                        "who are the current sponsors",
+                        "open current sponsors"
+                    ]
+                },
+                {
+                    "name": "BecomeSponsorIntent",
+                    "slots": [],
+                    "samples": [
+                        "open how to become a sponsor",
+                        "show how to become a sponsor",
+                        "become a sponsor",
+                        "how to become a sponsor"
+                    ]
+                },
+                {
+                    "name": "SponsorshipOptionsBackupIntent",
+                    "slots": [],
+                    "samples": [
+                        "sponsorship options backup",
+                        "open sponsorship options backup"
+                    ]
+                }
+            ],
+            "types": [
+                {
+                    "name": "NAME",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "Karen"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "Karen Cashion"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "Felipe"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "Felipe Smolka"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "Dale"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "Dale Sizemore"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "QUESTIONS",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "how can i get more information about the incubator or join"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "what does it cost for a hot desk membership at tech alpharetta incubator"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "do you offer hot desks"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "what does it cost to rent an office at tech alpharetta's incubator"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "do you offer office space there"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "who can join the incubator"
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "why join tech alpharetta startup incubator"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

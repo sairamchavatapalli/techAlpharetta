@@ -1,0 +1,35 @@
+const GC = require('../constants.json')
+const intents = require('./intents');
+const { GoBackHandler } = require('./go-back');
+
+const TouchHandler = (handlerInput) => {
+
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    const { request } = handlerInput.requestEnvelope;
+    let arguments = request.arguments;
+    let argument = arguments[0];
+    let speechText = `Sorry, Unable to process you input`
+
+    // Test Simulator is sending JSON while device will send String
+    try { argument = JSON.parse(argument); } catch (e) {}
+
+    console.log('Touch event arguments: ' + JSON.stringify(argument));
+
+    if(argument === "goBack") return GoBackHandler(handlerInput, arguments)
+    else if(contexts.length > 0){
+        let curContext = contexts[0];
+    }
+
+    return responseBuilder
+        .speak(speechText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
+        .getResponse();
+}
+
+module.exports = {
+    TouchHandler
+}
