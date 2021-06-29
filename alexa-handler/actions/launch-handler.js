@@ -8,15 +8,15 @@ const LaunchHandler = (handlerInput) => {
 
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Hi, Welcome to GMSDC, Georgia’s leading small business development and supplier diversity organization.
-                      Would you like to hear the menu option?`
-    let repromptText = `"show main menu" to see the menu`;
+    let speechText = `Hi, Welcome to Tech Alpharetta. Tech Alpharetta is a 501(c)(6) nonprofit organization located in Alpharetta, GA.
+    Its mission is to help grow technology and innovation in the City of Alpharetta. Would you like to hear the menu option?`
+    let repromptText = `"open main menu" to see the menu`;
 
     if (handlerInput.hasAplSupport) {
         let data = {
-            backgroundImage: "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/launchBG.jpg",
-            title: "GMSDC",
-            image: "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/GMSDC_Img.png",
+            backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
+            title: "TECH ALPHARETTA",
+            image: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             primaryText: speechText,
             hintText: repromptText
         }

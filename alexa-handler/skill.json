@@ -1,18 +1,18 @@
 {
     "interactionModel": {
         "languageModel": {
-            "invocationName": "change me",
+            "invocationName": "tech alpha",
             "intents": [
                 {
                     "name": "AMAZON.CancelIntent",
                     "samples": []
                 },
                 {
-                    "name": "AMAZON.HelpIntent",
+                    "name": "AMAZON.StopIntent",
                     "samples": []
                 },
                 {
-                    "name": "AMAZON.StopIntent",
+                    "name": "AMAZON.HelpIntent",
                     "samples": []
                 },
                 {
@@ -22,9 +22,145 @@
                 {
                     "name": "AMAZON.FallbackIntent",
                     "samples": []
+                },
+                {
+                    "name": "AMAZON.YesIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NoIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.RepeatIntent",
+                    "samples": []
+                },
+                {
+                    "name": "GoBackIntent",
+                    "slots": [],
+                    "samples": [
+                        "go back",
+                        "back to previous intent",
+                        "previous intent"
+                    ]
+                },
+                {
+                    "name": "OrdinalIntent",
+                    "slots": [
+                        {
+                            "name": "number",
+                            "type": "AMAZON.NUMBER"
+                        }
+                    ],
+                    "samples": [
+                        "number {number}",
+                        "play {number}",
+                        "choose {number}",
+                        "select {number}",
+                        "open {number}",
+                        "{number}"
+                    ]
+                },
+                {
+                    "name": "MainMenuIntent",
+                    "slots": [],
+                    "samples": [
+                        "back to main menu",
+                        "go to main menu",
+                        "show menu",
+                        "main menu"
+                    ]
+                },
+                {
+                    "name": "AboutUsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show about us",
+                        "open about us",
+                        "about us"
+                    ]
+                },
+                {
+                    "name": "MembersIntent",
+                    "slots": [],
+                    "samples": [
+                        "show members",
+                        "open members",
+                        "show our members",
+                        "open our members",
+                        "who are our members",
+                        "our members"
+                    ]
+                },
+                {
+                    "name": "LeadershipIntent",
+                    "slots": [],
+                    "samples": [
+                        "leadership",
+                        "show leadership",
+                        "open leadership"
+                    ]
+                },
+                {
+                    "name": "HistoryIntent",
+                    "slots": [],
+                    "samples": [
+                        "history",
+                        "show history",
+                        "open history"
+                    ]
+                },
+                {
+                    "name": "tellAboutIntent",
+                    "slots": [
+                        {
+                            "name": "name",
+                            "type": "NAME"
+                        }
+                    ],
+                    "samples": [
+                        "tell me more about {name}",
+                        "show me more about {name}",
+                        "{name}",
+                        "choose {name}",
+                        "select {name}"
+                    ]
                 }
             ],
-            "types": []
+            "types": [
+                {
+                    "name": "NAME",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "karenCashion",
+                                "synonyms": [
+                                    "karen",
+                                    "karen cashion"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "felipeSmolka",
+                                "synonyms": [
+                                    "felipe",
+                                    "felipe smolka"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "daleSizemore",
+                                "synonyms": [
+                                    "dale",
+                                    "dale sizemore"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
         }
     }
 }

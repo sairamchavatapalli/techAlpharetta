@@ -1,4 +1,5 @@
 const listTemplate = require('./templates/list-template.json');
+const listImgHorTemplate = require('./templates/list-img-horizontal.json')
 const pageTemplate = require('./templates/page-template.json');
 const textTemplate = require('./templates/text-template.json');
 const bodyTemplate = require('./templates/body-template.json');
@@ -9,6 +10,7 @@ const { generatePageDs } = require('./data-sources/page-temp-ds');
 const { generateTextDs } = require('./data-sources/text-temp-ds');
 const { generateBodyDs } = require('./data-sources/body-temp-ds');
 const { generateListDs } = require('./data-sources/list-temp-ds');
+const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds')
 const { generateGridDs } = require('./data-sources/grid-temp-ds');
 const { generateVideoDs } = require('./data-sources/video-temp-ds')
 
@@ -72,7 +74,18 @@ const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
     })
 }
 
+const buildListImgHorRes = (responseBuilder, data, token = "listImg") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.6',
+        token: token,
+        document: listImgHorTemplate,
+        datasources: generateListImgHoriDs(data)
+    })
+}
+
 
 module.exports = {
-    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes, buildVideoRes
+    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes, 
+    buildVideoRes, buildListImgHorRes
 }

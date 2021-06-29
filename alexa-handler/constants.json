@@ -1,6 +1,81 @@
 {
   "CONTEXTS": {
+    "SHOW_MENU": "show-menu",
+    "MENU_ITEM": "menu-item",
+    "ABOUT_US": "about-us",
+    "LEADERSHIP": "leadership"
   },
   "DATA": {
+    "MENU_DATA": {
+      "title": "MAIN MENU",
+      "list": [
+        {
+          "name": "Events",
+          "id": "events"
+        },
+        {
+          "name": "Sponsorship",
+          "id": "sponsorship"
+        },
+        {
+          "name": "Startup Incubator",
+          "id": "startUpIncubator"
+        },
+        {
+          "name": "About Us",
+          "id": "aboutUs"
+        },
+        {
+          "name": "Contact Info",
+          "id": "contactInfo"
+        }
+      ]
+    },
+    "ABOUT_US": {
+      "title": "ABOUT US",
+      "list": [
+        {
+          "name": "Our Members",
+          "id": "members"
+        },
+        {
+          "name": "Leadership",
+          "id": "leadership"
+        },
+        {
+          "name": "History",
+          "id": "history"
+        }
+      ]
+    },
+    "LEADERSHIP": {
+      "title": "LEADERSHIP",
+      "list": [
+        {
+          "name": "Karen Cashion",
+          "id": "karenCashion",
+          "type": "CEO",
+          "imageUrl": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/Karen+Cashion+2020+Headshot2.jpg",
+          "short_description": "Karen Cashion is CEO of Tech Alpharetta, which was created by the City of Alpharetta in 2012 and is now a 501(c)6 nonprofit organization.",
+          "description": "Karen Cashion is CEO of Tech Alpharetta, which was created by the City of Alpharetta in 2012 and is now a 501(c)6 nonprofit organization. <br>  <br> Karen is also the founder, Chairperson, and past president of the Greater Alpharetta Tech Network (“GATN”), also a 501(c)6 organization, which she formed in 2013 in order to provide the Greater Alpharetta technology community with a locally-based technology organization whose mission was to connect technology executives through tech thought leadership, educational, and networking events. GATN merged into Tech Alpharetta as of January 1, 2018. <br>  <br> Karen is an attorney with twenty years of experience as a commercial litigator and corporate technology lawyer. Karen began her career at Simpson Thacher & Bartlett in New York City, and in addition to law firm practice, has served as Assistant General Counsel for EarthLink and Legal Counsel, Global Technology for Travelport, LP in Atlanta. <br>  <br> Karen received her J.D. with high honors from Duke University School of Law, where she served as Senior Editor of the Law &amp; Contemporary Problems Journal. Karen received her Bachelor of Arts degree, summa cum laude, from Emory University, where she graduated Phi Beta Kappa."
+        },
+        {
+          "name": "Felipe Smolka",
+          "id": "felipeSmolka",
+          "type": "Chairman",
+          "imageUrl": "https://www.techalpharetta.com/wp-content/uploads/2019/07/Felipe-1-360x360.jpg",
+          "short_description": "Felipe Smolka, Chairman of the Board of Tech Alpharetta and EVP and Transformation Officer of LeasePlan USA",
+          "description": "Felipe brings over 20 years of experience in go-to-market strategy, marketing and product innovation. Felipe has been a leader in Digital Transformation, focusing on bridging the best customer experience with the high automation levels to create a sustainable competitive advantage. His career has pivoted around different cutting-edge technologies to solve business challenges. Felipe has a passion for connected cars and the connected world at large. Felipe is an expert and a thought leader in the Automotive industry. <br>  <br> Currently, Felipe serves LeasePlan USA as their EVP Digital Transformation Officer leading the entity transformation strategy and the next chapter of the company’s growth. LeasePlan is one of the world’s leading fleet management and driver mobility companies, with 2.0 million vehicles under management in over 30 countries. <br>  <br> Felipe is an Electrical Engineer holding an MBA from Emory Goizueta Business School, where he graduated with honors. Fluent in English, Portuguese and Spanish."
+        },
+        {
+          "name": "Dale Sizemore",
+          "id": "daleSizemore",
+          "type": "Director of Operations",
+          "imageUrl": "https://www.techalpharetta.com/wp-content/uploads/2019/05/SocialMedia-2-150x150.jpg",
+          "short_description": "Dale Sizemore is a serial entrepreneur and serves as Director of Operations for Tech Alpharetta.",
+          "description": "Dale Sizemore is a serial entrepreneur and serves as Director of Operations for Tech Alpharetta.  He was Vice President of a Venture Capital Fund, has been a mentor and judge at multiple pitch contests and was recognized as an international thought leader by Innostars and the International Tech Transfer Network, where he joins 140 representatives from countries around the world..  He brings experience working with startups, mentoring, international relationships and connections as a resource to help early stage company members of Tech Alpharetta. <br>  <br> Dale helped edit Guy Kawasaki’s “Art of the Start 2.0”, an industry leading book on startup advice by the former Chief Evangelist for Apple and was invited to review Guy’s latest book “Wise Guy”."
+        }
+      ]
+    }
   }
 }

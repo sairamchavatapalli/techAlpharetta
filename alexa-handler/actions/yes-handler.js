@@ -11,6 +11,7 @@ const YesHandler = (handlerInput) => {
 
     if(contexts.length > 0){
         let curContext = contexts[0];
+        if( curContext === GC.CONTEXTS.SHOW_MENU) return intents.MainMenuHandler(handlerInput);    
     }
 
     return responseBuilder

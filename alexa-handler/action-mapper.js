@@ -10,6 +10,8 @@ let actionMap = new Map();
 
 actionMap.set('LaunchRequest', actions.LaunchHandler);
 actionMap.set('MainMenuIntent', actions.MainMenuHandler);
+actionMap.set('AboutUsIntent', actions.AboutUsHandler);
+actionMap.set('LeadershipIntent', actions.LeadershipHandler)
 actionMap.set('OrdinalIntent', OrdinalHandler);
 actionMap.set('GoBackIntent', GoBackHandler);
 actionMap.set('MoreIntent', MoreIntentHandler);
