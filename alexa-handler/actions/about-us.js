@@ -41,7 +41,7 @@ const AboutUsHandler = (handlerInput) => {
             backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
             listItems,
             count: listItems.length,
-            listTitle: `Please find list. Select one to know about member.`
+            listTitle: `Please find list. Select one to know more about us.`
         }
         aplResponse.buildListRes(responseBuilder, data)
     }

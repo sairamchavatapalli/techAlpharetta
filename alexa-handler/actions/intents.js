@@ -6,10 +6,10 @@ const { NoHandler } = require('./no-handler');
 const { HelpHandler } = require('./help');
 const { RepeatHandler } = require('./repeat');
 const { AboutUsHandler } = require('./about-us');
-const { LeadershipHandler } = require('./leadership')
+const { LeadershipHandler, LeaderInfoHandler, displayLeaderInfo } = require('./leadership')
 
 module.exports = {
-    MainMenuHandler, AboutUsHandler, LeadershipHandler,
+    MainMenuHandler, AboutUsHandler, LeadershipHandler, LeaderInfoHandler, displayLeaderInfo,
     CancelAndStopHandler, FallbackHandler, NoHandler, HelpHandler, LaunchHandler, 
     RepeatHandler
 }

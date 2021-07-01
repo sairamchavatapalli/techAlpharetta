@@ -1,5 +1,6 @@
 const aplResponse = require('../apl-response');
 const GC = require('../constants.json');
+const { getValueBySlot } = require('../commonFun')
 
 const LeadershipHandler = (handlerInput) => {
     const { responseBuilder, attributesManager } = handlerInput;
@@ -62,6 +63,63 @@ const LeadershipHandler = (handlerInput) => {
             .getResponse()
 }
 
+const LeaderInfoHandler = (handlerInput) => {
+    const { requestEnvelope, Alexa, responseBuilder } = handlerInput;
+    let speechText = `Sorry, I didn't get that. Can you repeat that?`
+
+    let leaderSlot = Alexa.getSlot(requestEnvelope, 'leaderName');
+    let leaderName = getValueBySlot(leaderSlot);
+    if(leaderName) return displayLeaderInfo(handlerInput, leaderName)
+    return responseBuilder
+            .speak(speechText)
+            .reprompt(speechText)
+            .getResponse()
+
+}
+
+const displayLeaderInfo = (handlerInput, leaderName) => {
+    let { responseBuilder, attributesManager } = handlerInput;
+    const sessionAttributes = attributesManager.getSessionAttributes();
+
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = ``;
+    let leaderData = GC.DATA.LEADERSHIP.list
+
+    let leaderFound = leaderData.find( data => data.id === leaderName);
+    if(!leaderFound) speechText = `Sorry, ${leaderName} is not found. Please try say leaders to see the leaders`
+    else {
+        speechText = leaderFound.ssmlText
+        if (handlerInput.hasAplSupport) {
+            let data = {
+                backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
+                title: leaderFound.name,
+                image: leaderFound.imageUrl,
+                primaryText: leaderFound.htmlText,
+                ssmlText: leaderFound.ssmlText,
+                hintText: "go back to return back"
+            }
+            aplResponse.buildBodyRes(responseBuilder, data)
+        }
+        else{
+            responseBuilder
+                .speak(speechText)
+        } 
+        contexts.unshift(GC.CONTEXTS.LEADER_INFO);
+
+    }
+    sessionAttributes.contexts = contexts;
+    sessionAttributes.repeatSpeech = speechText
+    
+    attributesManager.setSessionAttributes(sessionAttributes)
+
+    return responseBuilder
+        .reprompt(speechText)
+        .getResponse();
+}
+
 module.exports = { 
-    LeadershipHandler 
+    LeadershipHandler,
+    LeaderInfoHandler,
+    displayLeaderInfo
 }

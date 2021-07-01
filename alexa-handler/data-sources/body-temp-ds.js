@@ -1,5 +1,6 @@
 const generateBodyDs = ( data ) => {
     let hintText = '';
+    let ssmlText = data.ssmlText || data.primaryText
     if(data.hintText) hintText = `Try, "Alexa, ${data.hintText}"`
     let dataSources = {
         "bodyTemp2Data": {
@@ -37,7 +38,7 @@ const generateBodyDs = ( data ) => {
                 }
             },
             "properties":{
-                "text": "<speak>"+data.primaryText+"</speak>"
+                "text": "<speak>"+ssmlText+"</speak>"
             },
             "transformers": [{
                 "transformer": "ssmlToSpeech",

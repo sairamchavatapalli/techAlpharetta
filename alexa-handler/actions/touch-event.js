@@ -28,6 +28,9 @@ const TouchHandler = (handlerInput) => {
         else if( curContext === GC.CONTEXTS.ABOUT_US){
             if(argument === "leadership") return intents.LeadershipHandler(handlerInput)
         }
+        else if(curContext === GC.CONTEXTS.LEADERSHIP){
+            return intents.displayLeaderInfo(handlerInput, argument)
+        }
     }
 
     return responseBuilder

@@ -111,25 +111,25 @@
                     ]
                 },
                 {
-                    "name": "tellAboutIntent",
+                    "name": "leaderInfoIntent",
                     "slots": [
                         {
-                            "name": "name",
-                            "type": "NAME"
+                            "name": "leaderName",
+                            "type": "leaderName"
                         }
                     ],
                     "samples": [
-                        "tell me more about {name}",
-                        "show me more about {name}",
-                        "{name}",
-                        "choose {name}",
-                        "select {name}"
+                        "tell me more about {leaderName}",
+                        "show me more about {leaderName}",
+                        "{leaderName}",
+                        "choose {leaderName}",
+                        "select {leaderName}"
                     ]
                 }
             ],
             "types": [
                 {
-                    "name": "NAME",
+                    "name": "leaderName",
                     "values": [
                         {
                             "name": {

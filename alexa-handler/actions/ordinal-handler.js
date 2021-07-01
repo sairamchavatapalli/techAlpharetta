@@ -26,7 +26,21 @@ const aboutUsOrdinal = (handlerInput, number) => {
     return responseBuilder
       .speak(speechText)
       .reprompt(speechText)
-      .getResponse();   
+      .getResponse();  
+}
+
+const leaderShipOrdinal = (handlerInput, number) => {
+    const { responseBuilder } = handlerInput;
+    let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
+    let leaderList = GC.DATA.LEADERSHIP.list
+    
+    let leader = leaderList[number];
+    if(leader) return intents.displayLeaderInfo(handlerInput, leader.id)
+
+    return responseBuilder
+      .speak(speechText)
+      .reprompt(speechText)
+      .getResponse();  
 }
 
 const OrdinalHandler = (handlerInput) => {
@@ -42,7 +56,8 @@ const OrdinalHandler = (handlerInput) => {
         let indexVal =  Number(number) - 1;
         let curContext = contexts[0];
         if( curContext === GC.CONTEXTS.MENU_ITEM) return menuOrdinal(handlerInput, indexVal);
-        else if(curContext === GC.CONTEXTS.ABOUT_US) return aboutUsOrdinal(handlerInput, indexVal)
+        else if(curContext === GC.CONTEXTS.ABOUT_US) return aboutUsOrdinal(handlerInput, indexVal);
+        else if(curContext === GC.CONTEXTS.LEADERSHIP) return leaderShipOrdinal(handlerInput, indexVal);
     }
 
     return responseBuilder
