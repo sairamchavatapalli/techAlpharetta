@@ -41,7 +41,24 @@ const buildListRes = (responseBuilder, data, token = "launchToken") => {
         token: token,
         document: listTemplate,
         datasources:  generateListDs(data)
-    })
+    }).addDirective({
+        type: 'Alexa.Presentation.APL.ExecuteCommands',
+          token: token,
+          commands: [
+            {
+                "type": "SpeakItem",
+                "componentId": "listTitleId",
+                "highlightMode": "line"
+            },
+            {
+                "type": "SpeakList",
+                "componentId": "speakableSequence",
+                "align": "center",
+                "count": "${payload.listTemplate1ListData.properties.count}",
+                "start": 0
+            }
+          ]
+    }) 
 }
 
 const buildBodyRes = (responseBuilder, data, token = "launchToken") => {
@@ -51,6 +68,17 @@ const buildBodyRes = (responseBuilder, data, token = "launchToken") => {
         token: token,
         document: bodyTemplate,
         datasources:  generateBodyDs(data)
+    }).addDirective({
+        type: 'Alexa.Presentation.APL.ExecuteCommands',
+        token: token,
+        commands: [
+            {
+                type: 'SpeakItem',
+                componentId: 'Narrative',
+                highlightMode: 'line',
+                align: 'last'
+            }
+        ]
     })
 }
 
