@@ -1,35 +1,36 @@
 const generateGridDs = (data) => {
-    let hintText = ''
-    if (data.hintText) hintText = `Try, "Alexa, ${data.hintText}"`
-    let dataSources = {
+    return {
         "gridListData": {
             "type": "object",
             "objectId": "gridListSample",
-            "backgroundImage": {
-                "contentDescription": null,
-                "smallSourceUrl": null,
-                "largeSourceUrl": null,
-                "sources": [
+            "title": data.title,
+            "headerBackButton": true,
+            "listItems": data.listItems,
+            "previousPage": {
+                "display": data.pageData.displayPreviousBtn ? "": "invisible",
+                "disabled": data.pageData.displayPreviousBtn ? "" : true,
+                "text": "previousPage",
+                "primaryAction": [
                     {
-                        "url": "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
-                        "size": "small",
-                        "widthPixels": 0,
-                        "heightPixels": 0
-                    },
-                    {
-                        "url": "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
-                        "size": "large",
-                        "widthPixels": 0,
-                        "heightPixels": 0
+                        "type": "SendEvent",
+                        "arguments": ["previousPage", data.pageData.curPage]
                     }
                 ]
             },
-            "title": data.title,
-            "listItems": data.listItems,
-            "logoUrl": "https://gmsdc.s3.amazonaws.com/InfosmartGMSDC.png"
+            "nextPage": {
+                "display": data.pageData.displayNextBtn ? "": "invisible",
+                "disabled": data.pageData.displayNextBtn ? "" : false,
+                "text": "nextPage",
+                "primaryAction": [
+                    {
+                        "type": "SendEvent",
+                        "arguments": ["nextPage", data.pageData.curPage]
+                    }
+                ]
+            },
+            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png"
         }
     }
-    return dataSources;
 }
 
 module.exports = {

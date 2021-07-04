@@ -4,7 +4,8 @@
     "MENU_ITEM": "menu-item",
     "ABOUT_US": "about-us",
     "LEADERSHIP": "leadership",
-    "LEADER_INFO": "leader-info"
+    "LEADER_INFO": "leader-info",
+    "MEMBERS": "members"
   },
   "DATA": {
     "MENU_DATA": {
@@ -46,6 +47,203 @@
         {
           "name": "History",
           "id": "history"
+        }
+      ]
+    },
+    "MEMBERS": {
+      "title": "OUR MEMBERS",
+      "list": [
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-8dquantum.png",
+          "name": "8d Quantum",
+          "websiteUrl": "https://www.8dquantum.com/",
+          "description": "8d Quantum. Smart Design. Smart Product"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/03/2362975a-f26e-49cc-bba0-c1feb4721aa2.jpg",
+          "name": "AI Knights",
+          "websiteUrl": "https://www.aiknights.com/",
+          "description": "AI Adoption is made simple. The AIKnights is Experts in Turnkey AI Solutions in Banking, Healthcare, Insurance, and Manufacturing."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-atlantaappliedartificalintelligence.jpg",
+          "name": "Atlanta Applied Artificial Intelligence",
+          "websiteUrl": "http://www.atlanta.ai",
+          "description": "Atlanta Applied Artificial Intelligence (AAAI) is an Atlanta based non-profit whose mission is to increase the adoption of AI technologies within Atlanta enterprises and prepare our city’s workforce for an AI future."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/AutoDo-It-7-13-2020.jpg",
+          "name": "AutoDo-It",
+          "websiteUrl": "https://www.autodo-it.com/",
+          "description": "<b>AutoDo-It</b> is a one-stop-shop community and e-commerce (market-network) platform built to empower the DIY and DIFM (Do-It-for-Me) Automotive Markets."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-bigbangdatascience.jpg",
+          "name": "Big Bang Data Science",
+          "websiteUrl": "http://www.bigbang-datascience.com",
+          "description": "One Stop Solution to … Empower Data Science Teams with the knowledge, skills, and confidence to successfully create &amp; implement reproducible data products &amp; predictive models."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/CaptivAR-Logo-Human.png",
+          "name": "Captivatar",
+          "websiteUrl": "https://www.captivatar.com/",
+          "description": "Custom AR, VR and Data Analytics solutions/platforms to enhance B2B and B2C marketing processes. Captivatar also excels at creating and implementing other AR verticals like enhanced training and manufacturing processes using the latest AR tools."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/05/01.png",
+          "name": "Cloud Fish",
+          "websiteUrl": "http://www.cloud-fish.com/",
+          "description": "<i>CloudFish is an Integrated Security Platform</i> that provides fool-proof security to enterprises from cyber-theft and hacking attacks through the use of machine learning technology"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-earthenergiesinc.png",
+          "name": "Earth Energies",
+          "websiteUrl": "http://earthenergies.net/",
+          "description": "Earth Energies is an early stage intellectual property and technology company developing world-changing products in electric power."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/ennaid.jpg",
+          "name": "Ennaid Therapeutics",
+          "websiteUrl": "https://ennaidthera.com/",
+          "description": "Darnisha Harrison (President &amp; CEO)<br/>678.999.2453"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-espydatascience.png",
+          "name": "Espy Data Science",
+          "websiteUrl": "http://espydata.ai/",
+          "description": "Our expert data scientists extract insight from the data your business generates, and delivers the analytics that you need to make informed decisions quickly."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-geniusmesh.png",
+          "name": "GeniusMesh",
+          "websiteUrl": "http://www.geniusmesh.com",
+          "description": "GeniusMesh is a closed NETWORK of executives to explore confidential opportunities with each other,"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2021/04/ImmediateLogoBlack.png",
+          "name": "Immediate Solutions",
+          "websiteUrl": "https://joinimmediate.com/",
+          "description": "On-demand access to earned wages"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/07/Iotronics-logo.jpg",
+          "name": "iotronics",
+          "websiteUrl": "https://www.iotronics.com/",
+          "description": "Applying our Data Analytics Engine for Sourcing &amp; Recruiting"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/09/kids-connected_main-logo-B_png.png",
+          "name": "KidsConnected",
+          "websiteUrl": "https://www.kidsconnected.com/",
+          "description": "Online Education Marketplace"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-nuteq.png",
+          "name": "NuTEQ Solutions",
+          "websiteUrl": "https://www.nuteqsolutions.com/",
+          "description": "NuTEQ Solutions delivers a SaaS-based Advanced Subscriber Management platform to the broadband service industry. We empower client subscribers with access to a full range of mobile, self-service tools that result in lower costs and happier subscribers for our clients."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/20191019-BW-logo-black-octopus-with-TM-002.jpg",
+          "name": "OctoGifts",
+          "websiteUrl": "https://octogifts.com/",
+          "description": "Unique DIY Cards You&#8217;ll Love Giving and They&#8217;ll Love Getting"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/onecommute.png",
+          "name": "OneCommute",
+          "websiteUrl": "http://www.onecommute.com/",
+          "description": "COMMUTING AND RIDESHARE COORDINATION TOOLS"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/OneQuestion-logo-red-full.png",
+          "name": "OneQuestion",
+          "websiteUrl": "https://onequestion.app/",
+          "description": "AI based survey tool to help you ask the right questions!"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/Revelocity-logo.jpg",
+          "name": "Revelocity",
+          "websiteUrl": "https://www.revelocity.us/",
+          "description": "Intelligent Account Resolution"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/04/SLAppForgehigh-res-logo-standard.png",
+          "name": "SLAppForge",
+          "websiteUrl": "https://www.slappforge.com/",
+          "description": "Development, Testing &amp; Live Debugging of Serverless Applications"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/Spealz-Logo.png",
+          "name": "Spealz",
+          "websiteUrl": "https://www.spealz.com",
+          "description": "Spealz can help you build a college and / or career plan"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/07/TGen-Tech-Logo-New.jpg",
+          "name": "TGen Tech",
+          "websiteUrl": "http://tgentech.com/",
+          "description": "TGen Tech provides proprietary medical device technology that augments cardiac tissues and grows with the patient."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/09/vacmobile_logo_c_TM_260px-1-1.png",
+          "name": "Vacmobile",
+          "websiteUrl": "https://vacmobile.app/",
+          "description": "Vacmobile’s mission is to obtain certified, HIPAA compliant,<br/>vaccination and pandemic health status records for each<br/>"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/09/Vendorship-Logo-2021.png",
+          "name": "Vendorship",
+          "websiteUrl": "http://vendorship.net/",
+          "description": "Our mission is to provide solutions and add value to our clients to achieve their full potential through vendorship, procurement with governmental and non-governmental agencies."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/04/veryable-inc-logo.png",
+          "name": "Veryable",
+          "websiteUrl": "https://www.veryableops.com/",
+          "description": "Revitalizing the manufacturing sector by allowing businesses to “variablize” labor costs in small increments."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/10/Voxie-logo-1.png",
+          "name": "Voxie",
+          "websiteUrl": "http://voxie.com/",
+          "description": "Scalable Conversational 1 to 1 Marketing."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/09/yar-vlogo-full-color-rgb-1920px@72ppi.png",
+          "name": "Yardz",
+          "websiteUrl": "https://www.yardz.com",
+          "description": "Built for the Renter, our online Equipment Rental Management System automates the rental process for you, giving you control and saving you time, while increasing your bottom line."
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2020/10/zipApply-logo.png",
+          "name": "Zipapply",
+          "websiteUrl": "https://www.zipapply.com/",
+          "description": "Connect Directly with Hiring Managers and Get Hired Faster!"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/finosec.jpg",
+          "name": "Finosec",
+          "websiteUrl": "https://www.finosec.com/",
+          "description": "Helping Financial Institutions Navigate Cybersecurity"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/07/fusMobile.png",
+          "name": "FUSMobile",
+          "websiteUrl": "https://www.fusmobile.com/",
+          "description": "“FUSMobile provides a better therapeutic solution to alleviate pain in a noninvasive manner thereby improving quality of care and the patient’s experience while saving major costs to healthcare providers.”"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/02/logo-maptician.png",
+          "name": "Maptician",
+          "websiteUrl": "http://maptician.com/",
+          "description": "See Your Office Differently"
+        },
+        {
+          "imageUrl": "https://techalpharetta.com/wp-content/uploads/2019/08/SolMicrogrid.jpg",
+          "name": "SolMicroGrid",
+          "websiteUrl": "https://solmicrogrid.com/",
+          "description": "Distributed Energy Systems for power dependability and efficiency"
         }
       ]
     },

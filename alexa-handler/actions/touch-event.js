@@ -26,10 +26,15 @@ const TouchHandler = (handlerInput) => {
             if(argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
         }
         else if( curContext === GC.CONTEXTS.ABOUT_US){
-            if(argument === "leadership") return intents.LeadershipHandler(handlerInput)
+            if(argument === "leadership") return intents.LeadershipHandler(handlerInput);
+            else if(argument === "members") return intents.MembersHandler(handlerInput)
         }
         else if(curContext === GC.CONTEXTS.LEADERSHIP){
             return intents.displayLeaderInfo(handlerInput, argument)
+        }
+        else if(curContext === GC.CONTEXTS.MEMBERS){
+            let curPage = arguments[1];
+            return intents.previousNextPage(handlerInput, argument, curPage)
         }
     }
 

@@ -40,6 +40,7 @@ const AboutUsHandler = (handlerInput) => {
             hintText: '"Select one',
             backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
             listItems,
+            headerBackButton: true,
             count: listItems.length,
             listTitle: `Please find list. Select one to know more about us.`
         }

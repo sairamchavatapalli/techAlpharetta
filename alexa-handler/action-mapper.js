@@ -13,6 +13,7 @@ actionMap.set('MainMenuIntent', actions.MainMenuHandler);
 actionMap.set('AboutUsIntent', actions.AboutUsHandler);
 actionMap.set('LeadershipIntent', actions.LeadershipHandler);
 actionMap.set('leaderInfoIntent', actions.LeaderInfoHandler);
+actionMap.set('MembersIntent', actions.MembersHandler)
 actionMap.set('OrdinalIntent', OrdinalHandler);
 actionMap.set('GoBackIntent', GoBackHandler);
 actionMap.set('MoreIntent', MoreIntentHandler);

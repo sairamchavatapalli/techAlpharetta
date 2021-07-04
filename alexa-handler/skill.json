@@ -97,6 +97,8 @@
                     "slots": [],
                     "samples": [
                         "leadership",
+                        "our leaders",
+                        "leaders",
                         "show leadership",
                         "open leadership"
                     ]
@@ -136,6 +138,9 @@
                                 "value": "karenCashion",
                                 "synonyms": [
                                     "karen",
+                                    "c e o",
+                                    "c.e.o",
+                                    "chief executive officer",
                                     "karen cashion"
                                 ]
                             }
@@ -145,6 +150,7 @@
                                 "value": "felipeSmolka",
                                 "synonyms": [
                                     "felipe",
+                                    "chairman",
                                     "felipe smolka"
                                 ]
                             }
@@ -154,6 +160,8 @@
                                 "value": "daleSizemore",
                                 "synonyms": [
                                     "dale",
+                                    "director",
+                                    "director of operation",
                                     "dale sizemore"
                                 ]
                             }

@@ -46,10 +46,6 @@ const LeadershipHandler = (handlerInput) => {
         }
         aplResponse.buildListImgHorRes(responseBuilder, data)
     }
-    else {
-        responseBuilder
-            .speak(speechText)
-    }
 
     contexts.unshift(GC.CONTEXTS.LEADERSHIP);
 
@@ -59,6 +55,7 @@ const LeadershipHandler = (handlerInput) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
+            .speak(speechText)
             .reprompt(speechText)
             .getResponse()
 }
@@ -95,6 +92,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
                 backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
                 title: leaderFound.name,
                 image: leaderFound.imageUrl,
+                headerBackButton: true,
                 primaryText: leaderFound.htmlText,
                 ssmlText: leaderFound.ssmlText,
                 hintText: "go back to return back"

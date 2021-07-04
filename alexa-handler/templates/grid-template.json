@@ -75,54 +75,6 @@
         "AlexaGridList": {
             "parameters": [
                 {
-                    "name": "theme",
-                    "description": "Colors will be swiched depend on the specified theme (light/dark). Default to dark theme",
-                    "type": "string",
-                    "default": "dark"
-                },
-                {
-                    "name": "headerAttributionOpacity",
-                    "type": "number",
-                    "default": "${@viewportProfileCategory == @hubRound ? 1 : @opacitySecondary}"
-                },
-                {
-                    "name": "headerTitle",
-                    "description": "Primary text to render in header.",
-                    "type": "string"
-                },
-                {
-                    "name": "headerSubtitle",
-                    "description": "Secondary text to render in header.",
-                    "type": "string"
-                },
-                {
-                    "name": "headerAttributionText",
-                    "description": "Attribution text to render in header. Only shown when no headerAttributionImage is provided, and when headerAttributionPrimacy is true, or on a device that shows Title/Subtitle and Attribution.",
-                    "type": "string"
-                },
-                {
-                    "name": "headerAttributionImage",
-                    "description": "URL for attribution image source. Only shown when headerAttributionPrimacy is true, or on a device that shows Title/Subtitle and Attribution.",
-                    "type": "string"
-                },
-                {
-                    "name": "headerAttributionPrimacy",
-                    "description": "On devices that can only display one element due to screen size, Attribution is prioritized. Setting False displays Title/Subtitle.  Defaults to true.",
-                    "type": "boolean",
-                    "default": true
-                },
-                {
-                    "name": "headerBackButton",
-                    "description": "Toggle to display back button in header. Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "headerBackButtonAccessibilityLabel",
-                    "description": "An accessibility label to describe the back button to customers who use a screen reader.",
-                    "type": "string"
-                },
-                {
                     "name": "headerBackButtonCommand",
                     "description": "Command that is issued when back button is pressed.",
                     "type": "any",
@@ -134,131 +86,10 @@
                     }
                 },
                 {
-                    "name": "headerBackgroundColor",
-                    "description": "Optional color value to use as background color for Header. Defaults to transparent.",
-                    "type": "color",
-                    "default": "transparent"
-                },
-                {
-                    "name": "backgroundColor",
-                    "description": "Color value to use as background color for layout.",
-                    "type": "color"
-                },
-                {
-                    "name": "backgroundImageSource",
-                    "description": "URL for background image source.",
-                    "type": "string"
-                },
-                {
-                    "name": "backgroundVideoSource",
-                    "description": "URL for background video source.",
-                    "type": "any"
-                },
-                {
-                    "name": "backgroundScale",
-                    "description": "Image/video scale to apply to background image/video. Defaults to best-fill.",
-                    "type": "string",
-                    "default": "best-fill"
-                },
-                {
-                    "name": "backgroundAlign",
-                    "description": "Image/video alignment to apply to background image/video. Defaults to center.",
-                    "type": "string",
-                    "align": "center"
-                },
-                {
-                    "name": "backgroundBlur",
-                    "description": "Toggle to apply background blur. Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "backgroundColorOverlay",
-                    "description": "Toggle to apply overlay scrim to background image/video. Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "backgroundOverlayGradient",
-                    "description": "Toggle to apply gradient to background image/video. Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "videoAutoPlay",
-                    "description": "Toggle to autoplay background video(s). Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "videoAudioTrack",
-                    "description": "Audio track to play on. Defaults to foreground. EM can select foreground | background | none.",
-                    "type": "string",
-                    "default": "foreground"
-                },
-                {
-                    "name": "listItems",
-                    "description": "The Items will be displayed in the list.",
-                    "type": "array"
-                },
-                {
-                    "name": "imageMetadataPrimacy",
-                    "description": "ImageMetadataPrimacy on devices that can only display one element due to screen size, Image's secondary and tertiary text is prioritized over hint text. Setting false displays hint text. Defaults to true",
-                    "type": "boolean",
-                    "default": true
-                },
-                {
-                    "name": "hideOrdinal",
-                    "description": "Toggle to hide ordinal in list item. Defaults to false.",
-                    "type": "boolean",
-                    "default": true
-                },
-                {
-                    "name": "imageHideScrim",
-                    "description": "Toggle to hide the overlay (scrim) between image and content to increase content readability. Defaults to false.",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
                     "name": "imageAspectRatio",
                     "description": "Aspect ratio of the image. Options are square, round, standard_landscape, standard_portrait, poster_landscape, poster_portrait, widescreen. Default to square",
                     "type": "string",
                     "default": "square"
-                },
-                {
-                    "name": "imageScale",
-                    "description": "Scale setting for the image. Options are none, fill, best-fit, best-fill, best-fit-down. Default to best-fit",
-                    "type": "string",
-                    "default": "best-fit"
-                },
-                {
-                    "name": "imageAlignment",
-                    "description": "Alignment setting for the image. Options are bottom, bottom-left, bottom-right, center, left, right, top, top-left, top-right. Default to center",
-                    "type": "string",
-                    "default": "center"
-                },
-                {
-                    "name": "imageRoundedCorner",
-                    "description": "Whether to use rounded corners for the image",
-                    "type": "boolean",
-                    "default": true
-                },
-                {
-                    "name": "imageBlurredBackground",
-                    "description": "Set a blurred version of the image to appear behind the image to create a visually consistent container size",
-                    "type": "boolean",
-                    "default": false
-                },
-                {
-                    "name": "imageShowProgressBar",
-                    "description": "Toggle to display the progress bar on the image overlay. The progress bar will be displayed if imageProgressBarPercentage parameter is defined. Defaults to true.",
-                    "type": "boolean",
-                    "default": true
-                },
-                {
-                    "name": "defaultImageSource",
-                    "description": "URI for the default image on the list item so the image containers are never empty",
-                    "type": "string"
                 },
                 {
                     "name": "listItemHorizontalCount",
@@ -270,27 +101,6 @@
                     "name": "listItemHeight",
                     "description": "The height of list item. Default values will be applied if not provided.",
                     "type": "dimension"
-                },
-                {
-                    "name": "primaryAction",
-                    "description": "The action that is triggered when the item is selected.",
-                    "type": "any"
-                },
-                {
-                    "name": "entities",
-                    "description": "Array of entity data bind to this layout",
-                    "type": "any"
-                },
-                {
-                    "name": "customLayoutName",
-                    "description": "custom defined responsive list items to be displayed.",
-                    "type": "any"
-                },
-                {
-                    "name": "imageShadow",
-                    "description": "Boolean to turn the drop shadow on or off on the image",
-                    "type": "boolean",
-                    "default": true
                 }
             ],
             "items": [
@@ -298,34 +108,18 @@
                     "type": "Container",
                     "width": "100%",
                     "height": "100%",
-                    "entities": "${entities}",
                     "items": [
                         {
                             "type": "AlexaBackground",
-                            "backgroundColor": "${backgroundColor}",
-                            "backgroundImageSource": "${backgroundImageSource}",
-                            "backgroundVideoSource": "${backgroundVideoSource}",
-                            "backgroundScale": "${backgroundScale}",
-                            "backgroundAlign": "${backgroundAlign}",
-                            "backgroundBlur": "${backgroundBlur}",
-                            "colorOverlay": "${backgroundColorOverlay}",
-                            "overlayGradient": "${backgroundOverlayGradient}",
-                            "videoAutoPlay": "${backgroundVideoAutoPlay}",
-                            "videoAudioTrack": "${backgroundVideoAudioTrack}"
+                            "backgroundColor": "white"
                         },
                         {
                             "type": "AlexaHeader",
-                            "theme": "${theme}",
-                            "headerTitle": "${headerTitle}",
-                            "headerSubtitle": "${headerSubtitle}",
-                            "headerAttributionText": "${headerAttributionText}",
-                            "headerAttributionImage": "${headerAttributionImage}",
-                            "headerAttributionPrimacy": "${headerAttributionPrimacy}",
-                            "headerDivider": "${headerDivider}",
-                            "headerBackButton": "${headerBackButton}",
-                            "headerBackButtonCommand": "${headerBackButtonCommand}",
-                            "headerBackgroundColor": "${headerBackgroundColor}",
-                            "headerAttributionOpacity": "${headerAttributionOpacity}"
+                            "theme": "light",
+                            "headerTitle": "${payload.gridListData.title}",
+                            "headerAttributionImage": "${payload.gridListData.logoUrl}",
+                            "headerBackButton": "${payload.gridListData.headerBackButton ? true : false}",
+                            "headerBackButtonCommand": "${headerBackButtonCommand}"
                         },
                         {
                             "type": "Container",
@@ -374,14 +168,12 @@
                                             "value": "${listItemHeight || defaultGridHeight}"
                                         }
                                     ],
-                                    "alignSelf": "center",
-                                    "data": "${listItems}",
-                                    "scrollDirection": "vertical",
+                                    "width": "100%",
+                                    "height": "90%",
                                     "paddingLeft": "${@marginHorizontal - @spacingXSmall}",
                                     "paddingRight": "${@marginHorizontal - @spacingXSmall}",
-                                    "height": "100%",
-                                    "width": "100%",
-                                    "shrink": 1,
+                                    "data": "${payload.gridListData.listItems}",
+                                    "scrollDirection": "vertical",
                                     "numbered": true,
                                     "childWidth": "${itemWidth}",
                                     "childHeight": "${itemHeight}",
@@ -393,48 +185,124 @@
                                             "value": "${event.source.position == 0 ? 0 : 1}"
                                         }
                                     ],
-                                    "item": [
+                                    "items": [
                                         {
-                                            "when": "${customLayoutName == null || customLayoutName == ''}",
-                                            "type": "AlexaImageListItem",
-                                            "theme": "${theme}",
-                                            "hideOrdinal": "${hideOrdinal}",
-                                            "primaryText": "${data.primaryText}",
-                                            "secondaryText": "${data.secondaryText}",
-                                            "tertiaryText": "${data.tertiaryText}",
-                                            "ratingSlotMode": "${data.ratingSlotMode}",
-                                            "ratingGraphicType": "${data.ratingGraphicType}",
-                                            "singleRatingGraphicWidth": "${data.singleRatingGraphicWidth}",
-                                            "ratingNumber": "${data.ratingNumber}",
-                                            "singleRatingGraphic": "${data.singleRatingGraphic}",
-                                            "fullRatingGraphic": "${data.fullRatingGraphic}",
-                                            "halfRatingGraphic": "${data.halfRatingGraphic}",
-                                            "emptyRatingGraphic": "${data.emptyRatingGraphic}",
-                                            "ratingText": "${data.ratingText}",
-                                            "hasPlayIcon": "${data.hasPlayIcon}",
-                                            "providerText": "${data.providerText}",
-                                            "imageSource": "${data.imageSource ? data.imageSource : defaultImageSource}",
-                                            "imageProgressBarPercentage": "${data.imageProgressBarPercentage}",
-                                            "imageShowProgressBar": "${data.imageShowProgressBar ? data.imageShowProgressBar : imageShowProgressBar}",
-                                            "imageHideScrim": "${data.imageHideScrim ? data.imageHideScrim : imageHideScrim}",
-                                            "imageRoundedCorner": "${data.imageRoundedCorner ? data.imageRoundedCorner : imageRoundedCorner}",
-                                            "imageScale": "${data.imageScale ? data.imageScale : imageScale}",
-                                            "imageShadow": "${data.imageShadow ? data.imageShadow : imageShadow}",
-                                            "imageAlignment": "${data.imageAlignment ? data.imageAlignment : imageAlignment}",
-                                            "imageAspectRatio": "${imageAspectRatio}",
-                                            "imageBlurredBackground": "${data.imageBlurredBackground ? data.imageBlurredBackground : imageBlurredBackground}",
-                                            "imageWidth": "${itemImageWidth}",
-                                            "imageHeight": "${listItemHorizontalCount != defaultHorizontalCount ? itemImageHeight : 0}",
-                                            "disabled": "${data.disabled}",
-                                            "imageMetadataPrimacy": "${imageMetadataPrimacy}",
-                                            "primaryAction": "${data.primaryAction ? data.primaryAction : primaryAction}",
-                                            "entities": "${data.entities ? data.entities : entities}"
+                                            "type": "Container",
+                                            "opacity": 1,
+                                            "padding": "10px",
+                                            "items": [
+                                                {
+                                                    "type": "Frame",
+                                                    "width": "100%",
+                                                    "height": "100%",
+                                                    "borderWidth": "3",
+                                                    "borderColor": "#ccc",
+                                                    "items": [
+                                                        {
+                                                            "type": "Container",
+                                                            "width": "100%",
+                                                            "height": "100%",
+                                                            "items": [
+                                                                {
+                                                                    "type": "Image",
+                                                                    "width": "100%",
+                                                                    "height": "25%",
+                                                                    "source": "${data.imageUrl}",
+                                                                    "scale": "best-fit"
+                                                                },
+                                                                {
+                                                                    "type": "Frame",
+                                                                    "width": "80%",
+                                                                    "borderColor": "#ccc",
+                                                                    "borderWidth": "1"
+                                                                },
+                                                                {
+                                                                    "type": "Text",
+                                                                    "text": "${data.name}",
+                                                                    "color": "black"
+                                                                },
+                                                                {
+                                                                    "type": "Container",
+                                                                    "item": [
+                                                                        {
+                                                                            "type": "AlexaButton",
+                                                                            "buttonText": "${data.button.text}",
+                                                                            "buttonStyle": "outlined",
+                                                                            "theme": "light",
+                                                                            "primaryAction": {
+                                                                                "type": "OpenURL",
+                                                                                "source": "${data.button.OpenURL}"
+                                                                            },
+                                                                            "width": "100%"
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "type": "ScrollView",
+                                                                    "width": "90%",
+                                                                    "height": "30%",
+                                                                    "item": [
+                                                                        {
+                                                                            "type": "Text",
+                                                                            "text": "${data.description}",
+                                                                            "fontSize": "${@viewportProfile == @hubRoundSmall ? '4vw' : '2vw'}",
+                                                                            "color": "black"
+                                                                        }
+                                                                    ],
+                                                                    "grow": 0.5
+                                                                }
+                                                            ],
+                                                            "alignItems": "center",
+                                                            "justifyContent": "spaceBetween"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "alignSelf": "center",
+                                    "shrink": 1
+                                },
+                                {
+                                    "type": "Container",
+                                    "width": "100vw",
+                                    "height": "10%",
+                                    "paddingLeft": "2vw",
+                                    "paddingRight": "2vw",
+                                    "items": [
+                                        {
+                                            "type": "TouchWrapper",
+                                            "display": "${payload.gridListData.previousPage.display}",
+                                            "disabled": "${payload.gridListData.previousPage.disabled}",
+                                            "onPress": "${payload.gridListData.previousPage.primaryAction}",
+                                            "item": [
+                                                {
+                                                    "type": "Text",
+                                                    "text": "${payload.gridListData.previousPage.text}",
+                                                    "fontSize": "4vw",
+                                                    "color": "blue"
+                                                }
+                                            ]
                                         },
                                         {
-                                            "when": "${customLayoutName && customLayoutName != ''}",
-                                            "type": "${customLayoutName}"
+                                            "type": "TouchWrapper",
+                                            "display": "${payload.gridListData.nextPage.display}",
+                                            "disabled": "${payload.gridListData.nextPage.disabled}",
+                                            "onPress": "${payload.gridListData.nextPage.primaryAction}",
+                                            "item": [
+                                                {
+                                                    "type": "Text",
+                                                    "text": "${payload.gridListData.nextPage.text}",
+                                                    "fontSize": "4vw",
+                                                    "color": "blue"
+                                                }
+                                            ]
                                         }
-                                    ]
+                                    ],
+                                    "direction": "row",
+                                    "justifyContent": "spaceBetween",
+                                    "alignItems": "center",
+                                    "position": "relative"
                                 }
                             ]
                         }
@@ -451,16 +319,7 @@
             {
                 "type": "AlexaGridList",
                 "id": "plantList",
-                "headerTitle": "${payload.gridListData.title}",
-                "headerBackButton": true,
-                "headerAttributionImage": "${payload.gridListData.logoUrl}",
-                "backgroundImageSource": "${payload.gridListData.backgroundImage.sources[0].url}",
-                "backgroundBlur": false,
-                "backgroundColorOverlay": false,
-                "imageAspectRatio": "standard_landscape",
-                "imageScale": "best-fill",
-                "listItems": "${payload.gridListData.listItems}",
-                "theme": "light"
+                "imageAspectRatio": "standard_landscape"
             }
         ]
     }
