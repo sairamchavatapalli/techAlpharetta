@@ -8,9 +8,12 @@ const LaunchHandler = (handlerInput) => {
 
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Hi, Welcome to Tech Alpharetta. Tech Alpharetta is a 501(c)(6) nonprofit organization located in Alpharetta, GA.
-    Its mission is to help grow technology and innovation in the City of Alpharetta. Would you like to hear the menu option?`
-    let repromptText = `"open main menu" to see the menu`;
+    let speechText = `Hi, Welcome to Tech Alpharetta. Tech Alpharetta is a 5<sub alias="zero">0</sub>1(c)(6) nonprofit organization located in Alpharetta, GA.
+    Its mission is to help grow technology and innovation in the City of Alpharetta. 
+    Tech Alpharetta is excited to announce its First Annual Tech
+    Alpharetta Golf Classic, coming September 20, 2021. For details, registration, and sponsorship options, go to: <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events/</sub> .Would you like to hear the menu option?`
+
+    let repromptText = "Would you like to hear the menu option?";
 
     if (handlerInput.hasAplSupport) {
         let data = {
@@ -18,14 +21,11 @@ const LaunchHandler = (handlerInput) => {
             title: "TECH ALPHARETTA",
             image: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             primaryText: speechText,
-            hintText: repromptText
+            hintText: `"open main menu" to see the menu`
         }
         aplResponse.buildBodyRes(responseBuilder, data)
+        speechText = ''
     }
-    else{
-        responseBuilder
-            .speak(speechText)
-    } 
 
     contexts.unshift(GC.CONTEXTS.SHOW_MENU);
 
@@ -35,6 +35,7 @@ const LaunchHandler = (handlerInput) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
+        .speak(speechText)
         .reprompt(repromptText)
         .getResponse();
 }

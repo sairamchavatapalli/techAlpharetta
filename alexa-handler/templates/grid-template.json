@@ -177,14 +177,6 @@
                                     "numbered": true,
                                     "childWidth": "${itemWidth}",
                                     "childHeight": "${itemHeight}",
-                                    "onScroll": [
-                                        {
-                                            "type": "SetValue",
-                                            "componentId": "headerdivider",
-                                            "property": "opacity",
-                                            "value": "${event.source.position == 0 ? 0 : 1}"
-                                        }
-                                    ],
                                     "items": [
                                         {
                                             "type": "Container",

@@ -8,6 +8,7 @@ const MainMenuHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `Well, we have <break time = '0.15s'/>`;
+    let repromptText = ' Please pick one to go further.'
 
     let menuData = GC.DATA.MENU_DATA
 
@@ -31,8 +32,6 @@ const MainMenuHandler = (handlerInput) => {
         })
     })
 
-    speechText += ' Which one would you like know?'
-
     if(handlerInput.hasAplSupport){
 
         let data = {
@@ -44,11 +43,9 @@ const MainMenuHandler = (handlerInput) => {
             listTitle: `Please find the main menu list. Pick one to go further.`
         }
         aplResponse.buildListRes(responseBuilder, data)
+        speechText = ''
     }
-    else {
-        responseBuilder
-            .speak(speechText)
-    }
+    else speechText += repromptText
 
     contexts.unshift(GC.CONTEXTS.MENU_ITEM);
 
@@ -58,7 +55,8 @@ const MainMenuHandler = (handlerInput) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
-            .reprompt(speechText)
+            .speak(speechText)
+            .reprompt(repromptText)
             .getResponse()
 
 }

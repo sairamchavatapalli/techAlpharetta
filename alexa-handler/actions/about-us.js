@@ -7,13 +7,14 @@ const AboutUsHandler = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Well, we have <break time = '0.15s'/>`;
-
+    let text = `Ok, Choose one of the following categories to better know about us`;
+    let repromptText = ' Which one would you like to choose?'
     let aboutUsData = GC.DATA.ABOUT_US
 
     let length = aboutUsData.list.length
 
     let listItems = []
+    let speechText = text + `<break time = '0.15s'/>`
 
     aboutUsData.list.forEach( (item, i) => {
         if(i === length - 1) speechText += `and ${item.name}.`;
@@ -31,8 +32,6 @@ const AboutUsHandler = (handlerInput) => {
         })
     })
 
-    speechText += ' Which one would you like know?'
-
     if(handlerInput.hasAplSupport){
 
         let data = {
@@ -42,14 +41,12 @@ const AboutUsHandler = (handlerInput) => {
             listItems,
             headerBackButton: true,
             count: listItems.length,
-            listTitle: `Please find list. Select one to know more about us.`
+            listTitle: text
         }
         aplResponse.buildListRes(responseBuilder, data)
+        speechText = ''
     }
-    else {
-        responseBuilder
-            .speak(speechText)
-    }
+    else speechText += repromptText
 
     contexts.unshift(GC.CONTEXTS.ABOUT_US);
 
@@ -59,7 +56,8 @@ const AboutUsHandler = (handlerInput) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
-            .reprompt(speechText)
+            .speak(speechText)
+            .reprompt(repromptText)
             .getResponse()
 }
 

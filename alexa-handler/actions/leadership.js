@@ -9,6 +9,7 @@ const LeadershipHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `Ok, Here is our leaders <break time = '0.15s'/>`;
+    let repromptText = ' Which one would you like to know?'
 
     let leaderShipData = GC.DATA.LEADERSHIP
 
@@ -33,7 +34,7 @@ const LeadershipHandler = (handlerInput) => {
         })
     })
 
-    speechText += ' Which one would you like know?'
+    speechText += repromptText
 
     if(handlerInput.hasAplSupport){
 
@@ -56,7 +57,7 @@ const LeadershipHandler = (handlerInput) => {
 
     return responseBuilder
             .speak(speechText)
-            .reprompt(speechText)
+            .reprompt(repromptText)
             .getResponse()
 }
 
@@ -81,12 +82,12 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
+    let repromptText = 'What else i can do next?'
     let leaderData = GC.DATA.LEADERSHIP.list
 
     let leaderFound = leaderData.find( data => data.id === leaderName);
     if(!leaderFound) speechText = `Sorry, ${leaderName} is not found. Please try say leaders to see the leaders`
     else {
-        speechText = leaderFound.ssmlText
         if (handlerInput.hasAplSupport) {
             let data = {
                 backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
@@ -99,10 +100,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
             }
             aplResponse.buildBodyRes(responseBuilder, data)
         }
-        else{
-            responseBuilder
-                .speak(speechText)
-        } 
+        else speechText = leaderFound.ssmlText + repromptText
         contexts.unshift(GC.CONTEXTS.LEADER_INFO);
 
     }
@@ -112,7 +110,8 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
-        .reprompt(speechText)
+        .speak(speechText)
+        .reprompt(repromptText)
         .getResponse();
 }
 

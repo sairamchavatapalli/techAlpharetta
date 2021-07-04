@@ -45,8 +45,9 @@ const previousNextPage = (handlerInput, type, page = 0) => {
             .getResponse()
 }
 
-const createData = (memData) => {
-    let speechText = `Well, we have <break time = '0.15s'/>`;
+const createData = (memData, pageData) => {
+    let speechText = `Ok, Here are more <break time = '0.15s'/>.`
+    if(pageData.curPage === 0) speechText = `Here is our members <break time = '0.15s'/>`;
     let listItems = [];
     let length = memData.length;
     memData.forEach( (item, i) => {
@@ -63,6 +64,7 @@ const createData = (memData) => {
             }
         })
     })
+    speechText += ' Click on Visit Website button to redirect to website or say "go back" return back to about us'
     return {
         speechText, listItems
     }
@@ -70,6 +72,7 @@ const createData = (memData) => {
 
 const displayMembers = (handlerInput, memData, pageData) => {
     const { responseBuilder, attributesManager } = handlerInput;
+    let repromptText = 'What else i can do?'
 
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
@@ -94,14 +97,22 @@ const displayMembers = (handlerInput, memData, pageData) => {
 
     return responseBuilder
             .speak(speechText)
-            .reprompt(speechText)
+            .reprompt(repromptText)
             .getResponse()
 
     
 }
 
 const MembersHandler = (handlerInput) => {
-    return previousNextPage(handlerInput)
+    if(handlerInput.hasAplSupport) return previousNextPage(handlerInput);
+    else {
+        let speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/';
+        let repromptText = "What else i can do now?";
+        return handlerInput.responseBuilder
+                .speak(speechText)
+                .reprompt(repromptText)
+                .getResponse()
+    }
 }
 
 module.exports = {
