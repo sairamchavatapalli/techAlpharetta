@@ -2,12 +2,14 @@ const listTemplate = require('./templates/list-template.json');
 const listImgHorTemplate = require('./templates/list-img-horizontal.json')
 const pageTemplate = require('./templates/page-template.json');
 const textTemplate = require('./templates/text-template.json');
+const textHorScrollTemplate = require('./templates/text-horz-scroll.json');
 const bodyTemplate = require('./templates/body-template.json');
 const gridTemplate = require('./templates/grid-template.json');
 const videoTemplate = require('./templates/video-template.json');
 
 const { generatePageDs } = require('./data-sources/page-temp-ds');
 const { generateTextDs } = require('./data-sources/text-temp-ds');
+const { generateTextHorScrollDs } = require('./data-sources/text-horz-scroll-temp');
 const { generateBodyDs } = require('./data-sources/body-temp-ds');
 const { generateListDs } = require('./data-sources/list-temp-ds');
 const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds')
@@ -31,6 +33,27 @@ const buildTextRes = (responseBuilder, data, token = "launchToken") => {
         token: token,
         document: textTemplate,
         datasources:  generateTextDs(data)
+    })
+}
+
+const buildTextHorScrollRes = (responseBuilder, data, token = "historyToken") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.0',
+        token: token,
+        document: textHorScrollTemplate,
+        datasources:  generateTextHorScrollDs(data)
+    }).addDirective({
+        type: 'Alexa.Presentation.APL.ExecuteCommands',
+        token: token,
+        commands: [
+            {
+                type: 'SpeakItem',
+                componentId: 'Narrative',
+                highlightMode: 'line',
+                align: 'last'
+            }
+        ]
     })
 }
 
@@ -114,6 +137,6 @@ const buildListImgHorRes = (responseBuilder, data, token = "listImg") => {
 
 
 module.exports = {
-    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes, 
-    buildVideoRes, buildListImgHorRes
+    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes,
+    buildTextHorScrollRes, buildVideoRes, buildListImgHorRes
 }

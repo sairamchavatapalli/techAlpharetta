@@ -5,7 +5,8 @@
     "ABOUT_US": "about-us",
     "LEADERSHIP": "leadership",
     "LEADER_INFO": "leader-info",
-    "MEMBERS": "members"
+    "MEMBERS": "members",
+    "HISTORY": "history"
   },
   "DATA": {
     "MENU_DATA": {
@@ -276,6 +277,37 @@
           "short_text": "Dale Sizemore is a serial entrepreneur and serves as Director of Operations for Tech Alpharetta.",
           "htmlText": "Dale Sizemore is a serial entrepreneur and serves as Director of Operations for Tech Alpharetta. He was Vice President of a Venture Capital Fund, has been a mentor and judge at multiple pitch contests and was recognized as an international thought leader by Innostars and the International Tech Transfer Network, where he joins 140 representatives from countries around the world.. He brings experience working with startups, mentoring, international relationships and connections as a resource to help early stage company members of Tech Alpharetta. <br><br> Dale helped edit Guy Kawasaki’s “Art of the Start 2.0”, an industry leading book on startup advice by the former Chief Evangelist for Apple and was invited to review Guy’s latest book “Wise Guy”.",
           "ssmlText": "Dale Sizemore is a serial entrepreneur and serves as Director of Operations for Tech Alpharetta. He was Vice President of a Venture Capital Fund, has been a mentor and judge at multiple pitch contests and was recognized as an international thought leader by Innostars and the International Tech Transfer Network, where he joins 140 representatives from countries around the world.. He brings experience working with startups, mentoring, international relationships and connections as a resource to help early stage company members of Tech Alpharetta. Dale helped edit Guy Kawasaki’s “Art of the Start 2.0”, an industry leading book on startup advice by the former Chief Evangelist for Apple and was invited to review Guy’s latest book “Wise Guy”."
+        }
+      ]
+    },
+    "HISTORY": {
+      "title": "HISTORY",
+      "text": "Tech Alpharetta (previously the Alpharetta Technology Commission), the first organization of its kind in Georgia, was established in 2012 by the City of Alpharetta and is an independent, 501(c)(6) nonprofit organization today. At the time of the organization’s founding, Alpharetta’s predominant industry was technology, and technology continues to be Alpharetta’s primary industry today.",
+      "ssmlText": "Tech Alpharetta (previously the Alpharetta Technology Commission), the first organization of its kind in Georgia, was established in 2012 by the City of Alpharetta and is an independent, 501(c)(6) nonprofit organization today. At the time of the organization’s founding, Alpharetta’s predominant industry was technology, and technology continues to be Alpharetta’s primary industry today.",
+      "list": [
+        {
+          "name": "The ATC was formed",
+          "description": "In 2012, the City of Alpharetta formed the Alpharetta Technology Commission (“ATC”). The ATC consisted of a strategic advisory board of local tech C-levels charged with identifying and pursue key investment opportunities and policy decisions for the City’s technology companies and its robust technology sector."
+        },
+        {
+          "name": "ATC Becomes a Non-Profit",
+          "description": "In late 2014, ATC became an independent, 501c(6) nonprofit."
+        },
+        {
+          "name": "Tech Alpharetta’s Innovation Center Opens",
+          "description": "In August 2015, Tech Alpharetta opened its startup incubator in a city-owned building in downtown Alpharetta. Our incubator is home to more than 50 startups."
+        },
+        {
+          "name": "ATC becomes “Tech Alpharetta”",
+          "description": "The ATC changed its name to “Tech Alpharetta” in September 2017, to reflect the growth and evolution of the organization."
+        },
+        {
+          "name": "GATN Merges with Tech Alpharetta",
+          "description": "In 2018, the Greater Alpharetta Tech Network (GATN), a nonprofit organization hosting tech thought leadership in Alpharetta, merged with Tech Alpharetta"
+        },
+        {
+          "name": "What is Tech Alpharetta today?",
+          "description": "Today, Tech Alpharetta’s mission remains the same but we now include three service pillars:  Startup Incubator (Tech Alpharetta Innovation Center); Tech Events; Our Strategic Board."
         }
       ]
     }

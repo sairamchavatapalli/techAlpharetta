@@ -127,6 +127,15 @@
                         "choose {leaderName}",
                         "select {leaderName}"
                     ]
+                },
+                {
+                    "name": "HistoryIntent",
+                    "slots": [],
+                    "samples": [
+                        "history",
+                        "show history",
+                        "open history"
+                    ]
                 }
             ],
             "types": [
