@@ -107,7 +107,8 @@ const MembersHandler = (handlerInput) => {
     if(handlerInput.hasAplSupport) return previousNextPage(handlerInput);
     else {
         let speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/';
-        let repromptText = "What else i can do now?";
+        let repromptText = " What else i can do now?";
+        speechText += repromptText
         return handlerInput.responseBuilder
                 .speak(speechText)
                 .reprompt(repromptText)

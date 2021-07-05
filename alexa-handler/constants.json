@@ -283,7 +283,7 @@
     "HISTORY": {
       "title": "HISTORY",
       "text": "Tech Alpharetta (previously the Alpharetta Technology Commission), the first organization of its kind in Georgia, was established in 2012 by the City of Alpharetta and is an independent, 501(c)(6) nonprofit organization today. At the time of the organization’s founding, Alpharetta’s predominant industry was technology, and technology continues to be Alpharetta’s primary industry today.",
-      "ssmlText": "Tech Alpharetta (previously the Alpharetta Technology Commission), the first organization of its kind in Georgia, was established in 2012 by the City of Alpharetta and is an independent, 501(c)(6) nonprofit organization today. At the time of the organization’s founding, Alpharetta’s predominant industry was technology, and technology continues to be Alpharetta’s primary industry today.",
+      "ssmlText": "Tech Alpharetta (previously the Alpharetta Technology Commission), the first organization of its kind in Georgia, was established in <say-as interpret-as='cardinal'>2012</say-as> by the City of Alpharetta and is an independent, 5<sub alias='zero'>0</sub>1(c)(6) nonprofit organization today. At the time of the organization’s founding, Alpharetta’s predominant industry was technology, and technology continues to be Alpharetta’s primary industry today.",
       "list": [
         {
           "name": "The ATC was formed",

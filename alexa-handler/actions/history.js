@@ -6,7 +6,7 @@ const HistoryHandler = (handlerInput) => {
     const sessionAttributes = attributesManager.getSessionAttributes();
 
     let contexts = sessionAttributes.contexts || []
-    let repromptText = 'What else i can do for you?';
+    let repromptText = ' What else i can do for you?';
     let speechText = ''
     let historyData = GC.DATA.HISTORY
     if (handlerInput.hasAplSupport) {
