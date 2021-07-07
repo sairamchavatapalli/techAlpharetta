@@ -8,11 +8,12 @@ const { RepeatHandler } = require('./repeat');
 const { AboutUsHandler } = require('./about-us');
 const { LeadershipHandler, LeaderInfoHandler, displayLeaderInfo } = require('./leadership');
 const { MembersHandler, previousNextPage } = require('./members');
-const { HistoryHandler } = require('./history')
+const { HistoryHandler } = require('./history');
+const { ContactInfoHandler } = require('./contact-info')
 
 module.exports = {
     MainMenuHandler, AboutUsHandler, LeadershipHandler, LeaderInfoHandler, displayLeaderInfo,
-    MembersHandler, previousNextPage, HistoryHandler,
+    MembersHandler, previousNextPage, HistoryHandler, ContactInfoHandler,
     CancelAndStopHandler, FallbackHandler, NoHandler, HelpHandler, LaunchHandler, 
     RepeatHandler
 }

@@ -104,15 +104,6 @@
                     ]
                 },
                 {
-                    "name": "HistoryIntent",
-                    "slots": [],
-                    "samples": [
-                        "history",
-                        "show history",
-                        "open history"
-                    ]
-                },
-                {
                     "name": "leaderInfoIntent",
                     "slots": [
                         {
@@ -135,6 +126,18 @@
                         "history",
                         "show history",
                         "open history"
+                    ]
+                },
+                {
+                    "name": "ContactInfoIntent",
+                    "slots": [],
+                    "samples": [
+                        "show contact info",
+                        "contact us",
+                        "how to contact you",
+                        "how to reach you",
+                        "contact info",
+                        "open contact info"
                     ]
                 }
             ],

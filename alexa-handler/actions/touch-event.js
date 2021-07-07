@@ -24,6 +24,7 @@ const TouchHandler = (handlerInput) => {
         let curContext = contexts[0];
         if( curContext === GC.CONTEXTS.MENU_ITEM){
             if(argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
+            else if(argument === "contactInfo") return intents.ContactInfoHandler(handlerInput)
         }
         else if( curContext === GC.CONTEXTS.ABOUT_US){
             if(argument === "leadership") return intents.LeadershipHandler(handlerInput);

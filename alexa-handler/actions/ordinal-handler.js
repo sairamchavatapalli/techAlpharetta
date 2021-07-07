@@ -8,6 +8,7 @@ const menuOrdinal = (handlerInput, number) => {
     else if(number === 1) return intents.EventsHandler(handlerInput)
     else if(number === 2) return intents.GmsdcTvHandler(handlerInput)
     else if(number === 3) return intents.AboutUsHandler(handlerInput);
+    else if(number === 4) return intents.ContactInfoHandler(handlerInput);
 
     return responseBuilder
       .speak(speechText)

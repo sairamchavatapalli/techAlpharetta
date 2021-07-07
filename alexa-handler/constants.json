@@ -6,7 +6,8 @@
     "LEADERSHIP": "leadership",
     "LEADER_INFO": "leader-info",
     "MEMBERS": "members",
-    "HISTORY": "history"
+    "HISTORY": "history",
+    "CONTACT_INFO": "contact-info"
   },
   "DATA": {
     "MENU_DATA": {

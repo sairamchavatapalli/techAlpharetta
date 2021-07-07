@@ -2,6 +2,7 @@ const listTemplate = require('./templates/list-template.json');
 const listImgHorTemplate = require('./templates/list-img-horizontal.json')
 const pageTemplate = require('./templates/page-template.json');
 const textTemplate = require('./templates/text-template.json');
+const contactInfoTemplate = require('./templates/contact-info-template.json');
 const textHorScrollTemplate = require('./templates/text-horz-scroll.json');
 const bodyTemplate = require('./templates/body-template.json');
 const gridTemplate = require('./templates/grid-template.json');
@@ -10,6 +11,7 @@ const videoTemplate = require('./templates/video-template.json');
 const { generatePageDs } = require('./data-sources/page-temp-ds');
 const { generateTextDs } = require('./data-sources/text-temp-ds');
 const { generateTextHorScrollDs } = require('./data-sources/text-horz-scroll-temp');
+const { generateContactInfoDs } =  require('./data-sources/contact-info-temp-ds')
 const { generateBodyDs } = require('./data-sources/body-temp-ds');
 const { generateListDs } = require('./data-sources/list-temp-ds');
 const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds')
@@ -114,6 +116,15 @@ const buildGridRes = (responseBuilder, data, token = "launchToken") => {
         datasources: generateGridDs(data)
     })
 }
+const buildContactInfoRes = (responseBuilder, data, token = "launchToken") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.0',
+        token: token,
+        document: contactInfoTemplate,
+        datasources: generateContactInfoDs(data)
+    })
+}
 
 const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
     responseBuilder.addDirective({
@@ -138,5 +149,5 @@ const buildListImgHorRes = (responseBuilder, data, token = "listImg") => {
 
 module.exports = {
     buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes,
-    buildTextHorScrollRes, buildVideoRes, buildListImgHorRes
+    buildTextHorScrollRes, buildVideoRes, buildListImgHorRes, buildContactInfoRes
 }
