@@ -1,0 +1,148 @@
+{
+    "type": "APL",
+    "version": "1.4",
+    "settings": {},
+    "theme": "dark",
+    "import": [
+        {
+            "name": "alexa-styles",
+            "version": "1.1.0"
+        },
+        {
+            "name": "alexa-layouts",
+            "version": "1.2.0"
+        },
+        {
+            "name": "alexa-viewport-profiles",
+            "version": "1.1.0"
+        }
+    ],
+    "resources": [],
+    "styles": {},
+    "onMount": [],
+    "graphics": {},
+    "commands": {},
+    "layouts": {},
+    "mainTemplate": {
+        "parameters": [
+            "payload"
+        ],
+        "items": [
+            {
+                "type": "Container",
+                "width": "100vw",
+                "height": "100vh",
+                "items": [
+                    {
+                        "type": "AlexaBackground",
+                        "backgroundImageSource": "${payload.templateData.backgroundImage}"
+                    },
+                    {
+                        "type": "AlexaHeader",
+                        "headerTitle": "${payload.templateData.title}",
+                        "headerBackButton": "${payload.templateData.headerBackButton ? true : false}",
+                        "headerAttributionImage": "${payload.templateData.logoUrl}",
+                        "headerSubtitle": "${payload.templateData.subtitle}",
+                        "width": "100vw"
+                    },
+                    {
+                        "type": "ScrollView",
+                        "height": "100%",
+                        "width": "100%",
+                        "grow": 1,
+                        "shrink": 1,
+                        "item": [
+                            {
+                                "type": "Container",
+                                "paddingLeft": "@spacing2XLarge",
+                                "paddingRight": "@spacing2XLarge",
+                                "data": "${payload.templateData.properties.categories}",
+                                "items": [
+                                    {
+                                        "type": "Container",
+                                        "paddingTop": "${index > 0 ? @spacingLarge : 0}",
+                                        "items": [
+                                            {
+                                                "type": "Text",
+                                                "onMount": [
+                                                    {
+                                                        "type": "SpeakItem",
+                                                        "sequencer": "FTW"
+                                                    }
+                                                ],
+                                                "paddingBottom": "@spacingSmall",
+                                                "textAlign": "${@viewportProfile == @hubRoundSmall ? 'center' : 'left'}",
+                                                "fontWeight": "@fontWeightBold",
+                                                "fontSize": "5vh",
+                                                "text": "${data.headline}",
+                                                "color": "#0094e3"
+                                            },
+                                            {
+                                                "type": "Sequence",
+                                                "width": "100%",
+                                                "data": "${data.items}",
+                                                "scrollDirection": "horizontal",
+                                                "items": [
+                                                    {
+                                                        "type": "Container",
+                                                        "spacing": "@spacingSmall",
+                                                        "items": [
+                                                            {
+                                                                "type": "TouchWrapper",
+                                                                "width": 200,
+                                                                "height": 200,
+                                                                "item": [
+                                                                    {
+                                                                        "type": "Image",
+                                                                        "width": 200,
+                                                                        "height": 200,
+                                                                        "source": "${data.source}",
+                                                                        "scale": "best-fit"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Container",
+                        "when": "${@viewportProfile != @hubRoundSmall}",
+                        "width": "100%",
+                        "height": "12%",
+                        "paddingLeft": "2vw",
+                        "paddingRight": "2vw",
+                        "direction": "row",
+                        "items": [
+                            {
+                                "type": "Text",
+                                "width": "75%",
+                                "text": "${payload.templateData.hintText}",
+                                "fontWeight": "100",
+                                "fontSize": "3vw",
+                                "textAlign": "left",
+                                "textAlignVertical": "auto"
+                            },
+                            {
+                                "type": "Image",
+                                "height": "100%",
+                                "source": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
+                                "align": "bottom",
+                                "scale": "best-fit",
+                                "grow": 1
+                            }
+                        ],
+                        "alignItems": "center",
+                        "justifyContent": "spaceEvenly"
+                    }
+                ]
+            }
+        ]
+    }
+}

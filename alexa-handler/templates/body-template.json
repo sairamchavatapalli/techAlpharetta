@@ -19,14 +19,12 @@
               },
               {
                 "when": "${state.karaoke}",
-                "color": "white",
-                "fontWeight": 700
-              },
-              {
+                "color": "white"
+            },
+            {
                 "when": "${state.karaokeTarget}",
-                "color": "#ADD8E6",
-                "fontWeight": 100
-              }
+                "color": "#00b0e6"
+            }
             ]
         }
     },

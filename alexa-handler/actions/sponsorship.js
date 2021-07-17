@@ -1,0 +1,107 @@
+const GC = require('../constants.json');
+const aplResponse = require('../apl-response')
+
+const SponsorshipIntentHandler = (handlerInput) => {
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = `Choose one of the following categories to know about us.`;
+    let repromptText = ' Please select one to go further.'
+
+    let sponsorsData = GC.DATA.SPONSORS_MENU
+
+    let length = sponsorsData.list.length
+
+    let listItems = []
+
+    sponsorsData.list.forEach( (item, i) => {
+        if(i === length - 1) speechText += `and ${item.name}.`;
+        else speechText += `${item.name}, `;
+
+        listItems.push({
+            ordinalNumber: i+1,
+            primaryText: "<speak>"+item.name+"</speak>",
+            primaryAction: [
+                {
+                    "type": "SendEvent",
+                    "arguments": [item.id]
+                }
+            ]
+        })
+    })
+
+    if(handlerInput.hasAplSupport){
+
+        let data = {
+            title: sponsorsData.title,
+            hintText: '"show current sponsors"',
+            backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
+            listItems,
+            headerBackButton: true,
+            count: listItems.length,
+            listTitle: `Select one of the categories to know about us.`
+        }
+        aplResponse.buildListRes(responseBuilder, data)
+        speechText = ''
+    }
+    else speechText += repromptText
+
+    contexts.unshift(GC.CONTEXTS.SPONSORS_LIST);
+
+    sessionAttributes.contexts = contexts
+    sessionAttributes.repeatSpeech = speechText
+
+    attributesManager.setSessionAttributes(sessionAttributes)
+
+    return responseBuilder
+            .speak(speechText)
+            .reprompt(repromptText)
+            .getResponse()
+
+}
+
+const CurrentSponsorsHandler = ( handlerInput ) => {
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = `Here is our sponsors. For more details please visit <sub alias="tech alpharetta.com slash current sponsors">https://techalpharetta.com/current-sponsors/</sub>`;
+    let repromptText = 'Please say go back to return back to sponsors menu'
+
+    let currentSponsorsData = GC.DATA.CURRENT_SPONSORS
+
+    if(handlerInput.hasAplSupport){
+
+        let data = {
+            title: currentSponsorsData.title,
+            hintText: '"go back"',
+            backgroundImage : "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/mbeDataBG.jpg",
+            listItems : currentSponsorsData.list,
+            headerBackButton: true,
+            logoUrl: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
+        }
+        aplResponse.buildGridHorVerRes(responseBuilder, data)
+    }
+
+    contexts.unshift(GC.CONTEXTS.CURRENT_SPONSORS);
+
+    sessionAttributes.contexts = contexts
+    sessionAttributes.repeatSpeech = speechText
+
+    attributesManager.setSessionAttributes(sessionAttributes)
+
+    return responseBuilder
+            .speak(speechText)
+            .reprompt(repromptText)
+            .getResponse()
+
+
+}
+
+module.exports = {
+    SponsorshipIntentHandler,
+    CurrentSponsorsHandler
+}

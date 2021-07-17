@@ -10,9 +10,10 @@ const GoBackHandler = (handlerInput, arguments) => {
 
     if(contexts.length > 0){
         let curContext = contexts[0];
-        if(curContext === GC.CONTEXTS.ABOUT_US || curContext === GC.CONTEXTS.CONTACT_INFO) return intents.MainMenuHandler(handlerInput);
+        if(curContext === GC.CONTEXTS.ABOUT_US || curContext === GC.CONTEXTS.CONTACT_INFO || curContext === GC.CONTEXTS.SPONSORS_LIST) return intents.MainMenuHandler(handlerInput);
         else if(curContext === GC.CONTEXTS.LEADERSHIP || curContext === GC.CONTEXTS.MEMBERS || curContext === GC.CONTEXTS.HISTORY) return intents.AboutUsHandler(handlerInput);
         else if(curContext === GC.CONTEXTS.LEADER_INFO) return intents.LeadershipHandler(handlerInput)
+        else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS) return intents.SponsorshipIntentHandler(handlerInput)
     }
 
     return responseBuilder

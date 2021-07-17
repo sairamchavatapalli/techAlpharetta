@@ -16,6 +16,8 @@ actionMap.set('leaderInfoIntent', actions.LeaderInfoHandler);
 actionMap.set('MembersIntent', actions.MembersHandler);
 actionMap.set('HistoryIntent', actions.HistoryHandler);
 actionMap.set('ContactInfoIntent', actions.ContactInfoHandler);
+actionMap.set('SponsorshipIntent', actions.SponsorshipIntentHandler);
+actionMap.set('CurrentSponsorsIntent', actions.CurrentSponsorsHandler);
 actionMap.set('OrdinalIntent', OrdinalHandler);
 actionMap.set('GoBackIntent', GoBackHandler);
 actionMap.set('MoreIntent', MoreIntentHandler);

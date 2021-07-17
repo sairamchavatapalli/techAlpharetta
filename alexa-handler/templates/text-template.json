@@ -32,7 +32,7 @@
                     },
                     {
                         "type": "AlexaHeader",
-                        "headerAttributionImage": "https://gmsdc.s3.amazonaws.com/InfosmartGMSDC.png",
+                        "headerAttributionImage": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
                         "headerTitle": "${payload.normalText.title}",
                         "headerBackButton": true,
                         "headerBackButtonCommand": "${payload.normalText.headerBackButtonCommand}"

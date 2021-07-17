@@ -24,6 +24,7 @@ const TouchHandler = (handlerInput) => {
         let curContext = contexts[0];
         if( curContext === GC.CONTEXTS.MENU_ITEM){
             if(argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
+            else if(argument === "sponsorship") return intents.SponsorshipIntentHandler(handlerInput)
             else if(argument === "contactInfo") return intents.ContactInfoHandler(handlerInput)
         }
         else if( curContext === GC.CONTEXTS.ABOUT_US){
@@ -37,6 +38,11 @@ const TouchHandler = (handlerInput) => {
         else if(curContext === GC.CONTEXTS.MEMBERS){
             let curPage = arguments[1];
             return intents.previousNextPage(handlerInput, argument, curPage)
+        }
+        else if( curContext === GC.CONTEXTS.SPONSORS_LIST){
+            if(argument === "currentSponsors") return intents.CurrentSponsorsHandler(handlerInput);
+            // else if(argument === "members") return intents.MembersHandler(handlerInput)
+            // else if(argument === "history") return intents.HistoryHandler(handlerInput)
         }
     }
 

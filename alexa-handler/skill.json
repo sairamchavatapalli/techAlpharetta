@@ -139,6 +139,26 @@
                         "contact info",
                         "open contact info"
                     ]
+                },
+                {
+                    "name": "SponsorshipIntent",
+                    "slots": [],
+                    "samples": [
+                        "sponsorship",
+                        "show sponsorship",
+                        "open sponsorship"
+                    ]
+                },
+                {
+                    "name": "CurrentSponsorsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show current sponsors",
+                        "current sponsors",
+                        "who are tech alpharetta current sponsors",
+                        "who are the current sponsors",
+                        "open current sponsors"
+                    ]
                 }
             ],
             "types": [

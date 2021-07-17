@@ -6,7 +6,7 @@ const generateTextDs = (data) => {
             "type": "object",
             "objectId": "lt1Metadata",
             "bgImg": data.bgImg,
-            "logoUrl": "https://gmsdc.s3.amazonaws.com/InfosmartGMSDC.png",
+            "logoUrl": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
             "title": data.title,
             "text": data.text,
             "hintText": data.hintText,

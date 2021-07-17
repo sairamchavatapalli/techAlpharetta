@@ -9,7 +9,7 @@ const generateContactInfoDs = ( data ) => {
             "subtitle": "" ,
             "call": {
                 "text": "Call Us",
-                "number": "3993949394"
+                "number": "678.664.7958"
             },
             "contactUs": {
                 "text": "Contact Us",
