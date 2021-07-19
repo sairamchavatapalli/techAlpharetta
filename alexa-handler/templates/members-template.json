@@ -1,0 +1,173 @@
+{
+    "type": "APL",
+    "version": "1.6",
+    "license": "Copyright 2021 Amazon.com, Inc. or its affiliates. All Rights Reserved.\nSPDX-License-Identifier: LicenseRef-.amazon.com.-AmznSL-1.0\nLicensed under the Amazon Software License  http://aws.amazon.com/asl/",
+    "theme": "dark",
+    "import": [
+        {
+            "name": "alexa-layouts",
+            "version": "1.3.0"
+        }
+    ],
+    "resources": [],
+    "layouts": {},
+    "mainTemplate": {
+        "parameters": [
+            "payload"
+        ],
+        "items": [
+            {
+                "type": "Container",
+                "width": "100vw",
+                "height": "100vh",
+                "items": [
+                    {
+                        "type": "AlexaBackground",
+                        "backgroundColor": "white"
+                    },
+                    {
+                        "type": "AlexaHeader",
+                        "headerTitle": "${payload.membersData.title}",
+                        "headerBackButton": "${payload.membersData.headerBackButton ? true : false}",
+                        "headerAttributionImage": "${payload.membersData.logoUrl}",
+                        "headerSubtitle": "${payload.membersData.subtitle}",
+                        "theme": "light",
+                        "width": "100vw"
+                    },
+                    {
+                        "items": [
+                            {
+                                "item": [
+                                    {
+                                        "item": [
+                                            {
+                                                "items": [
+                                                    {
+                                                        "type": "Frame",
+                                                        "width": "100%",
+                                                        "height": "100%",
+                                                        "borderWidth": "3",
+                                                        "borderColor": "#ccc",
+                                                        "items": [
+                                                            {
+                                                                "type": "Container",
+                                                                "width": "100%",
+                                                                "height": "100%",
+                                                                "items": [
+                                                                    {
+                                                                        "type": "Image",
+                                                                        "width": "100%",
+                                                                        "height": "25%",
+                                                                        "source": "${data.image}",
+                                                                        "scale": "best-fit"
+                                                                    },
+                                                                    {
+                                                                        "type": "Frame",
+                                                                        "width": "80%",
+                                                                        "borderColor": "#ccc",
+                                                                        "borderWidth": "1"
+                                                                    },
+                                                                    {
+                                                                        "text": "${data.name}",
+                                                                        "color": "black",
+                                                                        "fontSize": "4vw",
+                                                                        "type": "Text"
+                                                                    },
+                                                                    {
+                                                                        "type": "Container",
+                                                                        "item": [
+                                                                            {
+                                                                                "type": "AlexaButton",
+                                                                                "buttonText": "${data.button.text}",
+                                                                                "buttonStyle": "outlined",
+                                                                                "theme": "light",
+                                                                                "primaryAction": {
+                                                                                    "type": "OpenURL",
+                                                                                    "source": "${data.button.OpenURL}"
+                                                                                },
+                                                                                "width": "100%"
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "type": "ScrollView",
+                                                                        "width": "90%",
+                                                                        "height": "30%",
+                                                                        "item": [
+                                                                            {
+                                                                                "type": "Text",
+                                                                                "text": "${data.description}",
+                                                                                "fontSize": "${@viewportProfile == @hubRoundSmall ? '4vw' : '2vw'}",
+                                                                                "color": "black"
+                                                                            }
+                                                                        ],
+                                                                        "grow": 0.5
+                                                                    }
+                                                                ],
+                                                                "alignItems": "center",
+                                                                "justifyContent": "spaceBetween"
+                                                            }
+                                                        ]
+                                                    }
+                                                ],
+                                                "direction": "column",
+                                                "type": "Container",
+                                                "opacity": 1,
+                                                "width": "30%",
+                                                "height": "100%",
+                                                "spacing": "4vw"
+                                            }
+                                        ],
+                                        "data": "${data.subItems}",
+                                        "scrollDirection": "horizontal",
+                                        "snap": "start",
+                                        "type": "Sequence",
+                                        "disabled": true,
+                                        "width": "100%",
+                                        "height": "100%"
+                                    }
+                                ],
+                                "direction": "column",
+                                "justifyContent": "spaceAround",
+                                "type": "Container",
+                                "width": "100%",
+                                "height": "100%",
+                                "padding": "20px"
+                            }
+                        ],
+                        "data": "${payload.membersData.listItems}",
+                        "pageDirection": "horizontal",
+                        "onPageChanged": [
+                            {
+                                "type": "SetValue",
+                                "componentId": "rectangleHubPageCounterId",
+                                "property": "text",
+                                "value": "${event.source.value + 1}"
+                            }
+                        ],
+                        "type": "Pager",
+                        "width": "100%",
+                        "height": "70vh",
+                        "grow": 1
+                    },
+                    {
+                        "items": [
+                            {
+                                "type": "AlexaPageCounter",
+                                "currentPageComponentId": "rectangleHubPageCounterId",
+                                "totalPages": "${payload.membersData.count}",
+                                "theme": "light"
+                            }
+                        ],
+                        "justifyContent": "center",
+                        "type": "Container",
+                        "width": "100%",
+                        "height": "10vh"
+                    }
+                ],
+                "alignItems": "start",
+                "justifyContent": "spaceAround"
+            }
+        ]
+    }
+}
