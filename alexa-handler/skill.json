@@ -120,6 +120,18 @@
                     ]
                 },
                 {
+                    "name": "MentorsIntent",
+                    "slots": [],
+                    "samples": [
+                        "mentors",
+                        "our mentors",
+                        "statup mentors",
+                        "our incubator members",
+                        "open incubator members",
+                        "show incubator members"
+                    ]
+                },
+                {
                     "name": "HistoryIntent",
                     "slots": [],
                     "samples": [

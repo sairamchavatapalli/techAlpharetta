@@ -30,6 +30,7 @@ const TouchHandler = (handlerInput) => {
         else if( curContext === GC.CONTEXTS.ABOUT_US){
             if(argument === "leadership") return intents.LeadershipHandler(handlerInput);
             else if(argument === "members") return intents.MembersHandler(handlerInput)
+            else if(argument === "mentors") return intents.MentorsHandler(handlerInput)
             else if(argument === "history") return intents.HistoryHandler(handlerInput)
         }
         else if(curContext === GC.CONTEXTS.LEADERSHIP){

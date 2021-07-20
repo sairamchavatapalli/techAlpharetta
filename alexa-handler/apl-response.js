@@ -1,26 +1,28 @@
 const listTemplate = require('./templates/list-template.json');
 const listImgHorTemplate = require('./templates/list-img-horizontal.json')
-const pageTemplate = require('./templates/page-template.json');
-const textTemplate = require('./templates/text-template.json');
 const contactInfoTemplate = require('./templates/contact-info-template.json');
 const textHorScrollTemplate = require('./templates/text-horz-scroll.json');
 const gridHorVertTemplate = require('./templates/grid-tem-hor-ver.json');
 const bodyTemplate = require('./templates/body-template.json');
 const membersTemplate = require('./templates/members-template.json');
+const mentorTemplate = require('./templates/mentor-template.json');
 const gridTemplate = require('./templates/grid-template.json');
 const videoTemplate = require('./templates/video-template.json');
+const pageTemplate = require('./templates/page-template.json');
+const textTemplate = require('./templates/text-template.json');
 
-const { generatePageDs } = require('./data-sources/page-temp-ds');
-const { generateTextDs } = require('./data-sources/text-temp-ds');
 const { generateTextHorScrollDs } = require('./data-sources/text-horz-scroll-temp');
 const { generateContactInfoDs } =  require('./data-sources/contact-info-temp-ds')
 const { generateBodyDs } = require('./data-sources/body-temp-ds');
 const { generateListDs } = require('./data-sources/list-temp-ds');
 const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds');
 const { generateGridHorVerDs } = require('./data-sources/grid-hor-vert-ds')
-const { generateGridDs } = require('./data-sources/grid-temp-ds');
 const { generateMemberDs } = require('./data-sources/members-temp-ds');
-const { generateVideoDs } = require('./data-sources/video-temp-ds')
+const { generateMentorDs } = require('./data-sources/mentor-temp-ds');
+const { generateVideoDs } = require('./data-sources/video-temp-ds');
+const { generateGridDs } = require('./data-sources/grid-temp-ds');
+const { generatePageDs } = require('./data-sources/page-temp-ds');
+const { generateTextDs } = require('./data-sources/text-temp-ds');
 
 
 const buildTextHorScrollRes = (responseBuilder, data, token = "historyToken") => {
@@ -92,16 +94,6 @@ const buildBodyRes = (responseBuilder, data, token = "launchToken") => {
     })
 }
 
-const buildGridRes = (responseBuilder, data, token = "launchToken") => {
-    responseBuilder.addDirective({
-        type: 'Alexa.Presentation.APL.RenderDocument',
-        version: '1.0',
-        token: token,
-        document: gridTemplate,
-        datasources: generateGridDs(data)
-    })
-}
-
 const buildMembersRes = (responseBuilder, data, token = "membersToken") => {
     responseBuilder.addDirective({
         type: 'Alexa.Presentation.APL.RenderDocument',
@@ -109,6 +101,16 @@ const buildMembersRes = (responseBuilder, data, token = "membersToken") => {
         token: token,
         document: membersTemplate,
         datasources: generateMemberDs(data)
+    })
+}
+
+const buildMentorRes = (responseBuilder, data, token = "mentorToken") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.0',
+        token: token,
+        document: mentorTemplate,
+        datasources: generateMentorDs(data)
     })
 }
 
@@ -172,10 +174,20 @@ const buildGridHorVerRes = (responseBuilder, data, token = "gridHorVer") => {
 //     })
 // }
 
+// const buildGridRes = (responseBuilder, data, token = "launchToken") => {
+//     responseBuilder.addDirective({
+//         type: 'Alexa.Presentation.APL.RenderDocument',
+//         version: '1.0',
+//         token: token,
+//         document: gridTemplate,
+//         datasources: generateGridDs(data)
+//     })
+// }
+
 
 
 module.exports = {
-    buildBodyRes, buildListRes, buildGridRes, buildGridHorVerRes,
-    buildMembersRes,
+    buildBodyRes, buildListRes, buildGridHorVerRes,
+    buildMembersRes, buildMentorRes,
     buildTextHorScrollRes, buildListImgHorRes, buildContactInfoRes
 }

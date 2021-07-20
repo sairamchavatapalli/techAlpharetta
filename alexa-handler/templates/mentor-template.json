@@ -1,0 +1,164 @@
+{
+    "type": "APL",
+    "version": "1.6",
+    "license": "Copyright 2021 Amazon.com, Inc. or its affiliates. All Rights Reserved.\nSPDX-License-Identifier: LicenseRef-.amazon.com.-AmznSL-1.0\nLicensed under the Amazon Software License  http://aws.amazon.com/asl/",
+    "settings": {},
+    "theme": "dark",
+    "import": [
+        {
+            "name": "alexa-layouts",
+            "version": "1.3.0"
+        }
+    ],
+    "resources": [],
+    "styles": {},
+    "onMount": [],
+    "graphics": {},
+    "commands": {},
+    "layouts": {},
+    "mainTemplate": {
+        "parameters": [
+            "payload"
+        ],
+        "items": [
+            {
+                "type": "Container",
+                "width": "100vw",
+                "height": "100vh",
+                "items": [
+                    {
+                        "type": "AlexaBackground",
+                        "backgroundImageSource": "${payload.mentorListData.backgroundImage}"
+                    },
+                    {
+                        "type": "AlexaHeader",
+                        "headerTitle": "${payload.mentorListData.title}",
+                        "headerBackButton": "${payload.mentorListData.headerBackButton ? true : false}",
+                        "headerAttributionImage": "${payload.mentorListData.logoUrl}",
+                        "headerSubtitle": "${payload.mentorListData.subtitle}",
+                        "width": "100vw"
+                    },
+                    {
+                        "grow": 1,
+                        "items": [
+                            {
+                                "data": "${payload.mentorListData.listItems}",
+                                "items": [
+                                    {
+                                        "item": [
+                                            {
+                                                "direction": "row",
+                                                "justifyContent": "spaceBetween",
+                                                "type": "Container",
+                                                "width": "100%",
+                                                "height": "100%",
+                                                "item": [
+                                                    {
+                                                        "items": [
+                                                            {
+                                                                "source": "${data.image}",
+                                                                "scale": "best-fill",
+                                                                "type": "Image",
+                                                                "width": "100%",
+                                                                "height": "65%"
+                                                            },
+                                                            {
+                                                                "text": "${data.name}",
+                                                                "color": "black",
+                                                                "fontSize": "4vw",
+                                                                "fontWeight": "700",
+                                                                "type": "Text"
+                                                            },
+                                                            {
+                                                                "text": "${data.profession}",
+                                                                "color": "black",
+                                                                "fontSize": "3vw",
+                                                                "fontWeight": "600",
+                                                                "type": "Text"
+                                                            }
+                                                        ],
+                                                        "justifyContent": "spaceBetween",
+                                                        "alignItems": "center",
+                                                        "type": "Container",
+                                                        "width": "40%",
+                                                        "height": "100%"
+                                                    },
+                                                    {
+                                                        "items": [
+                                                            {
+                                                                "item": [
+                                                                    {
+                                                                        "text": "${data.description}",
+                                                                        "color": "black",
+                                                                        "fontSize": "3vw",
+                                                                        "type": "Text"
+                                                                    }
+                                                                ],
+                                                                "type": "ScrollView",
+                                                                "height": "100%"
+                                                            }
+                                                        ],
+                                                        "justifyContent": "spaceBetween",
+                                                        "type": "Container",
+                                                        "width": "55%",
+                                                        "height": "100%"
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "borderWidth": "20",
+                                        "backgroundColor": "#f4f4f4",
+                                        "borderRadius": "25",
+                                        "type": "Frame",
+                                        "width": "80%",
+                                        "height": "100%",
+                                        "spacing": "2vw"
+                                    }
+                                ],
+                                "scrollDirection": "horizontal",
+                                "type": "Sequence",
+                                "width": "100%",
+                                "height": "100%"
+                            }
+                        ],
+                        "type": "Container",
+                        "width": "100%",
+                        "height": "70vh",
+                        "paddingLeft": "2vw",
+                        "paddingRight": "1vw"
+                    },
+                    {
+                        "type": "Container",
+                        "when": "${@viewportProfile != @hubRoundSmall}",
+                        "width": "100%",
+                        "height": "12%",
+                        "paddingLeft": "2vw",
+                        "paddingRight": "2vw",
+                        "direction": "row",
+                        "items": [
+                            {
+                                "type": "Text",
+                                "width": "75%",
+                                "text": "${payload.mentorListData.hintText}",
+                                "fontWeight": "100",
+                                "fontSize": "3vw",
+                                "textAlign": "left",
+                                "textAlignVertical": "auto"
+                            },
+                            {
+                                "type": "Image",
+                                "height": "100%",
+                                "source": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
+                                "align": "bottom",
+                                "scale": "best-fit",
+                                "grow": 1
+                            }
+                        ],
+                        "alignItems": "center",
+                        "justifyContent": "spaceEvenly"
+                    }
+                ]
+            }
+        ]
+    }
+}

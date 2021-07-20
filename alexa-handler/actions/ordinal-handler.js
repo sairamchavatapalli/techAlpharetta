@@ -21,7 +21,8 @@ const aboutUsOrdinal = (handlerInput, number) => {
     let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`
     if(number === 0) return intents.MembersHandler(handlerInput)
     else if(number === 1) return intents.LeadershipHandler(handlerInput)
-    else if(number === 2) return intents.HistoryHandler(handlerInput)
+    else if(number === 2) return intents.MentorsHandler(handlerInput)
+    else if(number === 3) return intents.HistoryHandler(handlerInput)
 
     return responseBuilder
       .speak(speechText)

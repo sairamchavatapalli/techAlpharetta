@@ -7,15 +7,16 @@ const { HelpHandler } = require('./help');
 const { RepeatHandler } = require('./repeat');
 const { AboutUsHandler } = require('./about-us');
 const { LeadershipHandler, LeaderInfoHandler, displayLeaderInfo } = require('./leadership');
-const { MembersHandler, previousNextPage } = require('./members');
+const { MembersHandler } = require('./members');
+const { MentorsHandler } = require('./mentors');
 const { HistoryHandler } = require('./history');
 const { ContactInfoHandler } = require('./contact-info');
 const { SponsorshipIntentHandler, CurrentSponsorsHandler } = require('./sponsorship')
 
 module.exports = {
     MainMenuHandler, AboutUsHandler, LeadershipHandler, LeaderInfoHandler, displayLeaderInfo,
-    MembersHandler, previousNextPage, HistoryHandler, ContactInfoHandler, SponsorshipIntentHandler,
-    CurrentSponsorsHandler,
+    MembersHandler, HistoryHandler, ContactInfoHandler, SponsorshipIntentHandler,
+    CurrentSponsorsHandler, MentorsHandler,
     CancelAndStopHandler, FallbackHandler, NoHandler, HelpHandler, LaunchHandler, 
     RepeatHandler
 }
