@@ -8,7 +8,7 @@ const MembersHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``
-    let repromptText = " What else i can do now?";
+    let repromptText = ' What do you want to do next?'
     if(handlerInput.hasAplSupport) {
         speechText = `Here is our members.`;
         let listItems = [];
@@ -41,7 +41,6 @@ const MembersHandler = (handlerInput) => {
         }
         aplResponse.buildMembersRes(responseBuilder, data)
         speechText += ' Click on Visit Website button to know more about the member or, say "go back" return back.'
-        repromptText = ' What do you want to do next?'
         contexts.unshift(GC.CONTEXTS.MEMBERS);
     }
     else  speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/';
@@ -49,7 +48,6 @@ const MembersHandler = (handlerInput) => {
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText
     
-    speechText += repromptText
     return responseBuilder
             .speak(speechText)
             .reprompt(repromptText)

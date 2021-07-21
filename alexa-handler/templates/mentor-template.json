@@ -80,7 +80,7 @@
                                                         "justifyContent": "spaceBetween",
                                                         "alignItems": "center",
                                                         "type": "Container",
-                                                        "width": "40%",
+                                                        "width": "45%",
                                                         "height": "100%"
                                                     },
                                                     {
@@ -91,6 +91,7 @@
                                                                         "text": "${data.description}",
                                                                         "color": "black",
                                                                         "fontSize": "3vw",
+                                                                        "fontWeight": "300",
                                                                         "type": "Text"
                                                                     }
                                                                 ],
@@ -100,7 +101,7 @@
                                                         ],
                                                         "justifyContent": "spaceBetween",
                                                         "type": "Container",
-                                                        "width": "55%",
+                                                        "width": "53%",
                                                         "height": "100%"
                                                     }
                                                 ]
@@ -110,7 +111,7 @@
                                         "backgroundColor": "#f4f4f4",
                                         "borderRadius": "25",
                                         "type": "Frame",
-                                        "width": "80%",
+                                        "width": "75%",
                                         "height": "100%",
                                         "spacing": "2vw"
                                     }
