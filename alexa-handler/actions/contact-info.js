@@ -10,7 +10,7 @@ const ContactInfoHandler = (handlerInput) => {
     let speechText = `You can call us at <say-as interpret-as="telephone">6786647958</say-as>, or Contact Us on our page, <sub alias="tech alpharetta.com slash contact">https://techalpharetta.com/contact</sub>, Or You can reach us on <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`;
     let repromptText = ' What else i can do now?'
 
-    if(handlerInput.hasAplSupport)  aplResponse.buildContactInfoRes(responseBuilder, '')
+    if(handlerInput.hasAplSupport)  aplResponse.buildContactInfoRes(responseBuilder, {title: "CONTACT US"})
     speechText += repromptText
 
     contexts.unshift(GC.CONTEXTS.CONTACT_INFO);

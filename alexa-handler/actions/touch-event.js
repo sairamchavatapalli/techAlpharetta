@@ -42,8 +42,8 @@ const TouchHandler = (handlerInput) => {
         }
         else if( curContext === GC.CONTEXTS.SPONSORS_LIST){
             if(argument === "currentSponsors") return intents.CurrentSponsorsHandler(handlerInput);
-            // else if(argument === "members") return intents.MembersHandler(handlerInput)
-            // else if(argument === "history") return intents.HistoryHandler(handlerInput)
+            else if(argument === "sponsorshipOptions") return intents.SponsorshipOptionsHandler(handlerInput)
+            else if(argument === "becomeSponsorship") return intents.BecomeSponsorHandler(handlerInput)
         }
     }
 

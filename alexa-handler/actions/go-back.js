@@ -13,7 +13,7 @@ const GoBackHandler = (handlerInput, arguments) => {
         if(curContext === GC.CONTEXTS.ABOUT_US || curContext === GC.CONTEXTS.CONTACT_INFO || curContext === GC.CONTEXTS.SPONSORS_LIST) return intents.MainMenuHandler(handlerInput);
         else if(curContext === GC.CONTEXTS.LEADERSHIP || curContext === GC.CONTEXTS.MEMBERS || curContext === GC.CONTEXTS.MENTORS || curContext === GC.CONTEXTS.HISTORY) return intents.AboutUsHandler(handlerInput);
         else if(curContext === GC.CONTEXTS.LEADER_INFO) return intents.LeadershipHandler(handlerInput)
-        else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS) return intents.SponsorshipIntentHandler(handlerInput)
+        else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS || curContext === GC.CONTEXTS.SPONSORSHIP_OPTIONS || curContext === GC.CONTEXTS.BECOME_SPONSOR) return intents.SponsorshipIntentHandler(handlerInput)
     }
 
     return responseBuilder

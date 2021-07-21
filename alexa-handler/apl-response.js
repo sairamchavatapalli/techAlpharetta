@@ -6,6 +6,7 @@ const gridHorVertTemplate = require('./templates/grid-tem-hor-ver.json');
 const bodyTemplate = require('./templates/body-template.json');
 const membersTemplate = require('./templates/members-template.json');
 const mentorTemplate = require('./templates/mentor-template.json');
+const sponOptionsTemplate = require('./templates/spon-options-template.json');
 const gridTemplate = require('./templates/grid-template.json');
 const videoTemplate = require('./templates/video-template.json');
 const pageTemplate = require('./templates/page-template.json');
@@ -19,6 +20,7 @@ const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds')
 const { generateGridHorVerDs } = require('./data-sources/grid-hor-vert-ds')
 const { generateMemberDs } = require('./data-sources/members-temp-ds');
 const { generateMentorDs } = require('./data-sources/mentor-temp-ds');
+const { generateSponOptionsDs } = require('./data-sources/spon-options-temp-ds');
 const { generateVideoDs } = require('./data-sources/video-temp-ds');
 const { generateGridDs } = require('./data-sources/grid-temp-ds');
 const { generatePageDs } = require('./data-sources/page-temp-ds');
@@ -143,6 +145,15 @@ const buildGridHorVerRes = (responseBuilder, data, token = "gridHorVer") => {
         datasources: generateGridHorVerDs(data)
     })
 }
+const buildSponOptionsRes = (responseBuilder, data, token = "sponOptions") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.6',
+        token: token,
+        document: sponOptionsTemplate,
+        datasources: generateSponOptionsDs(data)
+    })
+}
 
 // const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
 //     responseBuilder.addDirective({
@@ -188,6 +199,6 @@ const buildGridHorVerRes = (responseBuilder, data, token = "gridHorVer") => {
 
 module.exports = {
     buildBodyRes, buildListRes, buildGridHorVerRes,
-    buildMembersRes, buildMentorRes,
+    buildMembersRes, buildMentorRes, buildSponOptionsRes,
     buildTextHorScrollRes, buildListImgHorRes, buildContactInfoRes
 }

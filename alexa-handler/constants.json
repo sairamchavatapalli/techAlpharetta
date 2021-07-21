@@ -10,7 +10,9 @@
     "HISTORY": "history",
     "CONTACT_INFO": "contact-info",
     "SPONSORS_LIST": "sponsors-list",
-    "CURRENT_SPONSORS": "current-sponsors"
+    "CURRENT_SPONSORS": "current-sponsors",
+    "SPONSORSHIP_OPTIONS": "sponsorship-options",
+    "BECOME_SPONSOR": "become-sponsor"
   },
   "DATA": {
     "MENU_DATA": {
@@ -391,7 +393,7 @@
         },
         {
           "name": "How to Become Sponsorship",
-          "id": "becameSponsorship"
+          "id": "becomeSponsorship"
         }
       ]
     },
@@ -515,6 +517,51 @@
                 },
                 {
                     "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_vidREACH.io.png"
+                }
+            ]
+        }
+    ]
+    },
+    "SPONSORSHIP_OPTIONS": {
+      "title": "SPONSORSHIP OPTIONS",
+      "list": [
+        {
+            "headline": "Innovation Center Sponsorship",
+            "items": [
+                {
+                    "name": "Engage in and contribute to the growth of the Alpharetta Technology community"
+                },
+                {
+                    "name": "Promotion of sponsor across all Tech Alpharetta social channels"
+                },
+                {
+                    "name": "Opportunities to connect with potential startup customers, partners, and workforce"
+                },
+                {
+                    "name": "Brand recognition through the company logo on the Tech Alpharetta website"
+                },
+                {
+                    "name": "Admission to all of the Center’s startup member events"
+                },
+                {
+                    "name": "Dedicated plaque on Innovation Center’s Sponsor Wall of Fame"
+                }
+            ]
+        },
+        {
+            "headline": "Event Sponsorship",
+            "items": [
+                {
+                    "name": "4 or more admissions to each sponsored Speaker Series event for your company representatives"
+                },
+                {
+                    "name": "Sponsor recognition in event promotional materials, weekly e-newsletter to> 2800 area tech executives and on website"
+                },
+                {
+                    "name": "Verbal Recognition at Sponsored Events"
+                },
+                {
+                    "name": "For in-person events, Company may leave promotional materials/swag on each chair of sponsored event"
                 }
             ]
         }

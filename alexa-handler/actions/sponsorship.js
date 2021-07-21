@@ -101,7 +101,65 @@ const CurrentSponsorsHandler = ( handlerInput ) => {
 
 }
 
+const SponsorshipOptionsHandler = (handlerInput) => {
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = ``
+    repromptText = ' What do you want to do next?'
+    if(handlerInput.hasAplSupport) {
+        speechText = `Here is sponsorship options. Please visit tech alpharetta.com/become-a-sponsor. to know more`;
+        let sponsorshipOptionsData = GC.DATA.SPONSORSHIP_OPTIONS;
+    
+        let data = {
+            title: sponsorshipOptionsData.title,
+            hintText: '"go back"',
+            backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
+            listItems: sponsorshipOptionsData.list
+        }
+        aplResponse.buildSponOptionsRes(responseBuilder, data)
+        contexts.unshift(GC.CONTEXTS.SPONSORSHIP_OPTIONS);
+    }
+    else  speechText = 'Please visit tech alpharetta.com/become-a-sponsor. to see our sponsorship options';
+
+    sessionAttributes.contexts = contexts
+    sessionAttributes.repeatSpeech = speechText
+
+    return responseBuilder
+            .speak(speechText)
+            .reprompt(repromptText)
+            .getResponse()
+}
+const BecomeSponsorHandler = (handlerInput) => {
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = `You can become a sponsor by calling us at <say-as interpret-as="telephone">6786647958</say-as>, or Contact Us on our page, <sub alias="tech alpharetta.com slash contact">https://techalpharetta.com/contact</sub>, Or You can reach us on <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`;
+    let repromptText = ' What do you want to do next?'
+
+    if(handlerInput.hasAplSupport)  aplResponse.buildContactInfoRes(responseBuilder, {title: "BECOME SPONSOR"})
+
+    contexts.unshift(GC.CONTEXTS.BECOME_SPONSOR);
+
+    sessionAttributes.contexts = contexts
+    sessionAttributes.repeatSpeech = speechText
+
+    attributesManager.setSessionAttributes(sessionAttributes)
+
+    return responseBuilder
+            .speak(speechText)
+            .reprompt(repromptText)
+            .getResponse()
+}
+
+
 module.exports = {
     SponsorshipIntentHandler,
-    CurrentSponsorsHandler
+    CurrentSponsorsHandler,
+    SponsorshipOptionsHandler,
+    BecomeSponsorHandler
 }

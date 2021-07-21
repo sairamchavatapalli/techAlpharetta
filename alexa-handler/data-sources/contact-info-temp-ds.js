@@ -4,7 +4,7 @@ const generateContactInfoDs = ( data ) => {
             "type": "object",
             "objectId": "detailImageRightSample",
             "backgroundImage": "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
-            "title": "CONTACT US",
+            "title": data.title,
             "headerBackButton": true,
             "subtitle": "" ,
             "call": {

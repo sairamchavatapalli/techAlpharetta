@@ -162,6 +162,27 @@
                     ]
                 },
                 {
+                    "name": "SponsorshipOptionsIntent",
+                    "slots": [],
+                    "samples": [
+                        "options for sponsorship",
+                        "what are the options for sponsorship",
+                        "sponsorship options",
+                        "open sponsorship options",
+                        "show me sponsorship options"
+                    ]
+                },
+                {
+                    "name": "BecomeSponsorIntent",
+                    "slots": [],
+                    "samples": [
+                        "open how to become a sponsor",
+                        "show how to become a sponsor",
+                        "become a sponsor",
+                        "how to become a sponsor"
+                    ]
+                },
+                {
                     "name": "CurrentSponsorsIntent",
                     "slots": [],
                     "samples": [

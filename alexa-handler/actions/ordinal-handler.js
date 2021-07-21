@@ -48,8 +48,8 @@ const sponsorShipOrdinal = (handlerInput, number) => {
     const { responseBuilder } = handlerInput;
     let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
     if(number === 0) return intents.CurrentSponsorsHandler(handlerInput)
-    // else if(number === 1) return intents.LeadershipHandler(handlerInput)
-    // else if(number === 2) return intents.HistoryHandler(handlerInput)
+    else if(number === 1) return intents.SponsorshipOptionsHandler(handlerInput)
+    else if(number === 2) return intents.BecomeSponsorHandler(handlerInput)
 
     return responseBuilder
       .speak(speechText)
