@@ -417,54 +417,59 @@
                 },
                 {
                     "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_BankOfAmerica.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Hewlett+Packard+Enterprise.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LeasePlan.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Colonial+Pipeline+Company.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_pyramid.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_KORE.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LexisNexis.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hpcc.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_equifax.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_jackson.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ADP.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ZKTEco.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_park+avenue+gaming.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_stellar.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_SignStream.png"
                 }
+            ]
+        },
+        {
+            "headline": "<u>Gold</u>",
+            "items": [
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Hewlett+Packard+Enterprise.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LeasePlan.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Colonial+Pipeline+Company.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_pyramid.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_KORE.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LexisNexis.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hpcc.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_equifax.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_jackson.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ADP.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ZKTEco.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_park+avenue+gaming.png"
+              }
             ]
         },
         {
             "headline": "<u>Silver</u>",
             "items": [
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_stellar.png"
+              },
+              {
+                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_SignStream.png"
+              },
                 {
                     "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_onespring.png"
                 },
@@ -485,36 +490,12 @@
                 },
                 {
                     "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_EY.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_vidREACH.io.png"
                 }
             ]
         },
         {
-            "headline": "<u>Silver</u>",
+            "headline": "<u>Bronze</u>",
             "items": [
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_onespring.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_bitpay.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Microsoft.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Scientific+Games.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_TireHub.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hi-rez.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_EY.png"
-                },
                 {
                     "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_vidREACH.io.png"
                 }

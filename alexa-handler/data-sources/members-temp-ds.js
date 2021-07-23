@@ -5,7 +5,7 @@ const generateMemberDs = (data) => {
             "objectId": "memMetadata",
             "logoUrl": data.logoUrl ,
             "title": data.title,
-            "headerBackButtonCommand": true,
+            "headerBackButton": true,
             "count": data.totalCount,
             "listItems": data.listItems
         }

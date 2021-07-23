@@ -13,9 +13,9 @@ const MembersHandler = (handlerInput) => {
         speechText = `Here is our members.`;
         let listItems = [];
         let subItems = [];
-        let membersList = GC.DATA.MEMBERS.list;
-        let length = membersList.length;
-        membersList.forEach( (item, i) => {
+        let membersData = GC.DATA.MEMBERS;
+        let length = membersData.list.length;
+        membersData.list.forEach( (item, i) => {
             subItems.push({
                 "name": item.name,
                 "image": item.imageUrl,
@@ -35,7 +35,7 @@ const MembersHandler = (handlerInput) => {
     
         let data = {
             logoUrl:  "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
-            title: "",
+            title: membersData.title,
             totalCount: Math.ceil(length/3),
             listItems: listItems
         }
