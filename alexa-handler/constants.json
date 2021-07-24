@@ -13,7 +13,9 @@
     "CURRENT_SPONSORS": "current-sponsors",
     "SPONSORSHIP_OPTIONS": "sponsorship-options",
     "BECOME_SPONSOR": "become-sponsor",
-    "BLOGS": "blogs"
+    "BLOGS": "blogs",
+    "FAQ_LIST": "faq-list",
+    "FAQ_QUESTION": "faq-question"
   },
   "DATA": {
     "MENU_DATA": {
@@ -406,152 +408,199 @@
       "title": "CURRENT SPONSORS",
       "list": [
         {
-            "headline": "<u>Platinum</u>",
-            "items": [
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_aptum.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_AT%26T.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Flexential.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_TaylorEnglish.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_BankOfAmerica.png"
-                }
-            ]
+          "headline": "<u>Platinum</u>",
+          "items": [
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_aptum.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_AT%26T.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Flexential.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_TaylorEnglish.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_BankOfAmerica.png"
+            }
+          ]
         },
         {
-            "headline": "<u>Gold</u>",
-            "items": [
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Hewlett+Packard+Enterprise.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LeasePlan.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Colonial+Pipeline+Company.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_pyramid.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_KORE.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LexisNexis.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hpcc.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_equifax.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_jackson.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ADP.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ZKTEco.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_park+avenue+gaming.png"
-              }
-            ]
+          "headline": "<u>Gold</u>",
+          "items": [
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Hewlett+Packard+Enterprise.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LeasePlan.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Colonial+Pipeline+Company.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_pyramid.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_KORE.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_LexisNexis.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hpcc.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_equifax.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_jackson.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ADP.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_ZKTEco.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_park+avenue+gaming.png"
+            }
+          ]
         },
         {
-            "headline": "<u>Silver</u>",
-            "items": [
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_stellar.png"
-              },
-              {
-                  "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_SignStream.png"
-              },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_onespring.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_bitpay.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Microsoft.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Scientific+Games.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_TireHub.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hi-rez.png"
-                },
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_EY.png"
-                }
-            ]
+          "headline": "<u>Silver</u>",
+          "items": [
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_stellar.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_SignStream.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_onespring.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_bitpay.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Microsoft.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_Scientific+Games.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_TireHub.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_hi-rez.png"
+            },
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_EY.png"
+            }
+          ]
         },
         {
-            "headline": "<u>Bronze</u>",
-            "items": [
-                {
-                    "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_vidREACH.io.png"
-                }
-            ]
+          "headline": "<u>Bronze</u>",
+          "items": [
+            {
+              "source": "https://tech-alpharetta.s3.us-east-2.amazonaws.com/TA_vidREACH.io.png"
+            }
+          ]
         }
-    ]
+      ]
     },
     "SPONSORSHIP_OPTIONS": {
       "title": "SPONSORSHIP OPTIONS",
       "list": [
         {
-            "headline": "Innovation Center Sponsorship",
-            "items": [
-                {
-                    "name": "Engage in and contribute to the growth of the Alpharetta Technology community"
-                },
-                {
-                    "name": "Promotion of sponsor across all Tech Alpharetta social channels"
-                },
-                {
-                    "name": "Opportunities to connect with potential startup customers, partners, and workforce"
-                },
-                {
-                    "name": "Brand recognition through the company logo on the Tech Alpharetta website"
-                },
-                {
-                    "name": "Admission to all of the Center’s startup member events"
-                },
-                {
-                    "name": "Dedicated plaque on Innovation Center’s Sponsor Wall of Fame"
-                }
-            ]
+          "headline": "Innovation Center Sponsorship",
+          "items": [
+            {
+              "name": "Engage in and contribute to the growth of the Alpharetta Technology community"
+            },
+            {
+              "name": "Promotion of sponsor across all Tech Alpharetta social channels"
+            },
+            {
+              "name": "Opportunities to connect with potential startup customers, partners, and workforce"
+            },
+            {
+              "name": "Brand recognition through the company logo on the Tech Alpharetta website"
+            },
+            {
+              "name": "Admission to all of the Center’s startup member events"
+            },
+            {
+              "name": "Dedicated plaque on Innovation Center’s Sponsor Wall of Fame"
+            }
+          ]
         },
         {
-            "headline": "Event Sponsorship",
-            "items": [
-                {
-                    "name": "4 or more admissions to each sponsored Speaker Series event for your company representatives"
-                },
-                {
-                    "name": "Sponsor recognition in event promotional materials, weekly e-newsletter to> 2800 area tech executives and on website"
-                },
-                {
-                    "name": "Verbal Recognition at Sponsored Events"
-                },
-                {
-                    "name": "For in-person events, Company may leave promotional materials/swag on each chair of sponsored event"
-                }
-            ]
+          "headline": "Event Sponsorship",
+          "items": [
+            {
+              "name": "4 or more admissions to each sponsored Speaker Series event for your company representatives"
+            },
+            {
+              "name": "Sponsor recognition in event promotional materials, weekly e-newsletter to> 2800 area tech executives and on website"
+            },
+            {
+              "name": "Verbal Recognition at Sponsored Events"
+            },
+            {
+              "name": "For in-person events, Company may leave promotional materials/swag on each chair of sponsored event"
+            }
+          ]
         }
-    ]
+      ]
+    },
+    "FAQ": {
+      "title": "FAQ's",
+      "list": [
+        {
+          "id": "whyJoinIncubator",
+          "question": "Why join Tech Alpharetta startup incubator?",
+          "answer": "Join Tech Alpharetta to get exclusive member benefits including startup educational programs, mentoring, investor connections, on-site meetups and events, and community of tech innovators.",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "whoJoinIncubator",
+          "question": "Who can join the incubator?",
+          "answer": "Tech startups creating their own IP. Center-based startups include fintech, biotech, cyber security, smart city, data analytics, med device, healthcare IT, voice-recognition tech, machine learning, and many others",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "officeSpace",
+          "question": "Do you offer office space there?",
+          "answer": "Yes, check out our options on TechAlpharetta.com, and come tour our Innovation Center today, or call us at 678-664-7958.",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "rentAnOffice",
+          "question": "What does it cost to rent an office at Tech Alpharetta’s incubator?",
+          "answer": "Check out our options on TechAlpharetta.com, and come tour our Innovation Center today, or call us at 678-664-7958.",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "hotDesks",
+          "question": "Do you offer hot desks?",
+          "answer": "Yes, we do offer hot desks",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "hotDeskMembership",
+          "question": "What does it cost for a hot desk membership at Tech Alpharetta’s incubator?",
+          "answer": "Check out our options on TechAlpharetta.com, and come tour our Innovation Center today, or call us at 678-664-7958.",
+          "url": "https://techalpharetta.com"
+        },
+        {
+          "id": "incubatorInfo",
+          "question": "How can I get more information about the incubator, or join?",
+          "answer": "Check out our options on TechAlpharetta.com, and come tour our Innovation Center today, or call us at 678-664-7958.",
+          "url": "https://techalpharetta.com"
+        }
+      ]
     }
   }
 }

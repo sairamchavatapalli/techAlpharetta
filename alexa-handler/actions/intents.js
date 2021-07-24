@@ -12,12 +12,13 @@ const { MentorsHandler } = require('./mentors');
 const { HistoryHandler } = require('./history');
 const { ContactInfoHandler } = require('./contact-info');
 const { BlogsHandler } = require('./blogs');
+const { FaqsListHandler, FaqAnswersHandler, displayFaqAnswersHandler } = require('./faqs')
 const { SponsorshipIntentHandler, CurrentSponsorsHandler, SponsorshipOptionsHandler, BecomeSponsorHandler } = require('./sponsorship')
 
 module.exports = {
     MainMenuHandler, AboutUsHandler, LeadershipHandler, LeaderInfoHandler, displayLeaderInfo,
     MembersHandler, HistoryHandler, ContactInfoHandler, SponsorshipIntentHandler,
-    BlogsHandler,
+    BlogsHandler, FaqsListHandler, FaqAnswersHandler, displayFaqAnswersHandler,
     CurrentSponsorsHandler, MentorsHandler, SponsorshipOptionsHandler, BecomeSponsorHandler,
     CancelAndStopHandler, FallbackHandler, NoHandler, HelpHandler, LaunchHandler, 
     RepeatHandler

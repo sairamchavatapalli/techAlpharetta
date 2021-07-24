@@ -22,6 +22,8 @@ actionMap.set('CurrentSponsorsIntent', actions.CurrentSponsorsHandler);
 actionMap.set('SponsorshipOptionsIntent', actions.SponsorshipOptionsHandler);
 actionMap.set('BecomeSponsorIntent', actions.BecomeSponsorHandler);
 actionMap.set('MentorsIntent', actions.MentorsHandler);
+actionMap.set('FaqQuestionsIntent', actions.FaqsListHandler);
+actionMap.set('FaqAnswersIntent', actions.FaqAnswersHandler);
 actionMap.set('OrdinalIntent', OrdinalHandler);
 actionMap.set('GoBackIntent', GoBackHandler);
 actionMap.set('MoreIntent', MoreIntentHandler);

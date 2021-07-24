@@ -27,6 +27,7 @@ const TouchHandler = (handlerInput) => {
             else if(argument === "sponsorship") return intents.SponsorshipIntentHandler(handlerInput)
             else if(argument === "contactInfo") return intents.ContactInfoHandler(handlerInput)
             else if(argument === "blogs") return intents.BlogsHandler(handlerInput)
+            else if(argument === "startUpIncubator") return intents.FaqsListHandler(handlerInput)
         }
         else if( curContext === GC.CONTEXTS.ABOUT_US){
             if(argument === "leadership") return intents.LeadershipHandler(handlerInput);
@@ -37,14 +38,13 @@ const TouchHandler = (handlerInput) => {
         else if(curContext === GC.CONTEXTS.LEADERSHIP){
             return intents.displayLeaderInfo(handlerInput, argument)
         }
-        else if(curContext === GC.CONTEXTS.MEMBERS){
-            let curPage = arguments[1];
-            return intents.previousNextPage(handlerInput, argument, curPage)
-        }
         else if( curContext === GC.CONTEXTS.SPONSORS_LIST){
             if(argument === "currentSponsors") return intents.CurrentSponsorsHandler(handlerInput);
             else if(argument === "sponsorshipOptions") return intents.SponsorshipOptionsHandler(handlerInput)
             else if(argument === "becomeSponsorship") return intents.BecomeSponsorHandler(handlerInput)
+        }
+        else if( curContext === GC.CONTEXTS.FAQ_LIST){
+            return intents.displayFaqAnswersHandler(handlerInput, argument)
         }
     }
 

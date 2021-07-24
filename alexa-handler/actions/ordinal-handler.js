@@ -7,7 +7,7 @@ const menuOrdinal = (handlerInput, number) => {
     if(number === 0) speechText = "events"
     else if(number === 1) return intents.SponsorshipIntentHandler(handlerInput)
     else if(number === 2) return intents.BlogsHandler(handlerInput)
-    else if(number === 3) speechText = "startup incubator"
+    else if(number === 3) return intents.FaqsListHandler(handlerInput)
     else if(number === 4) return intents.AboutUsHandler(handlerInput);
     else if(number === 5) return intents.ContactInfoHandler(handlerInput);
 
@@ -45,6 +45,20 @@ const leaderShipOrdinal = (handlerInput, number) => {
       .getResponse();  
 }
 
+const faqOrdinal = (handlerInput, number) => {
+    const { responseBuilder } = handlerInput;
+    let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
+    let faqList = GC.DATA.FAQ.list
+    
+    let answerFound = faqList[number];
+    if(answerFound) return intents.displayFaqAnswersHandler(handlerInput, answerFound.id)
+
+    return responseBuilder
+      .speak(speechText)
+      .reprompt(speechText)
+      .getResponse();  
+}
+
 const sponsorShipOrdinal = (handlerInput, number) => {
     const { responseBuilder } = handlerInput;
     let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
@@ -74,6 +88,7 @@ const OrdinalHandler = (handlerInput) => {
         else if(curContext === GC.CONTEXTS.ABOUT_US) return aboutUsOrdinal(handlerInput, indexVal);
         else if(curContext === GC.CONTEXTS.LEADERSHIP) return leaderShipOrdinal(handlerInput, indexVal);
         else if(curContext === GC.CONTEXTS.SPONSORS_LIST) return sponsorShipOrdinal(handlerInput, indexVal)
+        else if(curContext === GC.CONTEXTS.FAQ_LIST) return faqOrdinal(handlerInput, indexVal)
     }
 
     return responseBuilder
