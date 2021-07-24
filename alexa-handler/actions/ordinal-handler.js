@@ -4,11 +4,12 @@ const GC = require('../constants.json');
 const menuOrdinal = (handlerInput, number) => {
     const { responseBuilder } = handlerInput;
     let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`
-    if(number === 0) return intents.GetCertifiedHandler(handlerInput)
+    if(number === 0) speechText = "events"
     else if(number === 1) return intents.SponsorshipIntentHandler(handlerInput)
-    else if(number === 2) return intents.GmsdcTvHandler(handlerInput)
-    else if(number === 3) return intents.AboutUsHandler(handlerInput);
-    else if(number === 4) return intents.ContactInfoHandler(handlerInput);
+    else if(number === 2) return intents.BlogsHandler(handlerInput)
+    else if(number === 3) speechText = "startup incubator"
+    else if(number === 4) return intents.AboutUsHandler(handlerInput);
+    else if(number === 5) return intents.ContactInfoHandler(handlerInput);
 
     return responseBuilder
       .speak(speechText)

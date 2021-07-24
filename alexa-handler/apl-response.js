@@ -7,6 +7,7 @@ const bodyTemplate = require('./templates/body-template.json');
 const membersTemplate = require('./templates/members-template.json');
 const mentorTemplate = require('./templates/mentor-template.json');
 const sponOptionsTemplate = require('./templates/spon-options-template.json');
+const questionAnswersTemplate = require('./templates/question-answer-template.json');
 const gridTemplate = require('./templates/grid-template.json');
 const videoTemplate = require('./templates/video-template.json');
 const pageTemplate = require('./templates/page-template.json');
@@ -21,6 +22,7 @@ const { generateGridHorVerDs } = require('./data-sources/grid-hor-vert-ds')
 const { generateMemberDs } = require('./data-sources/members-temp-ds');
 const { generateMentorDs } = require('./data-sources/mentor-temp-ds');
 const { generateSponOptionsDs } = require('./data-sources/spon-options-temp-ds');
+const { generateQuestinAnswerDs } = require('./data-sources/question-template-ds');
 const { generateVideoDs } = require('./data-sources/video-temp-ds');
 const { generateGridDs } = require('./data-sources/grid-temp-ds');
 const { generatePageDs } = require('./data-sources/page-temp-ds');
@@ -155,6 +157,16 @@ const buildSponOptionsRes = (responseBuilder, data, token = "sponOptions") => {
     })
 }
 
+const buildQuestionAnswerRes = (responseBuilder, data, token = "questionAnswer") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.6',
+        token: token,
+        document: questionAnswersTemplate,
+        datasources: generateQuestinAnswerDs(data)
+    })
+}
+
 // const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
 //     responseBuilder.addDirective({
 //         type: 'Alexa.Presentation.APL.RenderDocument',
@@ -199,6 +211,6 @@ const buildSponOptionsRes = (responseBuilder, data, token = "sponOptions") => {
 
 module.exports = {
     buildBodyRes, buildListRes, buildGridHorVerRes,
-    buildMembersRes, buildMentorRes, buildSponOptionsRes,
+    buildMembersRes, buildMentorRes, buildSponOptionsRes, buildQuestionAnswerRes,
     buildTextHorScrollRes, buildListImgHorRes, buildContactInfoRes
 }

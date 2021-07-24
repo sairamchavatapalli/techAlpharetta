@@ -26,6 +26,7 @@ const TouchHandler = (handlerInput) => {
             if(argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
             else if(argument === "sponsorship") return intents.SponsorshipIntentHandler(handlerInput)
             else if(argument === "contactInfo") return intents.ContactInfoHandler(handlerInput)
+            else if(argument === "blogs") return intents.BlogsHandler(handlerInput)
         }
         else if( curContext === GC.CONTEXTS.ABOUT_US){
             if(argument === "leadership") return intents.LeadershipHandler(handlerInput);

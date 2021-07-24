@@ -12,7 +12,8 @@
     "SPONSORS_LIST": "sponsors-list",
     "CURRENT_SPONSORS": "current-sponsors",
     "SPONSORSHIP_OPTIONS": "sponsorship-options",
-    "BECOME_SPONSOR": "become-sponsor"
+    "BECOME_SPONSOR": "become-sponsor",
+    "BLOGS": "blogs"
   },
   "DATA": {
     "MENU_DATA": {
@@ -25,6 +26,10 @@
         {
           "name": "Sponsorship",
           "id": "sponsorship"
+        },
+        {
+          "name": "Blogs",
+          "id": "blogs"
         },
         {
           "name": "Startup Incubator",

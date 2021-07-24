@@ -72,6 +72,46 @@
                     ]
                 },
                 {
+                    "name": "BlogsIntent",
+                    "slots": [],
+                    "samples": [
+                        "blogs section",
+                        "logs",
+                        "open blogs",
+                        "show blogs",
+                        "what is on blogs",
+                        "show me blog",
+                        "blog sections"
+                    ]
+                },
+                {
+                    "name": "FaqQuestionsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show f. a. q. ",
+                        "open f. a. q.",
+                        "show faq",
+                        "open faq"
+                    ]
+                },
+                {
+                    "name": "FaqAnswersIntent",
+                    "slots": [
+                        {
+                            "name": "question",
+                            "type": "QUESTIONS"
+                        }
+                    ],
+                    "samples": [
+                        "{question}",
+                        "show {question}",
+                        "open {question}",
+                        "what does it cost for a {question}",
+                        "who can join",
+                        "how to join"
+                    ]
+                },
+                {
                     "name": "AboutUsIntent",
                     "slots": [],
                     "samples": [
@@ -228,6 +268,74 @@
                                     "director",
                                     "director of operation",
                                     "dale sizemore"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "QUESTIONS",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "incubatorInfo",
+                                "synonyms": [
+                                    "information about incubator",
+                                    "incubator information",
+                                    "about incubator or join",
+                                    "more information about the incubator",
+                                    "how can i get more information about the incubator or join"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "hotDeskMembership",
+                                "synonyms": [
+                                    "hot desk membership"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "rentAnOffice",
+                                "synonyms": [
+                                    "rent an office"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "hotDesks",
+                                "synonyms": [
+                                    "offer hot desks"
+                                ]
+                            }
+                        },
+                        
+                        {
+                            "name": {
+                                "value": "officeSpace",
+                                "synonyms": [
+                                    "office space there"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "whoJoinIncubator",
+                                "synonyms": [
+                                    "who can join the incubator",
+                                    "who join the incubator"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "whyJoinIncubator",
+                                "synonyms": [
+                                    "why join tech alpharetta startup incubator",
+                                    "why join tech alpharetta"
                                 ]
                             }
                         }
