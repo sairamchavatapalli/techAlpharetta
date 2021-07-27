@@ -11,6 +11,7 @@ let actionMap = new Map();
 actionMap.set('LaunchRequest', actions.LaunchHandler);
 actionMap.set('MainMenuIntent', actions.MainMenuHandler);
 actionMap.set('AboutUsIntent', actions.AboutUsHandler);
+actionMap.set('EventsIntent', actions.EventsHandler);
 actionMap.set('BlogsIntent', actions.BlogsHandler);
 actionMap.set('LeadershipIntent', actions.LeadershipHandler);
 actionMap.set('leaderInfoIntent', actions.LeaderInfoHandler);

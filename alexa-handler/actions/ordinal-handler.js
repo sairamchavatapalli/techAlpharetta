@@ -4,7 +4,7 @@ const GC = require('../constants.json');
 const menuOrdinal = (handlerInput, number) => {
     const { responseBuilder } = handlerInput;
     let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`
-    if(number === 0) speechText = "events"
+    if(number === 0) return intents.EventsHandler(handlerInput)
     else if(number === 1) return intents.SponsorshipIntentHandler(handlerInput)
     else if(number === 2) return intents.BlogsHandler(handlerInput)
     else if(number === 3) return intents.FaqsListHandler(handlerInput)

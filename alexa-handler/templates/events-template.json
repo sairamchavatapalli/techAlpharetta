@@ -1,0 +1,159 @@
+{
+    "type": "APL",
+    "version": "1.6",
+    "license": "Copyright 2021 Amazon.com, Inc. or its affiliates. All Rights Reserved.\nSPDX-License-Identifier: LicenseRef-.amazon.com.-AmznSL-1.0\nLicensed under the Amazon Software License  http://aws.amazon.com/asl/",
+    "settings": {},
+    "theme": "dark",
+    "import": [
+        {
+            "name": "alexa-layouts",
+            "version": "1.3.0"
+        }
+    ],
+    "resources": [],
+    "styles": {
+        "textStyleBase": {
+            "description": "Base font description; set color and core font family",
+            "values": [
+                {
+                    "color": "red",
+                    "backgroundColor": "green"
+                }
+            ]
+        }
+    },
+    "onMount": [
+        {
+            "type": "AutoPage",
+            "componentId": "MyPager",
+            "duration": 2500,
+            "delay": 2500
+        }
+    ],
+    "graphics": {},
+    "commands": {},
+    "layouts": {
+        "eventInfo": {
+            "parameters": [
+                "internalIndex"
+            ],
+            "item": [
+                {
+                    "items": [
+                        {
+                            "text": "${data.name}",
+                            "color": "#0094e3",
+                            "fontSize": "4vw",
+                            "fontWeight": "bold",
+                            "type": "Text"
+                        },
+                        {
+                            "text": "${data.dateTime}",
+                            "fontSize": "3vw",
+                            "fontWeight": "bold",
+                            "type": "Text"
+                        },
+                        {
+                            "text": "${data.location}",
+                            "fontSize": "2.5vw",
+                            "fontStyle": "italic",
+                            "type": "Text"
+                        },
+                        {
+                            "text": "${data.description}",
+                            "fontSize": "3vw",
+                            "maxLines": 2,
+                            "type": "Text"
+                        },
+                        {
+                            "alignItems": "center",
+                            "justifyContent": "center",
+                            "alignSelf": "center",
+                            "type": "Container",
+                            "item": [
+                                {
+                                    "type": "AlexaButton",
+                                    "buttonText": "${data.button.text}",
+                                    "primaryAction": {
+                                        "type": "OpenURL",
+                                        "source": "${data.button.OpenURL}"
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "alignItems": "start",
+                    "justifyContent": "spaceAround",
+                    "type": "Container",
+                    "width": "100%",
+                    "height": "100%"
+                }
+            ]
+        }
+    },
+    "mainTemplate": {
+        "parameters": [
+            "payload"
+        ],
+        "items": [
+            {
+                "type": "Container",
+                "paddingLeft": "2vw",
+                "paddingTop": "1vh",
+                "paddingRight": "2vw",
+                "items": [
+                    {
+                        "type": "AlexaBackground",
+                        "backgroundImageSource": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/mainMenuBG.jpg"
+                    },
+                    {
+                        "type": "AlexaHeader",
+                        "headerTitle": "${payload.eventListMetaData.title}",
+                        "headerAttributionImage": "${payload.eventListMetaData.logoUrl}",
+                        "headerBackButton": "${payload.eventListMetaData.headerBackButton ? true : false}"
+                    },
+                    {
+                        "onPageChanged": [
+                            {
+                                "type": "SpeakItem",
+                                "componentId": "readName${event.source.value}",
+                                "highlightMode": "line"
+                            },
+                            {
+                                "type": "SetValue",
+                                "componentId": "rectangleHubPageCounterId",
+                                "property": "text",
+                                "value": "${event.source.value + 1}"
+                            }
+                        ],
+                        "data": "${payload.eventListData.properties.listItems}",
+                        "item": [
+                            {
+                                "type": "eventInfo",
+                                "internalIndex": "${index}"
+                            }
+                        ],
+                        "type": "Pager",
+                        "id": "MyPager",
+                        "width": "100vw",
+                        "height": "55vh",
+                        "paddingRight": "3vw",
+                        "grow": 1
+                    },
+                    {
+                        "type": "Container",
+                        "height": "10vh",
+                        "items": [
+                            {
+                                "type": "AlexaPageCounter",
+                                "currentPageComponentId": "rectangleHubPageCounterId",
+                                "totalPages": "${payload.eventListData.properties.count}"
+                            }
+                        ],
+                        "justifyContent": "center"
+                    }
+                ]
+            }
+        ]
+    }
+}

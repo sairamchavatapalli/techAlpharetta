@@ -1,0 +1,138 @@
+const moment = require('moment-timezone')
+
+const aplResponse = require('../apl-response');
+const GC = require('../constants.json');
+const { getEventFromLocal, getValueBySlot } = require('../commonFun');
+const { text } = require('express');
+
+let monthsList = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+
+const displayEvents = (handlerInput, list, page) => {
+    const { responseBuilder, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+    let contexts = sessionAttributes.contexts || []
+
+    let speechText = `Here the events.`;
+    let repromptText = ` Say show more to see the more events`
+    let text = ''
+    let listItems = [];
+
+    list.forEach( (item, i) => {
+        let eventStr = `${item.Name}, on ${item.Date} ${item.Month} `
+        if(i === list.length - 1) {
+            if(list.length > 1) text += `and <break time = '0.7s'/> ${eventStr}`;
+            else text += ` <break time = '0.7s'/> ${eventStr}`;
+        }
+        else text += `<break time = '0.5s'/> ${eventStr}`;
+        let dateTimeStr = `${item.Month} ${item.Date} @ ${item.Time}`
+        listItems.push(
+            {
+                name: item.Name,
+                dateTime: dateTimeStr,
+                location: item.Location,
+                description: item.Description,
+                button: {
+                    text: "Find Out More",
+                    OpenURL: item.eventURL || "https://www.techalpharetta.com/event/tech-alpharetta-office-hours-with-taylor-english-law-firm/"
+                }
+            }
+        )
+    })
+    if(handlerInput.hasAplSupport){
+        let data = {
+            title: "EVENTS",
+            count: list.length,
+            listItems: listItems
+        }
+        aplResponse.buildEventsRes(responseBuilder, data)
+    }
+    else {
+        speechText += text
+    }
+    contexts.unshift(GC.CONTEXTS.EVENT_LIST);
+    sessionAttributes.contexts = contexts;
+    sessionAttributes.repeatSpeech = speechText
+    sessionAttributes.curPage = page
+
+    attributesManager.setSessionAttributes(sessionAttributes)
+    return responseBuilder
+        .speak(speechText)
+        .reprompt(repromptText)
+        .getResponse();
+
+}
+
+const filterData = (list) => {
+    if(!list) return [];
+    else {
+        let filteredList = []
+        let curDate = moment().date();
+        let curMonthNo = moment().month();
+        let curMonth = monthsList[curMonthNo];
+        console.log('curMonth', curMonth);
+        list.filter( (item, i) => {
+            let eventMonthNo = monthsList.indexOf(item.Month)
+            if(curMonthNo <= eventMonthNo){ //SKIP previous months
+                if(!(curMonth === item.Month && item.Date < curDate)) { //SKIP current month past dates
+                    filteredList.push(item)
+                }
+            }
+        })
+        return filteredList
+    }
+}
+
+const EventsInfo = async (handlerInput, page = 0) => {
+    const { responseBuilder } = handlerInput;
+
+    let itemsPerPage = 8;
+    let speechText = '';
+    let repromptText = 'What do you want to do next?'
+
+    let eventsList = await getEventFromLocal();
+    let filterEventList = filterData(eventsList);
+    if(filterEventList.length > 0){
+       let startIndex = page * itemsPerPage;
+       let endIndex = startIndex + itemsPerPage;
+       let slicedItems = filterEventList.slice(startIndex, endIndex);
+       if(slicedItems.length > 0){
+           return displayEvents(handlerInput, slicedItems, page)
+       }
+       else {
+           speechText =  `You have reached end of the list.`
+       }
+
+    }
+    else {
+        speechText = 'Sorry, There is no active events currently. Please visit our website for updates';
+    }
+    return responseBuilder
+        .speak(speechText)
+        .reprompt(repromptText)
+        .getResponse();
+    
+}
+
+const EventsHandler = ( handlerInput ) => {
+    const { requestEnvelope, Alexa, attributesManager } = handlerInput;
+
+    let sessionAttributes = attributesManager.getSessionAttributes();
+
+    let pageTypeSlot = Alexa.getSlot(requestEnvelope, 'pageType');
+    let pageType = getValueBySlot(pageTypeSlot);
+    let curPage = sessionAttributes.curPage || 0
+    let pageNo = 0
+    if(pageType === "nextPage"){
+        pageNo = curPage + 1
+    }
+    else if(pageType === "previousPage"){
+        pageNo = curPage - 1
+    }
+    return EventsInfo(handlerInput, pageNo)  
+}
+
+module.exports = {
+    EventsHandler,
+    EventsInfo
+}

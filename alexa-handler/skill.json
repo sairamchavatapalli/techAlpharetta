@@ -72,6 +72,19 @@
                     ]
                 },
                 {
+                    "name": "EventsIntent",
+                    "slots": [ {
+                        "name": "pageType",
+                        "type": "PAGETYPE"
+                    }],
+                    "samples": [
+                        "show events",
+                        "show {pageType}",
+                        "{pageType} events",
+                        "show me {pageType} events"
+                    ]
+                },
+                {
                     "name": "BlogsIntent",
                     "slots": [],
                     "samples": [
@@ -339,6 +352,29 @@
                                 "synonyms": [
                                     "why join tech alpharetta startup incubator",
                                     "why join tech alpharetta"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "PAGETYPE",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "nextPage",
+                                "synonyms": [
+                                    "more",
+                                    "next"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "previousPage",
+                                "synonyms": [
+                                    "previous",
+                                    "past"
                                 ]
                             }
                         }

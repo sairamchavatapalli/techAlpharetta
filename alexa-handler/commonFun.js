@@ -31,7 +31,7 @@ const getEventsFromBucket = async () => {
 
 const getEventFromLocal = async () => {
   try {
-    let csvFilePath = path.join(__dirname, 'gmsdc_events.csv');
+    let csvFilePath = path.join(__dirname, 'techalpha_events.csv');
     const jsonArray = await csv().fromFile(csvFilePath);
     //console.log('jsonArray', jsonArray)
     return jsonArray;
@@ -49,32 +49,8 @@ const getValueBySlot = (slot) => {
     return value
 }
 
-const  generateDateString = (date) => {
-  let curDate = moment();
-  let givenDate = moment(date, "DD-MM-YYYY")
-  let years = curDate.diff(givenDate, 'year');
-  let months = curDate.diff(givenDate, 'months');
-  let days = curDate.diff(givenDate, 'days');
-  let hours = curDate.diff(givenDate, 'hours');
-  let minutes = curDate.diff(givenDate, 'minutes');
-  let seconds = curDate.diff(givenDate, 'seconds');
-  console.log(years + ' years ' + months + ' months ' + days + ' days ' + hours + ' hours ' + minutes + ' minutes ' + seconds + ' seconds'); 
-
-  let dateStr = '';
-
-  if(years) dateStr = `${years} year ago`;
-  else if(months) dateStr = `${months} months ago`;
-  else if(days) dateStr = `${days} days ago`;
-  else if(hours) dateStr = `${hours} hours ago`;
-  else if(minutes) dateStr = `${minutes} minutes ago`;
-  else if(seconds) dateStr = `${seconds} seconds ago`
-
-  return dateStr;
-}
-
 module.exports = {
     getValueBySlot,
     getEventsFromBucket,
-    getEventFromLocal,
-    generateDateString
+    getEventFromLocal
 }
