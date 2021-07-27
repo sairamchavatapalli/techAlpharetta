@@ -88,7 +88,7 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
     let answerFound = faqData.find( data => data.id === question);
     if(!answerFound) speechText = `Sorry, ${question} is not available in list. Please try say startup incubator to see the list of faqs`
     else {
-        speechText = answerFound.answer + ` For more information please visit <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`
+        speechText = answerFound.answer + `<break time = '0.15s'/> For more information please visit <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`
         if(handlerInput.hasAplSupport){
             let data = {
                 title: "FAQs",

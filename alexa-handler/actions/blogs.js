@@ -14,7 +14,7 @@ const BlogsHandler = (handlerInput) => {
 
         let data = {
             title: "BLOGS SECTION",
-            hintText: '"Click on url to know more about blogs or say go back"',
+            hintText: 'Click on url to know more about blogs',
             backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
             answer: `To view Tech Alpharetta’s blogs, Executive Spotlight Series videos, and program recordings, go to `,
             url: "https://techalpharetta.com/category/blogs/",

@@ -235,6 +235,7 @@
                         "open how to become a sponsor",
                         "show how to become a sponsor",
                         "become a sponsor",
+                        "become sponsorship",
                         "how to become a sponsor"
                     ]
                 },
@@ -342,6 +343,7 @@
                                 "value": "whoJoinIncubator",
                                 "synonyms": [
                                     "who can join the incubator",
+                                    "who can join incubator",
                                     "who join the incubator"
                                 ]
                             }

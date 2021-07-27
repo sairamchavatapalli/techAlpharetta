@@ -7,7 +7,7 @@ const AboutUsHandler = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let text = `Ok, Choose one of the following categories to better know about us`;
+    let text = `Choose one of the following categories to better know about us`;
     let repromptText = ' Which one would you like to choose?'
     let aboutUsData = GC.DATA.ABOUT_US
 
