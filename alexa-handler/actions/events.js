@@ -19,13 +19,15 @@ const displayEvents = (handlerInput, list, page) => {
     let listItems = [];
 
     list.forEach( (item, i) => {
-        let eventStr = `${item.Name}, on ${item.Date} ${item.Month} `
+        let eventStr = `${item.Name}, on ${item.StartDate} ${item.StartMonth} `
         if(i === list.length - 1) {
             if(list.length > 1) text += `and <break time = '0.7s'/> ${eventStr}`;
             else text += ` <break time = '0.7s'/> ${eventStr}`;
         }
         else text += `<break time = '0.5s'/> ${eventStr}`;
-        let dateTimeStr = `${item.Month} ${item.Date} @ ${item.Time}`
+        let dateTimeStr;
+        if(item.EndMonth) dateTimeStr = `${item.StartMonth} ${item.StartDate} @ ${item.StartMonthTime} - ${item.EndMonth} ${item.EndDate} @ ${item.EndMonthTime}`
+        else dateTimeStr = `${item.StartMonth} ${item.StartDate} @ ${item.StartMonthTime}`
         listItems.push(
             {
                 name: item.Name,
@@ -34,7 +36,7 @@ const displayEvents = (handlerInput, list, page) => {
                 description: item.Description,
                 button: {
                     text: "Find Out More",
-                    OpenURL: item.eventURL || "https://www.techalpharetta.com/event/tech-alpharetta-office-hours-with-taylor-english-law-firm/"
+                    OpenURL: item.EventURL 
                 }
             }
         )
@@ -72,9 +74,18 @@ const filterData = (list) => {
         let curMonth = monthsList[curMonthNo];
         console.log('curMonth', curMonth);
         list.filter( (item, i) => {
-            let eventMonthNo = monthsList.indexOf(item.Month)
+            let checkMonth, checkDate;
+            if(item.EndMonth){
+                checkMonth = item.EndMonth;
+                checkDate = item.EndDate
+            }
+            else{
+                checkMonth = item.StartMonth;
+                checkDate = item.StartDate
+            }
+            let eventMonthNo = monthsList.indexOf(checkMonth)
             if(curMonthNo <= eventMonthNo){ //SKIP previous months
-                if(!(curMonth === item.Month && item.Date < curDate)) { //SKIP current month past dates
+                if(!(curMonth === checkMonth && checkDate < curDate)) { //SKIP current month past dates
                     filteredList.push(item)
                 }
             }
