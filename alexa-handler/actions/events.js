@@ -2,7 +2,7 @@ const moment = require('moment-timezone')
 
 const aplResponse = require('../apl-response');
 const GC = require('../constants.json');
-const { getEventFromLocal, getValueBySlot } = require('../commonFun');
+const { getEventsFromBucket, getValueBySlot } = require('../commonFun');
 const { text } = require('express');
 
 let monthsList = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
@@ -101,7 +101,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
     let speechText = '';
     let repromptText = 'What do you want to do next?'
 
-    let eventsList = await getEventFromLocal();
+    let eventsList = await getEventsFromBucket();
     let filterEventList = filterData(eventsList);
     if(filterEventList.length > 0){
        let startIndex = page * itemsPerPage;

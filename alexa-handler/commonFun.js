@@ -1,11 +1,10 @@
 const AWS = require('aws-sdk');
 const csv = require('csvtojson');
 var path = require('path');
-const moment = require('moment-timezone')
 
 const SESConfig = {
-  accessKeyId: process.env.AWS_ACCESS_KEY || 'AKIA3WCBVAMKXE7G332Y',
-  secretAccessKey: process.env.AWS_SECRET_KEY || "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"
+  accessKeyId: process.env.AWS_ACCESS_KEY,
+  secretAccessKey: process.env.AWS_SECRET_KEY
 }
 
 AWS.config.update(SESConfig);
