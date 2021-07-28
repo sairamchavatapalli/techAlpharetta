@@ -9,10 +9,6 @@ const mentorTemplate = require('./templates/mentor-template.json');
 const sponOptionsTemplate = require('./templates/spon-options-template.json');
 const questionAnswersTemplate = require('./templates/question-answer-template.json');
 const eventsTemplate = require('./templates/events-template.json');
-const gridTemplate = require('./templates/grid-template.json');
-const videoTemplate = require('./templates/video-template.json');
-const pageTemplate = require('./templates/page-template.json');
-const textTemplate = require('./templates/text-template.json');
 
 const { generateTextHorScrollDs } = require('./data-sources/text-horz-scroll-temp');
 const { generateContactInfoDs } =  require('./data-sources/contact-info-temp-ds')
@@ -25,10 +21,6 @@ const { generateMentorDs } = require('./data-sources/mentor-temp-ds');
 const { generateSponOptionsDs } = require('./data-sources/spon-options-temp-ds');
 const { generateQuestinAnswerDs } = require('./data-sources/question-template-ds');
 const { generateEventsDs } = require('./data-sources/events-temp-ds');
-const { generateVideoDs } = require('./data-sources/video-temp-ds');
-const { generateGridDs } = require('./data-sources/grid-temp-ds');
-const { generatePageDs } = require('./data-sources/page-temp-ds');
-const { generateTextDs } = require('./data-sources/text-temp-ds');
 
 
 const buildTextHorScrollRes = (responseBuilder, data, token = "historyToken") => {
@@ -178,47 +170,6 @@ const buildEventsRes = (responseBuilder, data, token = "eventAnswer") => {
         datasources: generateEventsDs(data)
     })
 }
-
-// const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
-//     responseBuilder.addDirective({
-//         type: 'Alexa.Presentation.APL.RenderDocument',
-//         version: '1.6',
-//         token: token,
-//         document: videoTemplate,
-//         datasources: generateVideoDs(data)
-//     })
-// }
-
-// const buildPageRes = (responseBuilder, data,  token = "launchToken") => {
-//     responseBuilder.addDirective({
-//         type: 'Alexa.Presentation.APL.RenderDocument',
-//         version: '1.0',
-//         token: token,
-//         document: pageTemplate,
-//         datasources: generatePageDs(data)
-//     })
-// }
-
-// const buildTextRes = (responseBuilder, data, token = "launchToken") => {
-//     responseBuilder.addDirective({
-//         type: 'Alexa.Presentation.APL.RenderDocument',
-//         version: '1.0',
-//         token: token,
-//         document: textTemplate,
-//         datasources:  generateTextDs(data)
-//     })
-// }
-
-// const buildGridRes = (responseBuilder, data, token = "launchToken") => {
-//     responseBuilder.addDirective({
-//         type: 'Alexa.Presentation.APL.RenderDocument',
-//         version: '1.0',
-//         token: token,
-//         document: gridTemplate,
-//         datasources: generateGridDs(data)
-//     })
-// }
-
 
 
 module.exports = {

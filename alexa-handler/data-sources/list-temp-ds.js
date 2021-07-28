@@ -11,13 +11,13 @@ const generateListDs = (data) => {
                 "largeSourceUrl": null,
                 "sources": [
                     {
-                        "url": data.backgroundImage || "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/plain-Backgrounds1.jpg",
+                        "url": data.backgroundImage,
                         "size": "small",
                         "widthPixels": 0,
                         "heightPixels": 0
                     },
                     {
-                        "url": data.backgroundImage || "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/plain-Backgrounds1.jpg",
+                        "url": data.backgroundImage,
                         "size": "large",
                         "widthPixels": 0,
                         "heightPixels": 0
@@ -26,7 +26,7 @@ const generateListDs = (data) => {
             },
             "title": data.title,
             "hintText": hintText,
-            "logoUrl": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
+            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
             "headerBackButton": data.headerBackButton || ""
         },
         "listTemplate1ListData": {

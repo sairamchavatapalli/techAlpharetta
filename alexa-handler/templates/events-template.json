@@ -104,7 +104,7 @@
                 "items": [
                     {
                         "type": "AlexaBackground",
-                        "backgroundImageSource": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/mainMenuBG.jpg"
+                        "backgroundImageSource": "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/brown-image.jpg"
                     },
                     {
                         "type": "AlexaHeader",

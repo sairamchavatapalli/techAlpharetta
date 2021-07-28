@@ -132,7 +132,7 @@
                             {
                                 "type": "Image",
                                 "height": "100%",
-                                "source": "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/mainImages/infosmart-logo.jpeg",
+                                "source": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
                                 "align": "bottom",
                                 "scale": "best-fit",
                                 "grow": 1

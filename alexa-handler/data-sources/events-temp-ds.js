@@ -4,7 +4,7 @@ const generateEventsDs = (data) => {
             "type": "object",
             "objectId": "lt1Metadata",
             "title": data.title,
-            "logoUrl": "https://gmsdc.s3.amazonaws.com/InfosmartGMSDC.png",
+            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             "headerBackButton": true
         },
         "eventListData": {

@@ -7,9 +7,9 @@ const HelpHandler = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `The GMSDC Alexa skill gives you the latest update and the events happening with GMSDC.
-    Here you can register for events, know about MBE, you can see calendar events and more. Please say "Alexa open main menu"
-    to see available menu list`
+    let speechText = `The tech alpharetta Alexa skill gives you latest updates about events.
+    Here you can know about us, mentors, our member and more. Please try say "Alexa open main menu"
+    to see our menu`
 
     if(contexts.length > 0){
         
@@ -40,7 +40,7 @@ module.exports = {
 // }else if(token == 'eventsDescriptionToken'){
 //     speakOutput = 'You are at the Event Information page. You can say "go back" to go to the previous menu'
 // }else if(token == 'videoToken'){
-//     speakOutput = 'You can watch any of the GMSDC videos from the menu, To play a video Just say \
+//     speakOutput = 'You can watch any of the  videos from the menu, To play a video Just say \
 //                     "Play Crystal King"'
 // }else if(token == 'questionListToken'){
 //     speakOutput='These are the Frequently asked questions for the certification. You can ask any question from the menu to know more \

@@ -78,7 +78,7 @@ const CurrentSponsorsHandler = ( handlerInput ) => {
         let data = {
             title: currentSponsorsData.title,
             hintText: '"go back"',
-            backgroundImage : "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/mbeDataBG.jpg",
+            backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/black-wall.jpg",
             listItems : currentSponsorsData.list,
             headerBackButton: true,
             logoUrl: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
