@@ -26,7 +26,7 @@ const generateListDs = (data) => {
             },
             "title": data.title,
             "hintText": hintText,
-            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
+            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             "headerBackButton": data.headerBackButton || ""
         },
         "listTemplate1ListData": {

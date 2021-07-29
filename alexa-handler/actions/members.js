@@ -34,7 +34,7 @@ const MembersHandler = (handlerInput) => {
         listItems.push({ subItems });
     
         let data = {
-            logoUrl:  "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
+            logoUrl:  "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             title: membersData.title,
             totalCount: Math.ceil(length/3),
             listItems: listItems

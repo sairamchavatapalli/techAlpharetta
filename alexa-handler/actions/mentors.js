@@ -24,7 +24,7 @@ const MentorsHandler = (handlerInput) => {
     
         let data = {
             title: mentorsData.title,
-            hintText: '"go back"',
+            hintText: 'go back',
             backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
             listItems,
         }

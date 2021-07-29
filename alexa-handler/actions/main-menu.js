@@ -36,7 +36,7 @@ const MainMenuHandler = (handlerInput) => {
 
         let data = {
             title: menuData.title,
-            hintText: '"How to contact tech alpharetta"',
+            hintText: 'How to contact tech alpharetta',
             backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
             listItems,
             count: listItems.length,

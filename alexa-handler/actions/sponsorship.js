@@ -36,7 +36,7 @@ const SponsorshipIntentHandler = (handlerInput) => {
 
         let data = {
             title: sponsorsData.title,
-            hintText: '"show current sponsors"',
+            hintText: 'show current sponsors',
             backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
             listItems,
             headerBackButton: true,
@@ -77,7 +77,7 @@ const CurrentSponsorsHandler = ( handlerInput ) => {
 
         let data = {
             title: currentSponsorsData.title,
-            hintText: '"go back"',
+            hintText: 'go back',
             backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/black-wall.jpg",
             listItems : currentSponsorsData.list,
             headerBackButton: true,
@@ -115,7 +115,7 @@ const SponsorshipOptionsHandler = (handlerInput) => {
     
         let data = {
             title: sponsorshipOptionsData.title,
-            hintText: '"go back"',
+            hintText: 'go back',
             backgroundImage : "https://i.pinimg.com/originals/36/f0/94/36f0949c623b61a235fd6645fa507236.jpg",
             listItems: sponsorshipOptionsData.list
         }
@@ -141,7 +141,12 @@ const BecomeSponsorHandler = (handlerInput) => {
     let speechText = `You can become a sponsor by calling us at <say-as interpret-as="telephone">6786647958</say-as>, or Contact Us on our page, <sub alias="tech alpharetta.com slash contact">https://techalpharetta.com/contact</sub>, Or You can reach us on <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`;
     let repromptText = ' What do you want to do next?'
 
-    if(handlerInput.hasAplSupport)  aplResponse.buildContactInfoRes(responseBuilder, {title: "BECOME SPONSOR"})
+    let data = {
+        title: "BECOME SPONSOR",
+        backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/become-sponsor.png"
+    }
+
+    if(handlerInput.hasAplSupport)  aplResponse.buildContactInfoRes(responseBuilder, data)
 
     contexts.unshift(GC.CONTEXTS.BECOME_SPONSOR);
 

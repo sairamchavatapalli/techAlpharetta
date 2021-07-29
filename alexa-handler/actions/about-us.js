@@ -36,8 +36,8 @@ const AboutUsHandler = (handlerInput) => {
 
         let data = {
             title: aboutUsData.title,
-            hintText: '"Select one',
-            backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
+            hintText: 'Select one',
+            backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             listItems,
             headerBackButton: true,
             count: listItems.length,

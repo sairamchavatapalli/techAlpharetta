@@ -3,7 +3,7 @@ const generateContactInfoDs = ( data ) => {
         "contactInfoData": {
             "type": "object",
             "objectId": "detailImageRightSample",
-            "backgroundImage": "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/Tech-Alpharetta-Blue-BG.jpg",
+            "backgroundImage": data.backgroundImage,
             "title": data.title,
             "headerBackButton": true,
             "subtitle": "" ,
@@ -22,7 +22,7 @@ const generateContactInfoDs = ( data ) => {
                 "openUrl": "https://techalpharetta.com/"
             },
             "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
-            "hintText": "Try, Click on 'Contact us' for contacting us" 
+            "hintText": "Try, Click on 'Contact us url' for contacting us" 
         }
     }
     return dataSources

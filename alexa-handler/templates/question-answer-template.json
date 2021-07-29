@@ -64,6 +64,7 @@
                                 "display": "${payload.questionAnswerData.question ? '' : 'invisible'}",
                                 "fontSize": "4vw",
                                 "fontWeight": "bold",
+                                "color": "black",
                                 "type": "Text",
                                 "height": "15%"
                             },
@@ -99,7 +100,7 @@
                                 "justifyContent": "start",
                                 "alignItems": "center",
                                 "type": "Container",
-                                "height": "80%"
+                                "height": "74%"
                             }
                         ],
                         "alignItems": "center",

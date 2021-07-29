@@ -37,8 +37,8 @@ const FaqsListHandler = (handlerInput) => {
 
         let data = {
             title: faqData.title,
-            hintText: '"Select one',
-            backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
+            hintText: 'Select one',
+            backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/faq-list.jfif",
             listItems,
             headerBackButton: true,
             count: listItems.length,
@@ -92,11 +92,11 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
         if(handlerInput.hasAplSupport){
             let data = {
                 title: "FAQs",
-                hintText: '"go back"',
-                backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
+                hintText: 'go back',
+                backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/faq-answer.png",
                 question: answerFound.question,
                 answer: answerFound.answer,
-                url: answerFound.url,
+                //url: answerFound.url,
                 headerBackButton: true,
                 
             }

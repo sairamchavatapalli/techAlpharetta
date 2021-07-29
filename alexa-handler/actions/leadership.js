@@ -40,7 +40,7 @@ const LeadershipHandler = (handlerInput) => {
 
         let data = {
             title: leaderShipData.title,
-            hintText: '"Select one',
+            hintText: 'Select one',
             backgroundImage : "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
             listItems,
             headerBackButton: true
