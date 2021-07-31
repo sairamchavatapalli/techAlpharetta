@@ -102,7 +102,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
     let speechText = '';
     let repromptText = 'What do you want to do next?'
 
-    let eventsList = await getEventFromLocal();
+    let eventsList = await getEventsFromBucket();
     let filterEventList = filterData(eventsList);
     if(filterEventList.length > 0){
        let startIndex = page * itemsPerPage;
