@@ -2,7 +2,7 @@ const moment = require('moment-timezone')
 
 const aplResponse = require('../apl-response');
 const GC = require('../constants.json');
-const { getEventsFromBucket, getValueBySlot } = require('../commonFun');
+const { getEventsFromBucket, getValueBySlot, getEventFromLocal } = require('../commonFun');
 const { text } = require('express');
 
 let monthsList = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
@@ -51,6 +51,7 @@ const displayEvents = (handlerInput, list, page) => {
     }
     else {
         speechText += text
+        speechText += `<break time = '0.7s'/> Say show more to see the more events or go to <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub> for event registration.`
     }
     contexts.unshift(GC.CONTEXTS.EVENT_LIST);
     sessionAttributes.contexts = contexts;
@@ -101,7 +102,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
     let speechText = '';
     let repromptText = 'What do you want to do next?'
 
-    let eventsList = await getEventsFromBucket();
+    let eventsList = await getEventFromLocal();
     let filterEventList = filterData(eventsList);
     if(filterEventList.length > 0){
        let startIndex = page * itemsPerPage;

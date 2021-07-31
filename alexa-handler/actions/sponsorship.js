@@ -8,7 +8,7 @@ const SponsorshipIntentHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `Choose one of the following categories to know about us.`;
-    let repromptText = ' Please select one to go further.'
+    let repromptText = ' Please choose one of the list go further.'
 
     let sponsorsData = GC.DATA.SPONSORS_MENU
 
@@ -18,7 +18,7 @@ const SponsorshipIntentHandler = (handlerInput) => {
 
     sponsorsData.list.forEach( (item, i) => {
         if(i === length - 1) speechText += `and ${item.name}.`;
-        else speechText += `${item.name}, `;
+        else speechText += ` ${item.name}, `;
 
         listItems.push({
             ordinalNumber: i+1,
@@ -68,7 +68,7 @@ const CurrentSponsorsHandler = ( handlerInput ) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Here is our sponsors. For more details please visit <sub alias="tech alpharetta.com slash current sponsors">https://techalpharetta.com/current-sponsors/</sub>`;
+    let speechText;
     let repromptText = 'Please say go back to return back to sponsors menu'
 
     let currentSponsorsData = GC.DATA.CURRENT_SPONSORS
@@ -83,8 +83,10 @@ const CurrentSponsorsHandler = ( handlerInput ) => {
             headerBackButton: true,
             logoUrl: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
         }
-        aplResponse.buildGridHorVerRes(responseBuilder, data)
+        aplResponse.buildGridHorVerRes(responseBuilder, data);
+        speechText = `Here is our sponsors. For more details please visit <sub alias="tech alpharetta.com slash current sponsors">https://techalpharetta.com/current-sponsors/</sub>`
     }
+    else speechText = `please visit <sub alias="tech alpharetta.com slash current sponsors">https://techalpharetta.com/current-sponsors/</sub> to know about our current sponsors.`
 
     contexts.unshift(GC.CONTEXTS.CURRENT_SPONSORS);
 
@@ -122,7 +124,7 @@ const SponsorshipOptionsHandler = (handlerInput) => {
         aplResponse.buildSponOptionsRes(responseBuilder, data)
         contexts.unshift(GC.CONTEXTS.SPONSORSHIP_OPTIONS);
     }
-    else  speechText = 'Please visit <sub alias="tech alpharetta.com slash become a sponsor ">https://techalpharetta.com/contact/become-a-sponsor</sub>, to see our sponsorship options';
+    else  speechText = 'to see our sponsorship options please visit <sub alias="tech alpharetta.com slash become a sponsor ">https://techalpharetta.com/contact/become-a-sponsor</sub>';
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText
