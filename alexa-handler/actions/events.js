@@ -13,7 +13,9 @@ const displayEvents = (handlerInput, list, page) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Here the events.`;
+    let speechText;
+    if(page === 0) speechText = `Here is the events.`;
+    else speechText = `Here are more events.`;
     let repromptText = ` Say show more to see the more events`
     let text = ''
     let listItems = [];

@@ -96,7 +96,7 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
                 backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/faq-answer.png",
                 question: answerFound.question,
                 answer: answerFound.answer,
-                //url: answerFound.url,
+                url: answerFound.url,
                 headerBackButton: true,
                 
             }
