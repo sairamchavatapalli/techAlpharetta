@@ -61,12 +61,11 @@
                         "items": [
                             {
                                 "text": "${payload.questionAnswerData.question}",
-                                "display": "${payload.questionAnswerData.question ? '' : 'invisible'}",
                                 "fontSize": "4vw",
                                 "fontWeight": "bold",
                                 "color": "black",
-                                "type": "Text",
-                                "height": "15%"
+                                "display": "${payload.questionAnswerData.question ? '' : 'invisible'}",
+                                "type": "Text"
                             },
                             {
                                 "item": [
@@ -85,16 +84,14 @@
                                                 "type": "Text"
                                             }
                                         ],
-                                        "type": "TouchWrapper",
-                                        "display": "${payload.questionAnswerData.urlText ? '' : 'none'}",
                                         "onPress": [
                                             {
                                                 "type": "OpenURL",
                                                 "source": "${payload.questionAnswerData.openUrl}"
                                             }
                                         ],
-                                        "height": "20%",
-                                        "paddingTop": "2vh"
+                                        "type": "TouchWrapper",
+                                        "display": "${payload.questionAnswerData.urlText ? '' : 'none'}"
                                     }
                                 ],
                                 "justifyContent": "start",
@@ -113,17 +110,17 @@
                     },
                     {
                         "type": "Container",
-                        "when": "${@viewportProfile != @hubRoundSmall}",
-                        "width": "100%",
-                        "height": "12%",
+                        "when": "${@viewportProfile != @hubRoundSmall} ",
+                        "width": "100 % ",
+                        "height": "12 % ",
                         "paddingLeft": "2vw",
                         "paddingRight": "2vw",
                         "direction": "row",
                         "items": [
                             {
                                 "type": "Text",
-                                "width": "75%",
-                                "text": "${payload.questionAnswerData.hintText}",
+                                "width": "75 % ",
+                                "text": "${ payload.questionAnswerData.hintText } ",
                                 "fontWeight": "100",
                                 "fontSize": "3vw",
                                 "textAlign": "left",
@@ -131,7 +128,7 @@
                             },
                             {
                                 "type": "Image",
-                                "height": "100%",
+                                "height": "100 % ",
                                 "source": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
                                 "align": "bottom",
                                 "scale": "best-fit",
