@@ -16,7 +16,7 @@ const HistoryHandler = (handlerInput) => {
             listItems: historyData.list,
             text: historyData.text,
             ssmlText: historyData.ssmlText,
-            hintText: "go back to return back"
+            hintText: "go back"
         }
         aplResponse.buildTextHorScrollRes(responseBuilder, data)
     }

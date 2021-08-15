@@ -41,7 +41,11 @@
                     "samples": [
                         "go back",
                         "back to previous intent",
-                        "previous intent"
+                        "previous intent",
+                        "back to previous screen",
+                        "go to previous page",
+                        "open past screen",
+                        "please go previous list"
                     ]
                 },
                 {
@@ -68,7 +72,8 @@
                         "back to main menu",
                         "go to main menu",
                         "show menu",
-                        "main menu"
+                        "main menu",
+                        "show main menu"
                     ]
                 },
                 {
@@ -80,8 +85,14 @@
                     "samples": [
                         "show events",
                         "show {pageType}",
+                        "display the events",
+                        "what are the events on",
+                        "show me the events",
                         "{pageType} events",
-                        "show me {pageType} events"
+                        "show me {pageType} events",
+                        "events in this month",
+                        "do you have events",
+                        "how to register for events"
                     ]
                 },
                 {
@@ -133,7 +144,8 @@
                     "samples": [
                         "show about us",
                         "open about us",
-                        "about us"
+                        "about us",
+                        "tell about us"
                     ]
                 },
                 {
@@ -145,7 +157,9 @@
                         "show our members",
                         "open our members",
                         "who are our members",
-                        "our members"
+                        "our members",
+                        "tell about members",
+                        "more about your members"
                     ]
                 },
                 {
@@ -156,7 +170,9 @@
                         "our leaders",
                         "leaders",
                         "show leadership",
-                        "open leadership"
+                        "open leadership",
+                        "tell about your leaders",
+                        "more about your leaders"
                     ]
                 },
                 {
@@ -184,7 +200,9 @@
                         "statup mentors",
                         "our incubator members",
                         "open incubator members",
-                        "show incubator members"
+                        "show incubator members",
+                        "tell about mentors",
+                        "more about mentors"
                     ]
                 },
                 {
@@ -214,7 +232,8 @@
                     "samples": [
                         "sponsorship",
                         "show sponsorship",
-                        "open sponsorship"
+                        "open sponsorship",
+                        "sponsors"
                     ]
                 },
                 {

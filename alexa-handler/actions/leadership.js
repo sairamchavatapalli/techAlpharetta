@@ -96,7 +96,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
                 headerBackButton: true,
                 primaryText: leaderFound.htmlText,
                 ssmlText: leaderFound.ssmlText,
-                hintText: "go back to return back"
+                hintText: "go back"
             }
             aplResponse.buildBodyRes(responseBuilder, data)
         }
