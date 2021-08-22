@@ -13,13 +13,11 @@ const generateContactInfoDs = ( data ) => {
             },
             "contactUs": {
                 "text": "Contact Us",
-                "urlText": "<u>https://techalpharetta.com/contact/</u>",
-                "openUrl": "https://techalpharetta.com/contact/"
+                "urlText": "<u>https://techalpharetta.com/contact/</u>"
             },
             "website": {
                 "text": "Website",
-                "urlText": "<u>https://techalpharetta.com/</u>",
-                "openUrl": "https://techalpharetta.com/"
+                "urlText": "<u>https://techalpharetta.com/</u>"
             },
             "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             "hintText": "Try, Click on 'Contact us url' for contacting us" 

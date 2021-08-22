@@ -64,22 +64,6 @@
                             "fontSize": "3vw",
                             "maxLines": 2,
                             "type": "Text"
-                        },
-                        {
-                            "alignItems": "center",
-                            "justifyContent": "center",
-                            "alignSelf": "center",
-                            "type": "Container",
-                            "item": [
-                                {
-                                    "type": "AlexaButton",
-                                    "buttonText": "${data.button.text}",
-                                    "primaryAction": {
-                                        "type": "OpenURL",
-                                        "source": "${data.button.OpenURL}"
-                                    }
-                                }
-                            ]
                         }
                     ],
                     "alignItems": "start",

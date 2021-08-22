@@ -19,11 +19,7 @@ const MembersHandler = (handlerInput) => {
             subItems.push({
                 "name": item.name,
                 "image": item.imageUrl,
-                "description": item.description,
-                "button": {
-                    "text": "Visit Website",
-                    "OpenURL": item.websiteUrl
-                }
+                "description": item.description
             })
             if(subItems.length % 3 === 0){
                 listItems.push({ subItems });

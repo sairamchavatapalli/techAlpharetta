@@ -74,22 +74,6 @@
                                                                         "type": "Text"
                                                                     },
                                                                     {
-                                                                        "type": "Container",
-                                                                        "item": [
-                                                                            {
-                                                                                "type": "AlexaButton",
-                                                                                "buttonText": "${data.button.text}",
-                                                                                "buttonStyle": "outlined",
-                                                                                "theme": "light",
-                                                                                "primaryAction": {
-                                                                                    "type": "OpenURL",
-                                                                                    "source": "${data.button.OpenURL}"
-                                                                                },
-                                                                                "width": "100%"
-                                                                            }
-                                                                        ]
-                                                                    },
-                                                                    {
                                                                         "type": "ScrollView",
                                                                         "width": "90%",
                                                                         "height": "30%",

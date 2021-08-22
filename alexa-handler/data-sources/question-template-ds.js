@@ -14,7 +14,6 @@ const generateQuestinAnswerDs = ( data ) => {
             "question": data.question || "",
             "answer": data.answer || "",
             "urlText": urlText,
-            "openUrl": data.url || "",
             "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             "hintText": hintText
         }

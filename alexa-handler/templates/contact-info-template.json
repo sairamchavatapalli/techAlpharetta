@@ -95,21 +95,10 @@
                                                 "fontSize": "5vw"
                                             },
                                             {
-                                                "type": "TouchWrapper",
-                                                "onPress": [
-                                                    {
-                                                        "type": "OpenURL",
-                                                        "source": "${payload.contactInfoData.contactUs.openUrl}"
-                                                    }
-                                                ],
-                                                "item": [
-                                                    {
-                                                        "type": "Text",
-                                                        "text": "${payload.contactInfoData.contactUs.urlText}",
-                                                        "fontSize": "4vw",
-                                                        "color": "#0094e3"
-                                                    }
-                                                ]
+                                                "type": "Text",
+                                                "text": "${payload.contactInfoData.contactUs.urlText}",
+                                                "fontSize": "4vw",
+                                                "color": "#0094e3"
                                             }
                                         ],
                                         "alignItems": "center"
@@ -123,19 +112,10 @@
                                                 "fontSize": "5vw"
                                             },
                                             {
-                                                "type": "TouchWrapper",
-                                                "onPress": [
-                                                    {
-                                                        "type": "OpenURL",
-                                                        "source": "${payload.contactInfoData.website.openUrl}"
-                                                    }
-                                                ],
-                                                "item": {
-                                                    "type": "Text",
-                                                    "text": "${payload.contactInfoData.website.urlText}",
-                                                    "fontSize": "4vw",
-                                                    "color": "#0094e3"
-                                                }
+                                                "type": "Text",
+                                                "text": "${payload.contactInfoData.website.urlText}",
+                                                "fontSize": "4vw",
+                                                "color": "#0094e3"
                                             }
                                         ],
                                         "alignItems": "center"

@@ -35,11 +35,7 @@ const displayEvents = (handlerInput, list, page) => {
                 name: item.Name,
                 dateTime: dateTimeStr,
                 location: item.Location,
-                description: item.Description,
-                button: {
-                    text: "Find Out More",
-                    OpenURL: item.EventURL 
-                }
+                description: item.Description
             }
         )
     })

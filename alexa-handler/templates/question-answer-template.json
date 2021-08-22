@@ -76,22 +76,10 @@
                                         "type": "Text"
                                     },
                                     {
-                                        "item": [
-                                            {
-                                                "text": "${payload.questionAnswerData.urlText}",
-                                                "fontSize": "3vw",
-                                                "color": "blue",
-                                                "type": "Text"
-                                            }
-                                        ],
-                                        "onPress": [
-                                            {
-                                                "type": "OpenURL",
-                                                "source": "${payload.questionAnswerData.openUrl}"
-                                            }
-                                        ],
-                                        "type": "TouchWrapper",
-                                        "display": "${payload.questionAnswerData.urlText ? '' : 'none'}"
+                                        "text": "${payload.questionAnswerData.urlText}",
+                                        "fontSize": "3vw",
+                                        "color": "blue",
+                                        "type": "Text"
                                     }
                                 ],
                                 "justifyContent": "start",
