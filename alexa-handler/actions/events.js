@@ -48,8 +48,8 @@ const displayEvents = (handlerInput, list, page) => {
         aplResponse.buildEventsRes(responseBuilder, data)
     }
     else {
-        speechText += text
-        speechText += `<break time = '0.7s'/> Say show more to see the more events or go to <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub> for event registration.`
+        speechText = `To see Tech Alpharetta’s upcoming Events, you can review our calendar at <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub>`
+        repromptText = "What do you want to do next?"
     }
     contexts.unshift(GC.CONTEXTS.EVENT_LIST);
     sessionAttributes.contexts = contexts;
