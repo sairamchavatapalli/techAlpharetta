@@ -14,7 +14,7 @@ const GoBackHandler = (handlerInput, arguments) => {
         else if(curContext === GC.CONTEXTS.LEADERSHIP || curContext === GC.CONTEXTS.MEMBERS || curContext === GC.CONTEXTS.MENTORS || curContext === GC.CONTEXTS.HISTORY) return intents.AboutUsHandler(handlerInput);
         else if(curContext === GC.CONTEXTS.LEADER_INFO) return intents.LeadershipHandler(handlerInput)
         else if(curContext === GC.CONTEXTS.FAQ_QUESTION) return intents.FaqsListHandler(handlerInput)
-        else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS || curContext === GC.CONTEXTS.SPONSORSHIP_OPTIONS || curContext === GC.CONTEXTS.BECOME_SPONSOR) return intents.SponsorshipIntentHandler(handlerInput)
+       // else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS || curContext === GC.CONTEXTS.SPONSORSHIP_OPTIONS || curContext === GC.CONTEXTS.BECOME_SPONSOR) return intents.SponsorshipIntentHandler(handlerInput)
     }
 
     return responseBuilder

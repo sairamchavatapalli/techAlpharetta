@@ -225,49 +225,6 @@
                         "contact info",
                         "open contact info"
                     ]
-                },
-                {
-                    "name": "SponsorshipIntent",
-                    "slots": [],
-                    "samples": [
-                        "sponsorship",
-                        "show sponsorship",
-                        "open sponsorship",
-                        "sponsors"
-                    ]
-                },
-                {
-                    "name": "SponsorshipOptionsIntent",
-                    "slots": [],
-                    "samples": [
-                        "options for sponsorship",
-                        "what are the options for sponsorship",
-                        "sponsorship options",
-                        "open sponsorship options",
-                        "show me sponsorship options"
-                    ]
-                },
-                {
-                    "name": "BecomeSponsorIntent",
-                    "slots": [],
-                    "samples": [
-                        "open how to become a sponsor",
-                        "show how to become a sponsor",
-                        "become a sponsor",
-                        "become sponsorship",
-                        "how to become a sponsor"
-                    ]
-                },
-                {
-                    "name": "CurrentSponsorsIntent",
-                    "slots": [],
-                    "samples": [
-                        "show current sponsors",
-                        "current sponsors",
-                        "who are tech alpharetta current sponsors",
-                        "who are the current sponsors",
-                        "open current sponsors"
-                    ]
                 }
             ],
             "types": [

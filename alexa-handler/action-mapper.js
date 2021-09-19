@@ -18,10 +18,12 @@ actionMap.set('leaderInfoIntent', actions.LeaderInfoHandler);
 actionMap.set('MembersIntent', actions.MembersHandler);
 actionMap.set('HistoryIntent', actions.HistoryHandler);
 actionMap.set('ContactInfoIntent', actions.ContactInfoHandler);
-actionMap.set('SponsorshipIntent', actions.SponsorshipIntentHandler);
-actionMap.set('CurrentSponsorsIntent', actions.CurrentSponsorsHandler);
-actionMap.set('SponsorshipOptionsIntent', actions.SponsorshipOptionsHandler);
-actionMap.set('BecomeSponsorIntent', actions.BecomeSponsorHandler);
+//NOTE: remove sponsorship section, Alexa certification team won't accept sponsorship questions
+
+// actionMap.set('SponsorshipIntent', actions.SponsorshipIntentHandler);
+// actionMap.set('CurrentSponsorsIntent', actions.CurrentSponsorsHandler);
+// actionMap.set('SponsorshipOptionsIntent', actions.SponsorshipOptionsHandler);
+// actionMap.set('BecomeSponsorIntent', actions.BecomeSponsorHandler);
 actionMap.set('MentorsIntent', actions.MentorsHandler);
 actionMap.set('FaqQuestionsIntent', actions.FaqsListHandler);
 actionMap.set('FaqAnswersIntent', actions.FaqAnswersHandler);
