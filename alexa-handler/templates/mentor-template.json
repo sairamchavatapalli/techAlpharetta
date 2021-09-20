@@ -72,12 +72,12 @@
                                                             {
                                                                 "text": "${data.profession}",
                                                                 "color": "black",
-                                                                "fontSize": "3vw",
+                                                                "fontSize": "2.5vw",
                                                                 "fontWeight": "600",
                                                                 "type": "Text"
                                                             }
                                                         ],
-                                                        "justifyContent": "spaceBetween",
+                                                        "justifyContent": "spaceAround",
                                                         "alignItems": "center",
                                                         "type": "Container",
                                                         "width": "45%",
@@ -119,7 +119,7 @@
                                 "scrollDirection": "horizontal",
                                 "type": "Sequence",
                                 "width": "100%",
-                                "height": "100%"
+                                "height": "${@viewportProfile == @hubRoundSmall ? '75%' : '100%'}"
                             }
                         ],
                         "type": "Container",
