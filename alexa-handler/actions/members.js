@@ -36,13 +36,14 @@ const MembersHandler = (handlerInput) => {
             listItems: listItems
         }
         aplResponse.buildMembersRes(responseBuilder, data)
-        speechText += ' Click on Visit Website button to know more about the member or, say "go back" return back.'
+        speechText += ' Please visit our webiste to know more about the members or, say "go back" return back.'
         contexts.unshift(GC.CONTEXTS.MEMBERS);
     }
-    else speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/' + repromptText;
+    else speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/';
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText
+    speechText += repromptText
     
     return responseBuilder
             .speak(speechText)
