@@ -8,7 +8,7 @@ const BlogsHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `To view Tech Alpharetta’s blogs, Executive Spotlight Series videos, and program recordings, go to <sub alias="tech alpharetta.com slash category slash blogs">https://techalpharetta.com/category/blogs</sub>.`;
-    let repromptText = ' What else i can do now?'
+    let repromptText = ' What do you want to do next?'
 
     if(handlerInput.hasAplSupport){
 
@@ -25,6 +25,7 @@ const BlogsHandler = (handlerInput) => {
     }
 
     contexts.unshift(GC.CONTEXTS.BLOGS);
+    speechText += repromptText
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText

@@ -6,6 +6,7 @@ const GoBackHandler = (handlerInput, arguments) => {
 
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
+    let repromptText = ' What do you want to do';
     let speechText = `Sorry, The command not available for this screen. Please try some other or say "help" for help!`;
 
     if(contexts.length > 0){
@@ -16,10 +17,12 @@ const GoBackHandler = (handlerInput, arguments) => {
         else if(curContext === GC.CONTEXTS.FAQ_QUESTION) return intents.FaqsListHandler(handlerInput)
        // else if(curContext === GC.CONTEXTS.CURRENT_SPONSORS || curContext === GC.CONTEXTS.SPONSORSHIP_OPTIONS || curContext === GC.CONTEXTS.BECOME_SPONSOR) return intents.SponsorshipIntentHandler(handlerInput)
     }
+    
+    speechText += repromptText
 
     return responseBuilder
             .speak(speechText)
-            .reprompt(speechText)
+            .reprompt(repromptText)
             .getResponse()
 }
 

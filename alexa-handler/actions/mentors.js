@@ -7,8 +7,8 @@ const MentorsHandler = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = ``
-    repromptText = ' What do you want to do next?'
+    let speechText = ``;
+    let repromptText = ' What do you want to do next?'
     if(handlerInput.hasAplSupport) {
         speechText = `Here is our mentors.`;
         let listItems = [];
@@ -31,7 +31,7 @@ const MentorsHandler = (handlerInput) => {
         aplResponse.buildMentorRes(responseBuilder, data)
         contexts.unshift(GC.CONTEXTS.MENTORS);
     }
-    else  speechText = 'To see our list of incubator mentors, go to tech alpharetta.com/startup/mentors';
+    else speechText = 'To see our list of incubator mentors, go to tech alpharetta.com/startup/mentors' + repromptText;
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText

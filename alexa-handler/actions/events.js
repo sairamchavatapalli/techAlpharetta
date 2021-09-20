@@ -46,10 +46,12 @@ const displayEvents = (handlerInput, list, page) => {
             listItems: listItems
         }
         aplResponse.buildEventsRes(responseBuilder, data)
+        speechText += repromptText
     }
     else {
-        speechText = `To see Tech Alpharetta’s upcoming Events, you can review our calendar at <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub>`
-        repromptText = "What do you want to do next?"
+        speechText = `To see Tech Alpharetta’s upcoming Events, you can review our calendar at <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub>.`
+        repromptText = " What do you want to do next?";
+        speechText += repromptText
     }
     contexts.unshift(GC.CONTEXTS.EVENT_LIST);
     sessionAttributes.contexts = contexts;
@@ -98,7 +100,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
 
     let itemsPerPage = 8;
     let speechText = '';
-    let repromptText = 'What do you want to do next?'
+    let repromptText = ' What do you want to do next?'
 
     let eventsList = await getEventsFromBucket();
     let filterEventList = filterData(eventsList);
@@ -117,6 +119,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
     else {
         speechText = 'Sorry, There is no active events currently. Please visit our website for updates';
     }
+    speechText += repromptText
     return responseBuilder
         .speak(speechText)
         .reprompt(repromptText)

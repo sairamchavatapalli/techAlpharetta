@@ -82,11 +82,11 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
-    let repromptText = 'What else i can do next?'
+    let repromptText = ' What else i can do next?'
     let faqData = GC.DATA.FAQ.list
 
     let answerFound = faqData.find( data => data.id === question);
-    if(!answerFound) speechText = `Sorry, ${question} is not available in list. Please try say startup incubator to see the list of faqs`
+    if(!answerFound) speechText = `Sorry, ${question} is not available in list. Please try say startup incubator to see the list of faqs.`
     else {
         speechText = answerFound.answer + `<break time = '0.15s'/> For more information please visit <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`
         if(handlerInput.hasAplSupport){
@@ -105,7 +105,9 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
         }
     }
     sessionAttributes.contexts = contexts;
-    sessionAttributes.repeatSpeech = speechText
+    sessionAttributes.repeatSpeech = speechText;
+
+    speechText += repromptText
     
     attributesManager.setSessionAttributes(sessionAttributes)
 
