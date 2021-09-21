@@ -6,7 +6,7 @@ const HistoryHandler = (handlerInput) => {
     const sessionAttributes = attributesManager.getSessionAttributes();
 
     let contexts = sessionAttributes.contexts || []
-    let repromptText = ' What else i can do for you?';
+    let repromptText = ' What else i can do?';
     let speechText = ''
     let historyData = GC.DATA.HISTORY
     if (handlerInput.hasAplSupport) {
@@ -31,7 +31,7 @@ const HistoryHandler = (handlerInput) => {
 
     return responseBuilder
         .speak(speechText)
-        .reprompt(repromptText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
         .getResponse();
 }
 

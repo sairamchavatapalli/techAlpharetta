@@ -110,7 +110,7 @@ const SponsorshipOptionsHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``
-    repromptText = ' What do you want to do next?'
+    repromptText = ' What would you like to do next?'
     if(handlerInput.hasAplSupport) {
         speechText = `Here is sponsorship options. For more details Please visit <sub alias="tech alpharetta.com slash become a sponsor ">https://techalpharetta.com/contact/become-a-sponsor</sub>.`;
         let sponsorshipOptionsData = GC.DATA.SPONSORSHIP_OPTIONS;
@@ -141,7 +141,7 @@ const BecomeSponsorHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `You can become a sponsor by calling us at <say-as interpret-as="telephone">6786647958</say-as>, or Contact Us on our page, <sub alias="tech alpharetta.com slash contact">https://techalpharetta.com/contact</sub>, Or You can reach us on <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`;
-    let repromptText = ' What do you want to do next?'
+    let repromptText = ' What would you like to do next?'
 
     let data = {
         title: "BECOME SPONSOR",

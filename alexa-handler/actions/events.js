@@ -50,7 +50,7 @@ const displayEvents = (handlerInput, list, page) => {
     }
     else {
         speechText = `To see Tech Alpharetta’s upcoming Events, you can review our calendar at <sub alias="tech alpharetta.com slash events">https://www.techalpharetta.com/events</sub>.`
-        repromptText = " What do you want to do next?";
+        repromptText = " What would you like to do next?";
         speechText += repromptText
     }
     contexts.unshift(GC.CONTEXTS.EVENT_LIST);
@@ -100,7 +100,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
 
     let itemsPerPage = 8;
     let speechText = '';
-    let repromptText = ' What do you want to do next?'
+    let repromptText = ' What would you like to do next?'
 
     let eventsList = await getEventsFromBucket();
     let filterEventList = filterData(eventsList);
@@ -122,7 +122,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
     speechText += repromptText
     return responseBuilder
         .speak(speechText)
-        .reprompt(repromptText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
         .getResponse();
     
 }

@@ -8,7 +8,7 @@ const MembersHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``
-    let repromptText = ' What do you want to do next?'
+    let repromptText = ' What would you like to do next?'
     if(handlerInput.hasAplSupport) {
         speechText = `Here is our members.`;
         let listItems = [];
@@ -47,7 +47,7 @@ const MembersHandler = (handlerInput) => {
     
     return responseBuilder
             .speak(speechText)
-            .reprompt(repromptText)
+            .reprompt(handlerInput.t('REPROMPT_MSG'))
             .getResponse()
 }
 

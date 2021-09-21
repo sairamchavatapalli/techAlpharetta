@@ -16,7 +16,8 @@
     "BLOGS": "blogs",
     "FAQ_LIST": "faq-list",
     "EVENT_LIST": "event-list",
-    "FAQ_QUESTION": "faq-question"
+    "FAQ_QUESTION": "faq-question",
+    "ANYTHING_ELSE": "anything-else"
   },
   "DATA": {
     "MENU_DATA": {

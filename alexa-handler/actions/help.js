@@ -9,7 +9,7 @@ const HelpHandler = (handlerInput) => {
     let speechText = `The tech alpharetta Alexa skill gives you latest updates about events.
     Here you can know about us, mentors, our member and more. Please try say "Alexa open main menu"
     to see our menu.`
-    let repromptText = ' What do you want to do';
+    let repromptText = ' What do you want to do?';
 
     sessionAttributes.repeatSpeech = speechText
 
@@ -18,7 +18,7 @@ const HelpHandler = (handlerInput) => {
 
     return responseBuilder
         .speak(speechText)
-        .reprompt(repromptText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
         .getResponse()
 
 }

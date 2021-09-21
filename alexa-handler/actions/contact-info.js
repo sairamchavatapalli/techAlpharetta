@@ -8,7 +8,7 @@ const ContactInfoHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `You can call us at <say-as interpret-as="telephone">6786647958</say-as>, or Contact Us on our page, <sub alias="tech alpharetta.com slash contact">https://techalpharetta.com/contact</sub>, Or You can reach us on <sub alias="tech alpharetta.com">https://techalpharetta.com</sub>.`;
-    let repromptText = ' What else i can do now?';
+    let repromptText = ' What do you want to do?';
 
     let data = {
         title: "CONTACT US",
@@ -27,7 +27,7 @@ const ContactInfoHandler = (handlerInput) => {
 
     return responseBuilder
             .speak(speechText)
-            .reprompt(repromptText)
+            .reprompt(handlerInput.t('REPROMPT_MSG'))
             .getResponse()
 }
 

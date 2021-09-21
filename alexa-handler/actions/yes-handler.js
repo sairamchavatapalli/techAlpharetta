@@ -11,7 +11,10 @@ const YesHandler = (handlerInput) => {
 
     if(contexts.length > 0){
         let curContext = contexts[0];
-        if( curContext === GC.CONTEXTS.SHOW_MENU) return intents.MainMenuHandler(handlerInput);    
+        if( curContext === GC.CONTEXTS.SHOW_MENU) return intents.MainMenuHandler(handlerInput);
+        if( curContext === GC.CONTEXTS.ANYTHING_ELSE){
+            speechText = "How can I help you";
+        }
     }
 
     return responseBuilder

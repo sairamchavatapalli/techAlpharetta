@@ -8,7 +8,7 @@ const BlogsHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `To view Tech Alpharetta’s blogs, Executive Spotlight Series videos, and program recordings, go to <sub alias="tech alpharetta.com slash category slash blogs">https://techalpharetta.com/category/blogs</sub>.`;
-    let repromptText = ' What do you want to do next?'
+    let repromptText = ' What would you like to do next?'
 
     if(handlerInput.hasAplSupport){
 
@@ -34,7 +34,7 @@ const BlogsHandler = (handlerInput) => {
 
     return responseBuilder
             .speak(speechText)
-            .reprompt(repromptText)
+            .reprompt(handlerInput.t('REPROMPT_MSG'))
             .getResponse()
 }
 

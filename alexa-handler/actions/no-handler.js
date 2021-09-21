@@ -11,8 +11,19 @@ const NoHandler = (handlerInput) => {
 
     if(contexts.length > 0){
         let curContext = contexts[0];
-        if( curContext === GC.CONTEXTS.SHOW_MENU) speechText = 'What else i can do for you?'
+        if( curContext === GC.CONTEXTS.ANYTHING_ELSE){
+            speechText = "Thank you for coming to Tech alpharetta. Have a great day!";
+            return responseBuilder
+                    .speak(speechText)
+                    .withShouldEndSession(true)
+                    .getResponse();
+        }
+        else {
+            speechText = 'Is there anything else I can help you with?';
+            contexts.unshift(GC.CONTEXTS.ANYTHING_ELSE);
+        }
     }
+    sessionAttributes.contexts = contexts
 
     return responseBuilder
             .speak(speechText)

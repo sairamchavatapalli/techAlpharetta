@@ -111,7 +111,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
 
     return responseBuilder
         .speak(speechText)
-        .reprompt(repromptText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
         .getResponse();
 }
 

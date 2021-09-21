@@ -8,9 +8,9 @@ const MentorsHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
-    let repromptText = ' What do you want to do next?'
+    let repromptText = ' What would you like to do next?'
     if(handlerInput.hasAplSupport) {
-        speechText = `Here is our mentors.`;
+        speechText = `Here is our mentors. Please say go back to return back`;
         let listItems = [];
         let mentorsData = GC.DATA.MENTORS;
         mentorsData.list.forEach( (item, i) => {
@@ -31,7 +31,7 @@ const MentorsHandler = (handlerInput) => {
         aplResponse.buildMentorRes(responseBuilder, data)
         contexts.unshift(GC.CONTEXTS.MENTORS);
     }
-    else speechText = 'To see our list of incubator mentors, go to tech alpharetta.com/startup/mentors' + repromptText;
+    else speechText = 'To see our list of incubator mentors, go to tech alpharetta.com/startup/mentors.' + repromptText;
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText

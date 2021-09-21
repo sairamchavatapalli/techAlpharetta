@@ -82,7 +82,7 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
-    let repromptText = ' What else i can do next?'
+    let repromptText = ' What would like to do now?'
     let faqData = GC.DATA.FAQ.list
 
     let answerFound = faqData.find( data => data.id === question);
@@ -113,7 +113,7 @@ const displayFaqAnswersHandler = (handlerInput, question) => {
 
     return responseBuilder
         .speak(speechText)
-        .reprompt(repromptText)
+        .reprompt(handlerInput.t('REPROMPT_MSG'))
         .getResponse();
 }
 module.exports = { 
