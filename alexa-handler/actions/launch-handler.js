@@ -27,7 +27,7 @@ const LaunchHandler = (handlerInput) => {
             image: "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
             primaryText: text,
             ssmlText: speechText,
-            hintText: `open main menu to see the menu`
+            hintText: `open Main Menu`
         }
         aplResponse.buildBodyRes(responseBuilder, data)
         speechText = ''

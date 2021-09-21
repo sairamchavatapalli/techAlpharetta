@@ -20,7 +20,7 @@ const generateContactInfoDs = ( data ) => {
                 "urlText": "<u>https://techalpharetta.com/</u>"
             },
             "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
-            "hintText": "Try, Click on 'Contact us url' for contacting us" 
+            "hintText": "Try, go back" 
         }
     }
     return dataSources

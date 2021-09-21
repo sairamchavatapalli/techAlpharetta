@@ -82,7 +82,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
-    let repromptText = ' What else i can do next?'
+    let repromptText = ' What would like to do next?'
     let leaderData = GC.DATA.LEADERSHIP.list
 
     let leaderFound = leaderData.find( data => data.id === leaderName);
@@ -95,7 +95,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
                 image: leaderFound.imageUrl,
                 headerBackButton: true,
                 primaryText: leaderFound.htmlText,
-                ssmlText: leaderFound.ssmlText,
+                ssmlText: leaderFound.ssmlText + repromptText,
                 hintText: "go back"
             }
             aplResponse.buildBodyRes(responseBuilder, data)
