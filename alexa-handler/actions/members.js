@@ -39,7 +39,7 @@ const MembersHandler = (handlerInput) => {
         speechText += ' Please visit our webiste to know more about the members or, say "go back" return back.'
         contexts.unshift(GC.CONTEXTS.MEMBERS);
     }
-    else speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/';
+    else speechText = 'To see our list of incubator members, go to tech alpharetta.com/members/.';
 
     sessionAttributes.contexts = contexts
     sessionAttributes.repeatSpeech = speechText

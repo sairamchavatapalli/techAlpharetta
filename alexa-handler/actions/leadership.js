@@ -86,7 +86,7 @@ const displayLeaderInfo = (handlerInput, leaderName) => {
     let leaderData = GC.DATA.LEADERSHIP.list
 
     let leaderFound = leaderData.find( data => data.id === leaderName);
-    if(!leaderFound) speechText = `Sorry, ${leaderName} is not found. Please try say leaders to see the leaders` + repromptText
+    if(!leaderFound) speechText = `Sorry, ${leaderName} is not found. Please try say leaders to see the leaders.` + repromptText
     else {
         if (handlerInput.hasAplSupport) {
             let data = {

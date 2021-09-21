@@ -117,7 +117,7 @@ const EventsInfo = async (handlerInput, page = 0) => {
 
     }
     else {
-        speechText = 'Sorry, There is no active events currently. Please visit our website for updates';
+        speechText = 'Sorry, There is no active events currently. Please visit our website for updates.';
     }
     speechText += repromptText
     return responseBuilder
